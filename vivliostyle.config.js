@@ -4,7 +4,10 @@ module.exports = {
   author: 'ITIL 5 同人誌制作サークル', // TODO: サークルの正式な表記に変更
   language: 'ja',
   theme: './styles/book.css',
+  toc: { title: '目次' },
   entry: [
+    'manuscript/00-author-comment.md',
+    { rel: 'contents' },
     'manuscript/00-introduction.md',
     'manuscript/00-prologue.md',
     'manuscript/01.md',
