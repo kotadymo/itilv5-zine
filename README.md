@@ -22,18 +22,101 @@
 
 `manuscript/` 以下の各章を直接編集してください。設計資料は `docs/`、イラスト・図表は `assets/` に分けます。全章の本文は最終的にMarkdownを正本として扱います。
 
-### プレビュー・組版
+## PDFを生成して原稿を確認する
 
-[Node.js](https://nodejs.org/) を用意し、リポジトリ直下で次を実行します。
+Markdownを [Vivliostyle CLI](https://docs.vivliostyle.org/ja/cli/getting-started/) で組版し、PDFとして確認できます。**WindowsのPowerShellを使用する例**です。macOS・Linuxでも基本的な `npm` コマンドは同じです。
 
-```bash
+### 1. 必要なソフトウェア
+
+- [Git](https://git-scm.com/)（リポジトリ取得用）
+- [Node.js](https://nodejs.org/)（Node.js 22以降を推奨、npmを含む）
+- Google Chrome または Chromium などの対応ブラウザー（PDF生成時にブラウザーが必要です。初回はブラウザーの取得や設定に時間がかかる場合があります）
+
+PowerShellで次のコマンドを実行し、インストール済みか確認します。
+
+```powershell
+git --version
+node --version
+npm --version
+```
+
+### 2. リポジトリを取得する
+
+```powershell
+git clone https://github.com/kotadymo/itilv5-zine.git
+cd itilv5-zine
+```
+
+すでにクローン済みの場合は、フォルダ内で `git pull` すると最新の原稿を取得できます。
+
+### 3. 初回だけ依存パッケージをインストールする
+
+```powershell
 npm install
-npm run lint
+```
+
+`package.json` に定義した Vivliostyle CLI と Markdownチェックツールがインストールされます。次回以降、通常は `npm install` を毎回実行する必要はありません。なお、インストール先の `node_modules/` はGit管理対象外です。
+
+### 4. ブラウザーで組版をプレビューする（任意）
+
+```powershell
 npm run preview
+```
+
+Vivliostyleのプレビュー画面で、本文・見出し・改ページ・表のレイアウトを確認します。編集を繰り返すときに便利です。終了するときはPowerShellで `Ctrl+C` を押します。
+
+**プレビューするだけでは `dist/` にPDFが生成されるとは限りません。PDFファイルを作成するには次の `build` を使用してください。**
+
+### 5. PDFを生成する
+
+```powershell
 npm run build
 ```
 
-PDF組版には [Vivliostyle CLI](https://docs.vivliostyle.org/ja/cli/) を使う想定です。B5判向けの仮CSSを `styles/book.css` に配置します。印刷所・フォント・ノンブル等は本文完成後に調整してください。
+このコマンドはリポジトリ直下の `vivliostyle.config.js` を読み込み、`manuscript/` 内の**プロローグ・第1〜12章・エピローグ**を1冊にまとめてPDFを作成します。
+
+生成先：
+
+```text
+dist/itil5-jurassic-park.pdf
+```
+
+現在は**第1章が試作本文で、第2章以降は主に原稿テンプレート**です。したがって、この段階のPDFは完成版ではなく、組版と第1章の読みやすさを確かめるための確認用です。
+
+### 6. 生成したPDFを開く（Windows PowerShell）
+
+```powershell
+Test-Path .\dist\itil5-jurassic-park.pdf
+Start-Process .\dist\itil5-jurassic-park.pdf
+```
+
+`Test-Path` が `True` を返せばファイルが存在します。 `Start-Process` で既定のPDFビューアーが開きます。エクスプローラーから `dist` フォルダを開いてダブルクリックしても構いません。
+
+macOS・Linuxでは、それぞれ `open dist/itil5-jurassic-park.pdf`、`xdg-open dist/itil5-jurassic-park.pdf` で開けます。
+
+### 7. 修正して再生成する
+
+たとえば第1章の本文は `manuscript/01.md`、日本語組版のCSSは `styles/book.css` にあります。編集した後、次を実行します。
+
+```powershell
+npm run lint
+npm run build
+```
+
+PDFを開き直して、見出し、改ページ、表のはみ出し、日本語フォント、文字化け、ページ番号、図版などを確認してください。
+
+現在の設定では **B5判**（`styles/book.css` の `@page size: B5`）で組版します。ページの余白なども同じCSSで調整できます。PDFの出力先や収録する章は `vivliostyle.config.js` の `output` / `entry` に指定されています。
+
+生成物の `dist/` は `.gitignore` で除外しているため、通常はPDFそのものをGitHubへコミットせず、Markdown原稿と組版設定だけを管理します。
+
+### 問題が発生した場合
+
+- `npm` が認識されない：Node.jsのインストール後にPowerShellを開き直し、`node --version` と `npm --version` を確認する。
+- `npm run build` が失敗する：表示されたエラーメッセージを確認する。ブラウザー起動・ダウンロードに関するエラーの場合は、Chromeのインストールやネットワーク接続を確認する。
+- 日本語フォントが崩れる：OSに日本語フォントがあるか確認する。`styles/book.css` では、Noto Serif CJK JP、游明朝、ヒラギノ明朝などを候補に指定している。
+- PDFが見つからない：**リポジトリ直下**でコマンドを実行したか、`dist/itil5-jurassic-park.pdf` が存在するか確認する。PDF出力先は `vivliostyle.config.js` の `output` で指定している。
+
+**備考：** READMEの手順は既存の設定ファイルに沿って記載しています。PDFの実生成とページ単位のレイアウト検査は、執筆環境での実行後に別途行ってください。
 
 ## 注意
 
