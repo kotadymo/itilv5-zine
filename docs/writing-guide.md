@@ -27,6 +27,39 @@
 
 ページ数は目安であり、Foundationの学習項目に必要な説明量を優先する。解説用の図は後半のITIL解説に挿入してよい。
 
+## アイコン付き会話（共通ルール）
+
+本誌の会話は**馬木まき（パーク運営担当）**と、映画には登場しない**ジュラシックパークAI（架空の運営サポートAI）**の掛け合いにする。
+
+- 馬木まき：左側、暖色の吹き出し。アイコンは `assets/characters/maki.webp`。
+- ジュラシックパークAI：右側、青系の吹き出し。アイコンは `assets/characters/park-ai.webp`。
+- 会話は映画の台詞として扱わない。技術解説の本文は従来どおり独立した文章で書き、重要な導入・理解確認の位置に短い対話を挿入する。
+- HTMLタグをMarkdown内に記述し、書式は `styles/book.css` の `.dialogue` 系クラスで統一する。HTMLの内側はMarkdownとして解釈されない場合があるため、セリフには `<p>` を使う。
+- PDFの吹き出しはB5組版用。GitHubのMarkdownプレビューではCSSが適用されないので、吹き出しの色・しっぽはPDF側で確認する。
+
+### 会話ブロックの書き方
+
+```html
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+  <div class="dialogue-line dialogue-line--maki">
+    <img class="dialogue-avatar" src="../assets/characters/maki.webp" alt="馬木まきのアイコン" />
+    <div class="dialogue-bubble">
+      <p class="dialogue-speaker">馬木まき</p>
+      <p class="dialogue-message">これでパークは完成ですか？</p>
+    </div>
+  </div>
+  <div class="dialogue-line dialogue-line--ai">
+    <img class="dialogue-avatar" src="../assets/characters/park-ai.webp" alt="ジュラシックパークAIのアイコン" />
+    <div class="dialogue-bubble">
+      <p class="dialogue-speaker">ジュラシックパークAI</p>
+      <p class="dialogue-message">サービスとして提供できるかも確認しましょう。</p>
+    </div>
+  </div>
+</div>
+```
+
+今後の章は必要な箇所にこのブロックを複製し、セリフだけを書き換える。元画像は左右分割して円形透過処理済みのWebPで、文中の画像参照は原稿ファイルからの相対パス。
+
 ## 事実の区別
 
 - **映画の事実：** 1993年の映画で確認できる描写のみ。脚本、原作小説、続編、ゲームの描写は混在させない。

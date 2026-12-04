@@ -23,3 +23,73 @@ table { border-collapse: collapse; font-size: 8.5pt; width: 100%; }
 th, td { border: 0.3pt solid #aaa; padding: .3em .45em; }
 blockquote { border-left: 3px solid #6f849a; padding-left: 1em; color: #526274; }
 code { font-family: ui-monospace, "Consolas", monospace; }
+
+/* Character dialogue balloons. Designed for B5 print and Vivliostyle. */
+.dialogue {
+  margin: 4mm 0 5mm;
+  font-family: "Noto Sans CJK JP", "Yu Gothic", sans-serif;
+}
+.dialogue-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 3mm;
+  margin: 0 0 3.5mm;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+.dialogue-line--ai {
+  flex-direction: row-reverse;
+}
+.dialogue-avatar {
+  display: block;
+  width: 16mm;
+  height: 16mm;
+  flex: 0 0 16mm;
+  border-radius: 50%;
+  object-fit: contain;
+}
+.dialogue-bubble {
+  position: relative;
+  min-width: 0;
+  flex: 1 1 auto;
+  padding: 2.4mm 3.5mm 2.8mm;
+  border: 0.5pt solid #bc8583;
+  border-radius: 3.2mm;
+  background: #fff7f1;
+  box-sizing: border-box;
+}
+.dialogue-line--ai .dialogue-bubble {
+  background: #edf8ff;
+  border-color: #69a6cc;
+}
+.dialogue-bubble::before {
+  content: "";
+  position: absolute;
+  top: 5mm;
+  width: 0;
+  height: 0;
+  border: 1.9mm solid transparent;
+}
+.dialogue-line--maki .dialogue-bubble::before {
+  left: -3.8mm;
+  border-right-color: #bc8583;
+}
+.dialogue-line--ai .dialogue-bubble::before {
+  right: -3.8mm;
+  border-left-color: #69a6cc;
+}
+.dialogue-bubble .dialogue-speaker {
+  margin: 0 0 0.7mm;
+  font-weight: bold;
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: #894441;
+}
+.dialogue-line--ai .dialogue-speaker {
+  color: #166b97;
+}
+.dialogue-bubble .dialogue-message {
+  margin: 0;
+  font-size: 9.5pt;
+  line-height: 1.6;
+}
