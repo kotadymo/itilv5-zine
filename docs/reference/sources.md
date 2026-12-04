@@ -14,3 +14,7 @@
 | 字幕の例 | Jurassic Park 1993 Japanese subtitle preview | https://isubtitles.org/jurassic-park/japanese-subtitles/1439015 | 冒頭の字幕タイミングのみ。動画の版により異なる。 |
 | ITIL 5公式シラバス | PeopleCert Japan ITIL Foundation Version 5 日本語版 | https://peoplecert.jp/doc/ITIL_FND_Syllabus_JA_v5.0.pdf | 公式評価基準の番号と用語を確認。引用・転載の条件に注意。 |
 | 映画脚本 | David Koepp Script Archives | https://davidkoepp.com/script-archive/jurassic-park/ | 脚本の稿と完成した映像は異なる場合がある。映像事実はAFIを優先。 |
+| ITIL 5英語用語集 | PeopleCert \| ITIL Foundation Glossary Version 5.0 | https://itilkonsulten.se/ITIL5/ITIL_FND_Glossary_EN_v5.0.pdf | 2026年2月版。CI・継続的デリバリー・継続的デプロイなどの定義を確認。 |
+| AIガバナンス公式資料 | PeopleCert \| ITIL AI Governance White Paper 2025 | https://www.itil.com/-/media/itilsite/site-assets/documents/itil-ai-governance/itil-ai-governance-white-paper-2025.pdf | 6Cの機能分類とAI利用のリスクを確認。図表は転載しない。 |
+| AIガバナンス解説 | ITIL \| Governing the use and risk of AI in organizations today | https://itil.com/Itil-News-and-Announcements/itil-ai-governance-organizations | 2026年1月記事。AIガバナンスと6Cを確認。 |
+| DevOpsとの補完関係 | PeopleCert \| How DevOps Complements ITIL and Enterprise Governance | https://www.peoplecert.org/news-and-announcements/how-devops-complements-itil-and-enterprise-governance | ITILとDevOpsの相互補完についての公式解説。 |
