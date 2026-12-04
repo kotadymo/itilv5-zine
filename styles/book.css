@@ -1,0 +1,25 @@
+@charset "UTF-8";
+@page {
+  size: B5;
+  margin: 18mm 16mm 17mm 16mm;
+  @bottom-center { content: counter(page); font-size: 8pt; }
+}
+body {
+  font-family: "Noto Serif CJK JP", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: 10pt;
+  line-height: 1.75;
+  color: #1d2733;
+  line-break: strict;
+  overflow-wrap: break-word;
+}
+h1, h2, h3 { font-family: "Noto Sans CJK JP", "Yu Gothic", sans-serif; line-height: 1.4; }
+h1 { break-before: page; font-size: 20pt; margin-top: 0; }
+h2 { font-size: 13pt; margin-top: 1.5em; }
+h3 { font-size: 11pt; }
+p, li { orphans: 2; widows: 2; }
+img, svg { max-width: 100%; }
+figure, table { break-inside: avoid; }
+table { border-collapse: collapse; font-size: 8.5pt; width: 100%; }
+th, td { border: 0.3pt solid #aaa; padding: .3em .45em; }
+blockquote { border-left: 3px solid #6f849a; padding-left: 1em; color: #526274; }
+code { font-family: ui-monospace, "Consolas", monospace; }

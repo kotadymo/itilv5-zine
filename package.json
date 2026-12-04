@@ -1,0 +1,15 @@
+{
+  "name": "itilv5-jurassic-park-zine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Markdown authoring and B5 typesetting for a Japanese ITIL 5 zine",
+  "scripts": {
+    "lint": "markdownlint-cli2 '**/*.md' '#node_modules' '#dist'",
+    "preview": "vivliostyle preview",
+    "build": "vivliostyle build"
+  },
+  "devDependencies": {
+    "@vivliostyle/cli": "latest",
+    "markdownlint-cli2": "latest"
+  }
+}
