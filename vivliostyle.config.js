@@ -5,6 +5,7 @@ module.exports = {
   language: 'ja',
   theme: './styles/book.css',
   entry: [
+    'manuscript/00-introduction.md',
     'manuscript/00-prologue.md',
     'manuscript/01.md',
     'manuscript/02.md',

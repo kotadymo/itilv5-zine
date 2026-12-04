@@ -98,3 +98,54 @@ code { font-family: ui-monospace, "Consolas", monospace; }
   font-size: 9pt;
   line-height: 1.55;
 }
+
+/* Character introductions for the A5 preface. */
+.character-profile {
+  display: flex;
+  align-items: center;
+  gap: 3.5mm;
+  padding: 3mm;
+  margin: 3mm 0;
+  border: 0.5pt solid #cbb3a0;
+  border-radius: 3mm;
+  background: #fffaf5;
+  box-sizing: border-box;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  font-family: "Noto Sans CJK JP", "Yu Gothic", sans-serif;
+}
+.character-profile--ai {
+  background: #f2f9ff;
+  border-color: #9bc5df;
+}
+.character-profile__avatar {
+  display: block;
+  width: 23mm;
+  height: 23mm;
+  flex: 0 0 23mm;
+  border-radius: 50%;
+  object-fit: contain;
+}
+.character-profile__body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.character-profile__name {
+  margin: 0;
+  font-size: 10pt;
+  font-weight: bold;
+  line-height: 1.35;
+}
+.character-profile__role {
+  margin: 0.3mm 0 1.2mm;
+  font-size: 8pt;
+  color: #75624c;
+}
+.character-profile--ai .character-profile__role {
+  color: #286f9a;
+}
+.character-profile__description {
+  margin: 0;
+  font-size: 8.5pt;
+  line-height: 1.55;
+}

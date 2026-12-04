@@ -6,12 +6,13 @@
 
 ## 現在の状態
 
-**第1章が試作済みで、残りの章は主に構成テンプレートです。** 本文はMarkdownで執筆します。映画で描かれた事実、ITILに基づく考察、架空の改善事例を区別します。
+**「はじめに」と第1章が試作済みで、残りの章は主に構成テンプレートです。** 本文はMarkdownで執筆します。映画で描かれた事実、ITILに基づく考察、架空の改善事例を区別します。
 
 - [目次・章構成](docs/outline.md)
 - [執筆・表記ルール](docs/writing-guide.md)
 - [設計資料一覧](docs/reference/README.md)
-- [本文の入口](manuscript/00-prologue.md)
+- [はじめに（本書の案内とキャラクター紹介）](manuscript/00-introduction.md)
+- [プロローグ](manuscript/00-prologue.md)
 - [権利・出典の注意事項](docs/rights.md)
 
 ## 各章の読み方
@@ -79,7 +80,7 @@ Vivliostyleのプレビュー画面で、本文・見出し・改ページ・表
 npm run build
 ```
 
-このコマンドはリポジトリ直下の `vivliostyle.config.js` を読み込み、`manuscript/` 内の**プロローグ・第1〜12章・エピローグ**を1冊にまとめてPDFを作成します。
+このコマンドはリポジトリ直下の `vivliostyle.config.js` を読み込み、`manuscript/` 内の**はじめに・プロローグ・第1〜12章・エピローグ**を1冊にまとめてPDFを作成します。
 
 生成先：
 
