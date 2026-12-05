@@ -34,21 +34,18 @@
   <div class="dialogue-line dialogue-line--maki">
     <img class="dialogue-avatar" src="../assets/characters/maki.webp" alt="馬木まきのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">馬木まき</p>
       <p class="dialogue-message">あの、私の仕事って恐竜を見守ることじゃないんですか？　画面がいっぱいあるんですけど……。</p>
     </div>
   </div>
   <div class="dialogue-line dialogue-line--ai">
     <img class="dialogue-avatar" src="../assets/characters/park-ai.webp" alt="ジュラシックパークAIのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">ジュラシックパークAI</p>
       <p class="dialogue-message">おはようございます、まきさん。パークの運営をサポートするジュラシックパークAIです。恐竜を見守るのも大切ですが、それだけではありません。</p>
     </div>
   </div>
   <div class="dialogue-line dialogue-line--maki">
     <img class="dialogue-avatar" src="../assets/characters/maki.webp" alt="馬木まきのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">馬木まき</p>
       <p class="dialogue-message">それだけじゃない……って、もしかして、この画面の全部を覚えるんですか！？</p>
     </div>
   </div>
@@ -76,28 +73,24 @@
   <div class="dialogue-line dialogue-line--maki">
     <img class="dialogue-avatar" src="../assets/characters/maki.webp" alt="馬木まきのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">馬木まき</p>
       <p class="dialogue-message">よかった！　全部正常です。これなら視察の準備はばっちりですね！</p>
     </div>
   </div>
   <div class="dialogue-line dialogue-line--ai">
     <img class="dialogue-avatar" src="../assets/characters/park-ai.webp" alt="ジュラシックパークAIのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">ジュラシックパークAI</p>
       <p class="dialogue-message">設備が動いていることは確認できました。でも、視察に来る方が期待しているのは、緑色のランプを見ることではありませんよね。</p>
     </div>
   </div>
   <div class="dialogue-line dialogue-line--maki">
     <img class="dialogue-avatar" src="../assets/characters/maki.webp" alt="馬木まきのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">馬木まき</p>
       <p class="dialogue-message">えっ……。恐竜を見ること、ですよね？　でも恐竜はちゃんといるし、車両も動くし……あれ、それだけでいいんでしょうか？</p>
     </div>
   </div>
   <div class="dialogue-line dialogue-line--ai">
     <img class="dialogue-avatar" src="../assets/characters/park-ai.webp" alt="ジュラシックパークAIのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">ジュラシックパークAI</p>
       <p class="dialogue-message">いいところに気づきました。その疑問を考えるために、まずは「製品」「サービス」「価値」の違いを知る必要があります。</p>
     </div>
   </div>
