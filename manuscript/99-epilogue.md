@@ -82,28 +82,24 @@
   <div class="dialogue-line dialogue-line--maki">
     <img class="dialogue-avatar" src="../assets/characters/maki.webp" alt="馬木まきのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">馬木まき</p>
       <p class="dialogue-message">ええっ！？　定時まであと五分なのに！　私、今日も帰れないんですか！？</p>
     </div>
   </div>
   <div class="dialogue-line dialogue-line--ai">
     <img class="dialogue-avatar" src="../assets/characters/park-ai.webp" alt="ジュラシックパークAIのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">ジュラシックパークAI</p>
       <p class="dialogue-message">まず影響を確認しましょう。対象は再建の検証に使っている試験環境です。実際の危険設備を制御するシステムではありません。</p>
     </div>
   </div>
   <div class="dialogue-line dialogue-line--maki">
     <img class="dialogue-avatar" src="../assets/characters/maki.webp" alt="馬木まきのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">馬木まき</p>
       <p class="dialogue-message">それなら、放っておいてもいい……わけじゃないですね。古いデータを最新だと思って試験したら困ります！</p>
     </div>
   </div>
   <div class="dialogue-line dialogue-line--ai">
     <img class="dialogue-avatar" src="../assets/characters/park-ai.webp" alt="ジュラシックパークAIのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">ジュラシックパークAI</p>
       <p class="dialogue-message">はい。確認できた事実と未確認のことを記録して、必要な担当者へ引き継ぎましょう。試験の完了判断も保留します。</p>
     </div>
   </div>
@@ -141,14 +137,12 @@
   <div class="dialogue-line dialogue-line--ai">
     <img class="dialogue-avatar" src="../assets/characters/park-ai.webp" alt="ジュラシックパークAIのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">ジュラシックパークAI</p>
       <p class="dialogue-message">一人がずっと残らなければ続かない仕組みなら、そこにも改善の余地があります。必要な情報と責任を、次の担当者へつなぎましょう。</p>
     </div>
   </div>
   <div class="dialogue-line dialogue-line--maki">
     <img class="dialogue-avatar" src="../assets/characters/maki.webp" alt="馬木まきのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">馬木まき</p>
       <p class="dialogue-message">そうか……！　私が帰れるかどうかも、特定の人に仕事が集中しない運営になっているかを考えるきっかけなんですね。</p>
     </div>
   </div>
@@ -256,28 +250,24 @@ AIによって作業を速くしても、その仕事の目的が曖昧なら、
   <div class="dialogue-line dialogue-line--ai">
     <img class="dialogue-avatar" src="../assets/characters/park-ai.webp" alt="ジュラシックパークAIのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">ジュラシックパークAI</p>
       <p class="dialogue-message">お疲れさまでした、まきさん。今日の作業は、必要な引継ぎまで確認できています。</p>
     </div>
   </div>
   <div class="dialogue-line dialogue-line--maki">
     <img class="dialogue-avatar" src="../assets/characters/maki.webp" alt="馬木まきのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">馬木まき</p>
       <p class="dialogue-message">やったー！　ついに定時退勤です！　……あれ？　こんなに普通に帰っていいんでしょうか？</p>
     </div>
   </div>
   <div class="dialogue-line dialogue-line--ai">
     <img class="dialogue-avatar" src="../assets/characters/park-ai.webp" alt="ジュラシックパークAIのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">ジュラシックパークAI</p>
       <p class="dialogue-message">必要な仕事が適切につながれば、一人だけがずっと残る必要はありません。明日も、価値のある仕事を続けましょう。</p>
     </div>
   </div>
   <div class="dialogue-line dialogue-line--maki">
     <img class="dialogue-avatar" src="../assets/characters/maki.webp" alt="馬木まきのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">馬木まき</p>
       <p class="dialogue-message">はいっ！　明日は恐竜にもシステムにも、できればおとなしくしていてほしいです！</p>
     </div>
   </div>
