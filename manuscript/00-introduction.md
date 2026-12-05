@@ -78,21 +78,18 @@ ITILは、デジタル製品とサービスのマネジメントに役立つ考�
   <div class="dialogue-line dialogue-line--maki">
     <img class="dialogue-avatar" src="../assets/characters/maki.webp" alt="馬木まきのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">馬木まき</p>
       <p class="dialogue-message">恐竜がいるテーマパークの運営担当って、楽しそうですね！　……システムの管理も私が担当するんですか？</p>
     </div>
   </div>
   <div class="dialogue-line dialogue-line--ai">
     <img class="dialogue-avatar" src="../assets/characters/park-ai.webp" alt="ジュラシックパークAIのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">ジュラシックパークAI</p>
       <p class="dialogue-message">はい。一緒にパークを支える仕組みを考えていきましょう。まずは、サービスが何を提供するものなのか、そこからです。</p>
     </div>
   </div>
   <div class="dialogue-line dialogue-line--maki">
     <img class="dialogue-avatar" src="../assets/characters/maki.webp" alt="馬木まきのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">馬木まき</p>
       <p class="dialogue-message">わかりました！　できれば恐竜にもシステムにも、暴れてほしくないんですけど……。</p>
     </div>
   </div>

@@ -84,16 +84,6 @@ code { font-family: ui-monospace, "Consolas", monospace; }
   right: -3.2mm;
   border-left-color: #69a6cc;
 }
-.dialogue-bubble .dialogue-speaker {
-  margin: 0 0 0.7mm;
-  font-weight: bold;
-  font-size: 8pt;
-  line-height: 1.4;
-  color: #894441;
-}
-.dialogue-line--ai .dialogue-speaker {
-  color: #166b97;
-}
 .dialogue-bubble .dialogue-message {
   margin: 0;
   font-size: 9pt;

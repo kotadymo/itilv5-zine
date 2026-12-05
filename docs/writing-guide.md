@@ -59,6 +59,7 @@
 - ジュラシックパークAI：右側、青系の吹き出し。アイコンは `assets/characters/park-ai.webp`。
 - 会話の設定は「はじめに」でまとめて説明する。各章では同じ説明を繰り返さず、技術解説の導入・理解確認の位置に短い対話を挿入する。
 - HTMLタグをMarkdown内に記述し、書式は `styles/book.css` の `.dialogue` 系クラスで統一する。HTMLの内側はMarkdownとして解釈されない場合があるため、セリフには `<p>` を使う。吹き出し内の発話には外側の「」を付けない。
+- **吹き出しの中に話者名を表示しない。** アイコンと左右の配置で話者を区別する。画像の `alt` と会話全体の `aria-label` には話者名を残し、代替テキストとしても識別できるようにする。
 - PDFの吹き出しはA5組版用（アイコン直径13mmの暫定設定）。GitHubのMarkdownプレビューではCSSが適用されないので、吹き出しの色・しっぽはPDF側で確認する。
 
 ### 会話ブロックの書き方
@@ -68,14 +69,12 @@
   <div class="dialogue-line dialogue-line--maki">
     <img class="dialogue-avatar" src="../assets/characters/maki.webp" alt="馬木まきのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">馬木まき</p>
       <p class="dialogue-message">これでパークは完成ですか？</p>
     </div>
   </div>
   <div class="dialogue-line dialogue-line--ai">
     <img class="dialogue-avatar" src="../assets/characters/park-ai.webp" alt="ジュラシックパークAIのアイコン" />
     <div class="dialogue-bubble">
-      <p class="dialogue-speaker">ジュラシックパークAI</p>
       <p class="dialogue-message">サービスとして提供できるかも確認しましょう。</p>
     </div>
   </div>
