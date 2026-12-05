@@ -11,7 +11,8 @@
 - [執筆時の注意・訂正](./corrections.md)
 - [公開資料での照合状況](./verification-dashboard.md)
 - [最終ファクトチェック：AI第一次レビュー（全15原稿の総括）](./final-fact-check.md)
-- [最終ファクトチェック：ITIL 95学習項目](./final-fact-check-itil-95.md)
+- [最終ファクトチェック：ITIL 95学習項目（無料公式資料との第二次照合）](./final-fact-check-itil-95.md)
+- [公式書籍等が必要な項目だけの確認リスト](./itil5-official-book-only-checklist-2026-12-06.md)
 - [最終ファクトチェック：映画39場面](./final-fact-check-film-39.md)
 - [出典URL・利用上の制限](./sources.md)
 

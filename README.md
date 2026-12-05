@@ -16,6 +16,7 @@
 - [第1回 全体校正・校閲レポート（2026年12月4日）](docs/editorial-review-2026-12-04.md)
 - [設計資料一覧（印刷物には収録しません）](docs/reference/README.md)
 - [最終ファクトチェック台帳：AI第一次レビュー（全15原稿・95学習項目・映画39場面）](docs/reference/final-fact-check.md)
+- [無料公式資料とのITIL 95項目の第二次照合と、公式書籍で残る事項](docs/reference/itil5-official-book-only-checklist-2026-12-06.md)
 - [はじめに（本書の案内とキャラクター紹介）](manuscript/00-introduction.md)
 - [プロローグ](manuscript/00-prologue.md)
 - [権利・出典の注意事項](docs/rights.md)
