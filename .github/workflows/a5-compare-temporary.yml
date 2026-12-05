@@ -1,0 +1,64 @@
+name: A5 typesetting comparison (temporary)
+on:
+  push:
+    branches:
+      - edit/address-external-editorial-review-6-8
+    paths:
+      - .github/workflows/a5-compare-temporary.yml
+  workflow_dispatch:
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout baseline main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: baseline
+      - name: Checkout edited manuscript
+        uses: actions/checkout@v4
+        with:
+          ref: edit/address-external-editorial-review-6-8
+          path: revised
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Japanese fonts and PDF tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk poppler-utils
+      - name: Install typesetting dependencies
+        working-directory: revised
+        run: npm install --no-audit --no-fund
+      - name: Share dependencies with baseline
+        run: cp -a revised/node_modules baseline/
+      - name: Build baseline A5 PDF
+        working-directory: baseline
+        run: npm run build
+      - name: Build revised A5 PDF
+        working-directory: revised
+        run: npm run build
+      - name: Report page counts and page sizes
+        shell: bash
+        run: |
+          set -euo pipefail
+          BASE="$(pdfinfo baseline/dist/itil5-jurassic-park.pdf | awk '/^Pages:/ {print $2}')"
+          NEW="$(pdfinfo revised/dist/itil5-jurassic-park.pdf | awk '/^Pages:/ {print $2}')"
+          echo "BASELINE_A5_PAGES=$BASE"
+          echo "REVISED_A5_PAGES=$NEW"
+          echo "A5_PAGE_DELTA=$((NEW-BASE))"
+          pdfinfo baseline/dist/itil5-jurassic-park.pdf | grep 'Page size'
+          pdfinfo revised/dist/itil5-jurassic-park.pdf | grep 'Page size'
+          echo "## A5 pagination" >> "$GITHUB_STEP_SUMMARY"
+          echo "Baseline (main): **$BASE pages**" >> "$GITHUB_STEP_SUMMARY"
+          echo "Revised: **$NEW pages**" >> "$GITHUB_STEP_SUMMARY"
+          echo "Change: **$((NEW-BASE)) pages**" >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload typeset PDFs
+        uses: actions/upload-artifact@v4
+        with:
+          name: a5-page-comparison
+          path: |
+            baseline/dist/itil5-jurassic-park.pdf
+            revised/dist/itil5-jurassic-park.pdf
+          retention-days: 7
