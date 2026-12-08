@@ -1,9 +1,9 @@
-<!-- 記事番号:49
-Bloggerタイトル:RecoveryとResolutionの違いとは？復旧完了の判断
-検索向け説明文:機能の回復と原因の解決、サービス再開の判断を区別する。ITIL 5を恐竜パークの物語でわかりやすく学べます。
+<!-- 記事番号: 049
+Bloggerタイトル: RecoveryとResolutionの違いとは？復旧完了の判断
+検索向け説明文: 機能の回復と原因の解決、サービス再開の判断を区別する。ITIL 5を恐竜パークの物語でわかりやすく学べます。
 ラベル:ITIL 5,ITIL入門,サービスマネジメント
 元原稿:manuscript/09.md
-状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
+状態: 第二次構成・文章レビュー／専門校閲・画像制作・Blogger表示確認前
 共通CSS:blog/css/blogger-dialogue.css
 アイキャッチ1枚と本文挿絵2枚は後から制作。未作成画像URLは使わない。
 -->
@@ -41,20 +41,20 @@ Bloggerタイトル:RecoveryとResolutionの違いとは？復旧完了の判断
 <p>改善する場合は、まず必要な成果を確認し、誰が次の作業をするのかを整理します。対応が完了したときの確認項目を先に決めておけば、途中で誤解が生まれにくくなります。状況が変わったときに見直せるよう、判断の根拠と引継ぎ事項も記録します。</p>
 <h3>【本書独自の演習】馬木まき、スイッチを入れる前に確認する</h3>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">通信の一時回復後も原因調査を続け、再発の制約を利用者へ伝えます。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">Recovery、Resolution、サービスの再開可否を区別して判断します。 判断の根拠も記録しておきましょう。</p></div></div>
 </div>
 <h3>「直った」を三つの状態に分ける</h3><p>故障した機能が再び動く状態と、原因が取り除かれた状態と、利用者が安心してサービスを再開できる状態は一致するとは限りません。例えば一時的な設定変更で通信が回復しても、なぜ停止したのかが未解明なら再発の可能性があります。</p><p>復旧確認では、影響を受けた機能が使えるか、他の機能に新しい問題を起こしていないか、運用担当者が状況を把握しているかを確認します。原因が残る場合は、回避策と制約を明記して問題管理につなげます。利用者に対しても、何が復旧したかと、引き続き注意が必要な点を区別して伝えましょう。</p>
 <p>復旧後の利用者への連絡では、「どの機能が使えるか」「何をまだ調査しているか」を区別して伝えます。業務上の制約が残る場合には、回避策と問い合わせ先を明確にしておくと混乱を減らせます。</p>
 <h3>復旧・解決・再開を分けた記録</h3><p>機能が一時的に回復しても原因が残る場合には、暫定的な制約と再発時の対応を記録します。技術者が復旧を報告する時刻と、利用者へサービス再開を案内する時刻が異なることもあります。誰が再開を承認し、何を確認したかを残しておけば、問題が再発した際の初動を改善できます。</p>
 <h3>再開の確認を誰が担当する？</h3><p>利用者にサービス再開を通知する前に、実際の業務が行えるかを担当部門と確かめます。技術的に使える状態と、安全に利用してよい状態が一致しない場合もあるため、残るリスクと制約を明確にします。</p>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>一時的にサービスが動けば、根本原因が解決したと必ず言える？</p>
-<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>いいえ。回復と解決は別で、再開条件も確認する。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
-<p><strong>正解：2。</strong>Recovery、Resolution、サービスの再開可否を区別して判断します。</p>
+<p><strong>問題：</strong>一時的な回避策で利用が再開できた。何が言える？</p>
+<ol><li>サービス回復と原因の解決は区別して判断する</li><li>根本原因は必ず解決済みである</li><li>問題管理の記録は直ちに削除する</li></ol>
+<p><strong>正解：1。</strong>Recovery、Resolution、サービスの再開可否を区別して判断します。</p>
 <h2>まとめ</h2>
-<ul><li>いいえ。回復と解決は別で、再開条件も確認する。</li><li>Recovery、Resolution、サービスの再開可否を区別して判断します。</li><li>通信の一時回復後も原因調査を続け、再発の制約を利用者へ伝えます。</li></ul>
-<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
+<ul><li>回復と解決は別で、再開条件も確認する。</li><li>Recovery、Resolution、サービスの再開可否を区別して判断します。</li><li>通信の一時回復後も原因調査を続け、再発の制約を利用者へ伝えます。</li></ul>
+<p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>
 <p>次回は<strong>「バリューストリームとは？仕事を端から端まで見るITIL入門」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>『ジュラシック・パーク』を題材とした非公式の学習記事です。馬木まきとAIによる会話および演習は架空設定です。権利者やPeopleCertによる公認・監修は受けていません。</small></p></aside>
 </article>
