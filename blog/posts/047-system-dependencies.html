@@ -1,9 +1,9 @@
-<!-- 記事番号:47
-Bloggerタイトル:システムの依存関係とは？変更の影響範囲を見抜く
-検索向け説明文:一つの操作が複数の機能に与える影響を確認する。ITIL 5を恐竜パークの物語でわかりやすく学べます。
+<!-- 記事番号: 047
+Bloggerタイトル: システムの依存関係とは？変更の影響範囲を見抜く
+検索向け説明文: 一つの操作が複数の機能に与える影響を確認する。ITIL 5を恐竜パークの物語でわかりやすく学べます。
 ラベル:ITIL 5,ITIL入門,サービスマネジメント
 元原稿:manuscript/09.md
-状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
+状態: 第二次構成・文章レビュー／専門校閲・画像制作・Blogger表示確認前
 共通CSS:blog/css/blogger-dialogue.css
 アイキャッチ1枚と本文挿絵2枚は後から制作。未作成画像URLは使わない。
 -->
@@ -57,17 +57,17 @@ Bloggerタイトル:システムの依存関係とは？変更の影響範囲を
 <p>また、<strong>試験項目に合格したことと、パークの一般向けサービスを再開してよいことは別</strong>である。</p>
 <p>再開の判断には、現在の現場の状況や必要な専門的承認が関係する。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">認証システムの変更では、VPN、メール、社内ポータルなど利用するサービスへの影響を調査します。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">一つの変更が複数のサービスへ伝わる依存関係を把握しましょう。 判断の根拠も記録しておきましょう。</p></div></div>
 </div>
 <h3>影響の範囲を確認する順番</h3><p>変更する機器と直接接続しているシステムを洗い出し、その先で利用されるサービスや業務を確認します。例えば認証基盤の変更はログインだけでなく、利用者の申請や承認の業務にも影響することがあります。構成図を更新するだけでなく、担当部署へ確認し、変更後に何をテストするかを決めることが重要です。</p>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>単体の機器を変更するとき、接続先への影響を調べなくてよい？</p>
-<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>いいえ。依存先と影響範囲を確認する。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
+<p><strong>問題：</strong>認証基盤の変更前に確認したい情報は？</p>
+<ol><li>変更担当者の作業時間のみ</li><li>認証基盤に依存するサービスとその影響</li><li>変更対象機器の価格のみ</li></ol>
 <p><strong>正解：2。</strong>一つの変更が複数のサービスへ伝わる依存関係を把握しましょう。</p>
 <h2>まとめ</h2>
-<ul><li>いいえ。依存先と影響範囲を確認する。</li><li>一つの変更が複数のサービスへ伝わる依存関係を把握しましょう。</li><li>認証システムの変更では、VPN、メール、社内ポータルなど利用するサービスへの影響を調査します。</li></ul>
-<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
+<ul><li>依存先と影響範囲を確認する。</li><li>一つの変更が複数のサービスへ伝わる依存関係を把握しましょう。</li><li>認証システムの変更では、VPN、メール、社内ポータルなど利用するサービスへの影響を調査します。</li></ul>
+<p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>
 <p>次回は<strong>「テストの種類と受入基準とは？本番復旧前の確認」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>『ジュラシック・パーク』を題材とした非公式の学習記事です。馬木まきとAIによる会話および演習は架空設定です。権利者やPeopleCertによる公認・監修は受けていません。</small></p></aside>
 </article>
