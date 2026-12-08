@@ -10,7 +10,7 @@ Bloggerタイトル: バリューストリームとは？仕事を端から端�
 <article class="itil5-series-article">
 <p><strong>今回のテーマは「バリューストリームとは？仕事を端から端まで見るITIL入門」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p>
 <p>馬木まきと恐竜型AIによる会話は、映画を題材にした架空の演習です。実際の業務でも応用できる考え方を、物語から段階的に整理します。</p>
-<h2>物語：恐竜パークで考えてみよう</h2><p>制御室からの連絡が現場へ届くまでに何度も担当者が変わり、情報が欠けていました。まきは仕事全体の流れを描きます。</p><p>ネドリーによる設備停止、アーノルドの再起動、エリーの復電を経ても、島の危険は終わっていない。グラントは子どもたちを守ってビジターセンターへ向かい、ハモンドたちは連絡と救援の手段を探している。</p>
+<h2>物語：恐竜パークで考えてみよう</h2><p>架空の演習では、制御室から現場へ連絡する際に担当者が変わり、情報が欠ける状況を想定し、まきは仕事全体の流れを描きます。</p><p>ネドリーによる設備停止、アーノルドの再起動、エリーの復電を経ても、島の危険は終わっていない。グラントは子どもたちを守ってビジターセンターへ向かい、ハモンドたちは連絡と救援の手段を探している。</p>
 <p>アーノルドが戻らない理由、現場の人々の所在、どの機能が使えるかは、誰にも一度に把握できない。<strong>電力の復帰、扉や電話の機能回復、救援の要請は、別々の担当者が担う仕事</strong>である。</p>
 <p>誰から誰へ情報が渡れば、次の行動が可能になるのか。第10章では、離れた場所にいる人々の仕事を、救援という成果へつながる一つの流れとして見る。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
@@ -25,7 +25,7 @@ Bloggerタイトル: バリューストリームとは？仕事を端から端�
 <p>第5章ではITILバリューシステムとバリューチェーンを学び、第6章では組織をどう動かすかというオペレーティングモデルを扱った。</p>
 <p>では、ある具体的な要求に応えるため、組織の中で仕事はどうつながるのだろうか。</p>
 <p>そこで役立つのが、<strong>バリューストリーム（Value Stream）</strong>である。</p>
-<p>ITIL 5におけるバリューストリームは、<strong>特定の需要や機会に応え、顧客やその他の利害関係者のために価値を生み出す、活動・仕事の流れのつながり</strong>として理解できる。</p>
+<p>ITIL 5におけるバリューストリームは、<strong>組織がサービス消費者にプロダクトやサービスを創出・提供するために用いる一連のステップ。特定の需要や機会から価値に至る仕事の流れとして捉えます</strong>として理解できる。</p>
 <p>たとえば、利用者から「案内システムが使えない」という問い合わせが来たとする。</p>
 <p>受付した人が記録する。担当者が状況を調べる。必要に応じて別のチームへ引き継ぐ。技術的な対応が行われる。利用者が再び案内を使えるようになったことを確認する。</p>
 <p>これらは、一つの部署の中だけで終わるとは限らない。</p>
@@ -49,7 +49,7 @@ Bloggerタイトル: バリューストリームとは？仕事を端から端�
 <p>そのために必要な技術的な機能として、通信、情報の記録、担当者への通知、連絡先の確認などが考えられる。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">バリューストリームでは一人ひとりの作業ではなく、利用者に価値が届くまでの流れを見ます。 判断の根拠も記録しておきましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">まず、誰にどんな成果を届けるのかを決めましょう。そのうえで、開始から成果までの活動と引継ぎを整理します。</p></div></div>
 </div>
 <h3>部署ではなく利用者の依頼を起点に見る</h3><p>バリューストリームを考えるときは、一つひとつの作業の忙しさよりも、依頼が始まってから利用者に成果が届くまでの経路を見ることが役立ちます。担当が変わるところで必要な情報が失われたり、同じ確認が何度も行われたりしていないかを確かめましょう。</p><p>たとえば新入社員がPCを使い始めるまでには、申請、承認、機器の準備、アカウント発行、利用者への案内などがつながっています。どの工程も予定どおりでも、その間に長い待ち時間があれば全体としては遅くなります。作業の流れをつないで見ることが改善の第一歩です。</p>
 <h3>待ち時間を見えるようにする</h3><p>部署ごとの作業時間が短くても、引継ぎのための待ち時間が長ければ利用者の問題は解決しません。流れを描く際は、実際に作業している時間、順番待ちしている時間、やり直しに費やした時間を分けて記録します。工程を増やす前に不要な手戻りを減らせないかを検討することが大切です。</p>

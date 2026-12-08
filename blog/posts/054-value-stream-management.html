@@ -10,16 +10,15 @@ Bloggerタイトル: バリューストリーム管理とは？ワークフロ�
 <article class="itil5-series-article">
 <p><strong>今回のテーマは「バリューストリーム管理とは？ワークフローを改善する」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p>
 <p>馬木まきと恐竜型AIによる会話は、映画を題材にした架空の演習です。実際の業務でも応用できる考え方を、物語から段階的に整理します。</p>
-<h2>物語：恐竜パークで考えてみよう</h2><p>フロー図を作った後も、引継ぎの遅延は続いています。まきは図を描くだけで仕事が変わるわけではないと気づきます。</p><p>ネドリーによる設備停止、アーノルドの再起動、エリーの復電を経ても、島の危険は終わっていない。グラントは子どもたちを守ってビジターセンターへ向かい、ハモンドたちは連絡と救援の手段を探している。</p>
-<p>アーノルドが戻らない理由、現場の人々の所在、どの機能が使えるかは、誰にも一度に把握できない。<strong>電力の復帰、扉や電話の機能回復、救援の要請は、別々の担当者が担う仕事</strong>である。</p>
-<p>誰から誰へ情報が渡れば、次の行動が可能になるのか。第10章では、離れた場所にいる人々の仕事を、救援という成果へつながる一つの流れとして見る。</p>
+<h2>物語：恐竜パークで考えてみよう</h2><p>フロー図を作った後も、引継ぎの遅延は続いています。まきは図を描くだけで仕事が変わるわけではないと気づきます。</p><p>映画の救援場面では、電力や電話の機能が戻り、グラントが救援を求めます。第050記事ではこの一連の仕事を援助に至る流れとして見ました。ここでは、まきがその流れを継続的に点検する架空の演習を考えます。</p>
+<p>まきは、連絡を送った時刻と、次の担当が引き受けた時刻を試験記録で比べます。電話を直す作業が速くなっても、担当者に要請が伝わるまでに長く待つのなら、困っている人の状況は変わりません。そこで、誰が待ち時間を調べ、どの情報を改善後も追うかを決めました。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">マップが完成したら、改善は終わりですか？</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">実際の流れを測り、ボトルネックと成果を確認して継続的に改善します。</p></div></div>
 </div>
 <!-- 本文挿絵1：バリューストリーム管理とは？ワークフローを改善すると馬木まきのオリジナル場面 -->
 <h2>ITIL 5の考え方を解説</h2><p>特に大切なのは、<strong>「流れを描くだけでなく成果と滞留を管理し改善を続ける」</strong>という視点です。記事のテーマに関係する概念を整理し、パークの状況で確かめていきましょう。</p>
-<h3>バリューストリーム管理とは何か</h3><p><strong>バリューストリーム管理（Value Stream Management）</strong>は、仕事の流れを継続的に把握し、分析し、改善していくための管理の考え方である。</p>
+<h3>バリューストリーム管理とは何か</h3><p>この記事では<strong>バリューストリーム管理（Value Stream Management）</strong>を、仕事の流れを継続的に把握・分析し、改善につなげる考え方として扱う。</p>
 <p>マッピングと管理は、関係するが同じではない。</p>
 <p>マッピングで一度仕事の流れを描けたとしても、その後に仕事のやり方が変われば、図だけが古くなってしまうかもしれない。</p>
 <p>また、課題が見つかっても、担当者や改善の優先順位が決まっていなければ、改善は進まない。</p>
@@ -49,7 +48,7 @@ Bloggerタイトル: バリューストリーム管理とは？ワークフロ�
 <p>流れそのものを見直すことが必要なのだ。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">実際の流れを測り、ボトルネックと成果を確認して継続的に改善します。 判断の根拠も記録しておきましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">まずは依頼の開始から完了までを追い、どこで待つのか、誰にどんな成果が届くのかを記録しましょう。判断の根拠も残しておきましょう。</p></div></div>
 </div>
 <h3>描いた後のバリューストリームをどう管理する？</h3><p>一度きれいなフロー図を作っても、実際の仕事が改善したとは限りません。依頼の完了までの時間、手戻り、情報の引継ぎ、例外処理などを継続的に確認し、ボトルネックを見つけます。たとえば部署間の承認待ちが最も長ければ、その原因と必要性を関係者で検討します。</p><p>ただし、待ち時間を減らすために重要な安全確認や承認を省略してはいけません。利用者への価値と組織の制約を両方確認し、改善の前後を比較します。図は現場が状況を共有するための道具であり、管理の目的そのものではありません。</p>
 <h3>改善は一度の測定で終わらない</h3><p>改善した流れが定着しているかを確認するため、定期的に同じ方法で所要時間や利用者の成果を測りましょう。</p>
