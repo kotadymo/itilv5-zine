@@ -1,0 +1,106 @@
+<!--
+Blogger投稿管理メモ（公開時には削除）
+記事番号: 002
+記事タイトル: システムが正常でもサービスが失敗するのはなぜ？ITIL 5で学ぶ価値と成果
+説明文: システムの稼働率が高くても利用者が満足できないのはなぜ？ITIL 5の視点で、サービスの価値、アウトプットと成果、利用者体験、運用指標の考え方を恐竜パークの物語で解説。
+ラベル: ITIL 5, ITIL入門, サービスマネジメント, サービス品質
+元原稿: manuscript/00-prologue.md
+状態: レビュー待ち／Blogger未投稿
+共通CSS: blog/css/blogger-dialogue.css（Bloggerのテーマに追加）
+アイキャッチ制作案: 熱帯の恐竜テーマパーク管理室、サファリベスト姿の馬木まきが緑色の監視画面と窓外の来園者を見比べる。オリジナルイラスト。ロゴや映画の場面の直接再現を避ける。
+本文挿絵案1: 運行中のツアー車両と案内に困る来園者を対比する場面。alt="ツアー車両は正常に運行しているが、案内不足で困る来園者"
+本文挿絵案2: 「設備の稼働」→「サービス提供」→「利用者の成果」を表すオリジナル概念図。alt="設備の正常稼働だけでは利用者の成果は保証されないことを表した図"
+画像が完成するまでは画像用のHTMLコメントのみ残す。吹き出しのアイコン画像はBloggerに登録済みのURLを利用。
+-->
+<article class="itil5-series-article">
+  <p><strong>システムが正常に動いているのに、利用者から不満が出る。</strong>そんな経験はありませんか？　障害が発生していないことと、サービスが期待どおり役立っていることは同じではありません。</p>
+  <p>ITIL 5（ITIL Version 5）では、デジタル製品やサービスを、技術の動作だけではなく<strong>利用者が得られる成果や価値</strong>から考えます。今回は恐竜テーマパークに配属された馬木まきとともに、稼働率だけではわからない「サービスの成功」を考えます。</p>
+
+  <h2>物語：監視画面は全部「正常」。でも本当に大丈夫？</h2>
+  <p>海の向こうに緑の島が見えてきました。今日からこの島のテーマパークで働く馬木まきは、サファリシャツの襟を整え、スタッフ証を首から下げます。肩書きは「パーク運営担当」。恐竜を見る仕事だと思っていたのに、案内されたのはモニターが壁一面に並ぶ管理センターでした。</p>
+  <p>電気柵の状態、ツアー車両の位置、通信設備、点検予定。どの画面にも細かな数字が並んでいます。間もなく外部の専門家が開園前の視察に訪れるため、運営状況を確かめるのが今日の仕事です。</p>
+  <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">あの、私の仕事って恐竜を見守ることじゃないんですか？　画面がいっぱいあるんですけど……。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">おはようございます、まきさん。運営を支援するジュラシックパークAIです。恐竜だけでなく、来園者が安全に過ごすための仕組みも見守る必要があります。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">と、とりあえず異常がないか確認します！　車両、正常。電気柵、正常。通信、正常……全部緑色ですね！</p></div></div>
+</div>
+  <p>まきはほっと胸をなで下ろしました。故障を知らせる警告は見当たりません。予定表にも大きな遅延はありません。ところが、AIは別の画面を示しました。</p>
+  <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">もし視察に来た人が集合場所を見つけられなかったらどうでしょう。車両が走っていても、乗ることができません。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">たしかに……。それなら恐竜を見るという目的を達成できないですね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">では、電気柵の表示が正常でも、避難方法をスタッフが知らなかったら？</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">設備だけ正常でも、安心して楽しめるサービスとは言えません！</p></div></div>
+</div>
+  <p>まきは監視画面から、窓の向こうのツアー乗り場へ視線を移しました。彼女が確認すべきなのは、数字の緑色だけではなかったのです。</p>
+  <!-- 本文挿絵1をここへ配置 -->
+  <p>この物語はITILを学ぶための架空の運営演習です。映画に登場する設備や状況をヒントにしていますが、馬木まきとAIの会話や確認作業は独自の設定です。</p>
+
+  <h2>ITIL 5の解説：システムの正常稼働とサービスの成功は違う</h2>
+  <p>管理センターが見ていたのは主に<strong>設備の動作状態</strong>です。システムの監視は欠かせませんが、利用者が望む結果まで直接示してくれるとは限りません。</p>
+  <p>たとえば「ツアー車両が予定時刻に出発した」という情報は重要です。しかし、来園者が出発場所にたどり着けなければ、運行実績がよくても満足できません。「機器の状態」と「サービスの成果」は、切り分けて確認する必要があります。</p>
+
+  <h3>何が提供されたかと、何が達成されたか</h3>
+  <p>この違いを整理する手掛かりになるのが、<strong>アウトプット（提供されたもの）</strong>と<strong>アウトカム（得られた成果）</strong>です。ここでは初心者向けに、日常的な言葉に置き換えて説明します。</p>
+  <table>
+    <thead><tr><th>視点</th><th>恐竜パークの例</th><th>確認したい問い</th></tr></thead>
+    <tbody>
+      <tr><td>設備の状態</td><td>車両の制御システムに異常がない</td><td>正しく動作しているか？</td></tr>
+      <tr><td>アウトプット</td><td>見学ツアーが実施された</td><td>何を提供したか？</td></tr>
+      <tr><td>アウトカム</td><td>来園者が安全に恐竜を観察できた</td><td>期待する成果を得られたか？</td></tr>
+    </tbody>
+  </table>
+  <p>この三つは関係していますが、同一ではありません。車両が動かなければツアーは成立しにくい一方、車両さえ動けば来園者の目的が必ず達成されるわけでもないのです。</p>
+  <p>「設備の正常稼働」を軽視してよいという意味ではありません。むしろ正常稼働はサービスの土台であり、その上に案内、スタッフの対応、利用者の理解、安全対策などが重なります。</p>
+
+  <h3>価値は利用者の状況によって変わる</h3>
+  <p>同じ恐竜ツアーに参加しても、家族連れは子どもの安全を、研究者は観察しやすさを、海外からの観光客は言語のわかりやすさを重視するかもしれません。運営側が「予定どおり車両を走らせた」と説明しても、それだけで全員の期待に応えたことにはなりません。</p>
+  <p>ITILでは、サービス提供者が一方的に価値を作って渡すのではなく、利用者や関係者とのやり取りを通じて価値を生み出す<strong>価値共創</strong>という考え方を重視します。</p>
+  <p>来園者の声、スタッフの気づき、問い合わせ内容などは、単なる感想ではありません。「何を改善すると、利用者にとって価値が高まるか」を考えるための情報です。</p>
+
+  <h3>ITILの視点で何を測ればよい？</h3>
+  <p>設備の稼働率だけを追うと、サービスの見落としが生じることがあります。次のように複数の観点を組み合わせると、判断が具体的になります。</p>
+  <ul>
+    <li><strong>技術の状態：</strong>車両の稼働率、通信障害の有無、設備の点検状況</li>
+    <li><strong>サービス提供の状態：</strong>ツアーの実施率、集合場所での案内、問い合わせへの対応時間</li>
+    <li><strong>利用者の成果：</strong>参加者が目的の見学を完了できたか、安全に参加できたか</li>
+    <li><strong>利用者の体験：</strong>案内のわかりやすさ、待ち時間への納得感、不安や困りごとの有無</li>
+  </ul>
+  <p>これらはパーク運営を考えるための例であり、ITIL公式が一律に要求する指標一覧ではありません。実際にはサービスの目的に合わせ、測りやすさだけでなく改善に使えるかどうかを考えて選びます。</p>
+  <!-- 本文挿絵2をここへ配置 -->
+
+  <h2>実際の仕事で考える：社内システムは「動いている」だけで十分？</h2>
+  <p>職場の経費精算システムを例にしてみましょう。サーバーの稼働率は高く、ログインも可能です。それでも、申請画面が複雑で入力ミスが続き、締切日に承認が間に合わない社員が多ければ、業務を支えるという目的を十分に果たしていません。</p>
+  <p>担当者が「稼働率は99.9％でした」と説明するだけでは、経理部門や利用者が困っている理由は見えてきません。まず、どの工程で時間がかかるのか、どの操作で問い合わせが増えるのか、承認が遅れる原因は何かを確認します。</p>
+  <p>改善策は必ずしも大規模なシステム改修とは限りません。説明文を直す、承認ルートを整理する、FAQを更新するだけでも成果が出る可能性があります。改善後は申請の完了率や手戻り件数などを見て、実際に使いやすくなったかを確かめます。</p>
+  <p>重要なのは、<strong>「異常がない」から「利用者が目的を達成できている」へ、確認する問いを広げること</strong>です。ただし、安全性や法令順守に関わる業務では、体験や効率の改善とは別に必要な統制を維持しなければなりません。</p>
+  <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">緑のランプが並んでいても、仕事が終わらず困っている人がいるかもしれないんですね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">はい。数値の先にいる利用者を想像し、実際の声と結果で確かめることが大切です。</p></div></div>
+</div>
+
+  <h3>理解度チェック</h3>
+  <p><strong>問題：</strong>見学ツアーの車両はすべて正常に動作しています。しかし案内がわかりにくく、予約者の多くがツアーに参加できませんでした。サービス改善のために最初に重視したい確認事項はどれでしょうか。</p>
+  <ol>
+    <li>車両の稼働状況だけを確認し、問題はないと判断する。</li>
+    <li>参加できなかった理由や案内の流れを調べ、利用者が望む成果に着目する。</li>
+    <li>車両の台数だけを増やし、案内は変更しない。</li>
+  </ol>
+  <p><strong>答え：2。</strong>機器が動いていることは重要ですが、それだけでは利用者がサービスの価値を得たかはわかりません。サービスの利用過程と成果を確認し、原因に合う改善を考えます。</p>
+
+  <h2>まとめ：緑色のランプの向こうを見る</h2>
+  <p>今回は、ITIL 5を学ぶ入口として「正常稼働」と「サービスの成功」の違いを考えました。</p>
+  <ul>
+    <li>システムの正常稼働は重要だが、それだけでサービスの成功を証明できない。</li>
+    <li>アウトプットとアウトカムを区別し、何を提供したかだけでなく何を達成したかを見る。</li>
+    <li>価値は利用者の目的や状況によって異なり、関係者とともに生み出される。</li>
+    <li>技術・サービス提供・利用者の成果・体験を組み合わせて改善点を探す。</li>
+  </ul>
+  <p>馬木まきが見るべきものは、監視画面の色だけではありません。来園者が安全に恐竜を見られるか、困ったときに助けを求められるか。その問いが、パークを支えるサービスマネジメントの出発点になります。</p>
+  <p>次回は<strong>「プロダクトとサービスの違いとは？」</strong>。恐竜が存在することと、恐竜を見学できるサービスを提供することは、どう違うのでしょうか。</p>
+
+  <aside>
+    <h3>参考情報</h3>
+    <p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154/" target="_blank" rel="noopener noreferrer">PeopleCert公式：ITIL Foundation（Version 5）</a></p>
+    <p><small>本記事は映画『ジュラシック・パーク』を学習の着想として使用した非公式コンテンツです。映画の権利者およびPeopleCertによる公認・監修を受けていません。登場する馬木まきとAIの会話・演習は架空の設定です。</small></p>
+  </aside>
+</article>
