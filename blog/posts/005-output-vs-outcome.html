@@ -1,0 +1,89 @@
+<!--
+記事番号: 005
+Bloggerタイトル: アウトプットとアウトカムの違いとは？ITIL 5で学ぶ成果の考え方
+検索向け説明文: ITIL 5のアウトプット（Output）とアウトカム（Outcome）の違いを恐竜パークや社内システムで解説。成果物と利用者が得る成果、測定指標の選び方を初心者向けに整理します。
+ラベル: ITIL 5, ITIL入門, サービスマネジメント, アウトカム
+元原稿: manuscript/01.md
+ステータス: レビュー待ち・Blogger未投稿
+共通CSS: blog/css/blogger-dialogue.css
+アイキャッチ案: 探検家姿の馬木まきがツアー車両の運行記録と視察者の体験メモを並べ、恐竜型AIが指差すオリジナルイラスト。
+挿絵1案: 恐竜が卵から生まれる研究室と、見学する視察者を対比。alt="研究開発のアウトプットと見学者が得るアウトカムの違い"
+挿絵2案: 「活動→アウトプット→アウトカム」の流れを示すオリジナル図。alt="活動から生まれたアウトプットがアウトカムにつながる流れ"
+画像未制作。挿絵位置はコメントで指定し、未制作画像へのリンクは埋め込まない。
+-->
+<article class="itil5-series-article">
+<p><strong>アウトプットとアウトカムの違いを一言で表すなら、「活動から生まれたもの」と「それによって関係者が得た結果」の違いです。</strong> ITIL 5では、サービスを評価するとき、作ったものや実施した作業だけでなく、利用者にとってどんな成果が実現したのかを考えます。</p>
+<p>たとえば「マニュアルを100ページ作った」「問い合わせを50件処理した」という報告は、それだけでは利用者の問題が解決したかを教えてくれません。今回は映画『ジュラシック・パーク』の場面を使い、アウトプットとアウトカムを見分ける方法と、仕事での使い方を学びましょう。</p>
+
+<h2>物語：恐竜を再生した！ では、ツアーは成功？</h2>
+<p>島の研究施設では、恐竜を再生するための技術が使われています。映画では、訪れた専門家たちが卵の孵化を見る場面が描かれます。失われた生き物を現代によみがえらせたことは、それ自体が大きな研究開発上の成果です。</p>
+<p>運営担当の馬木まきは、サファリベストのポケットからペンを取り出し、報告書の「達成事項」に記入しました。「恐竜の再生に成功」「見学車両の運行を開始」「施設の案内資料を準備」。項目はどんどん増えていきます。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+  <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">できたことがこんなにあります！ 報告書は大成功って書いてもいいですよね？</p></div></div>
+  <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">研究開発の成果は確かにあります。でも、見学サービスの成功は別に確かめる必要があります。</p></div></div>
+  <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">恐竜を再生できたのに、まだ成功とは言えないんですか？</p></div></div>
+</div>
+<p>映画の見学ツアーでは車両が進んでも、期待した恐竜が思った場所に現れないことがあります。研究室で生まれた恐竜を、来園者が確実に見ることができるわけではありません。</p>
+<p>まきは報告書を見直しました。研究開発の成果と、ツアー参加者が得る体験を同じ欄に書いていたことに気づいたのです。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+  <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">どの活動について評価するかを先に決めましょう。研究で恐竜が生まれたことと、見学者が学びを得られたことは、別の観点です。</p></div></div>
+  <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">では、私の報告書も『作ったもの』と『それで実現できたこと』を分けて書きます！</p></div></div>
+</div>
+<p>「何を生み出したのか」「誰に、どのような結果をもたらしたのか」。二つの問いを分けるだけで、報告書の意味が変わってきました。</p>
+<!-- 本文挿絵1：研究開発と見学体験の対比 -->
+
+<h2>ITIL 5の解説：アウトプットとアウトカムを定義する</h2>
+<h3>アウトプットとは、活動から生み出されたもの</h3>
+<p><strong>アウトプット（Output）</strong>とは、活動から生み出された有形または無形の成果物のことです。完成した機器のような物だけでなく、報告書、プログラム、調査結果、実施した案内など、活動の結果として生み出されたものを考えます。</p>
+<p>「何を作ったか」「何を実施したか」という問いに答えるものが中心です。恐竜を再生する研究開発活動なら、再生された恐竜や研究記録はアウトプットの例として考えられます。</p>
+<p>ただし、どの活動に注目するかによってアウトプットは変わります。研究施設の仕事と、来園者向けツアーの仕事を一つに混ぜないようにしましょう。</p>
+
+<h3>アウトカムとは、アウトプットによって可能になった結果</h3>
+<p><strong>アウトカム（Outcome）</strong>は、一つ以上のアウトプットによって可能になった、関係者にとっての結果です。見学ツアーなら、来園者が恐竜を安全に観察し、知識を深めたり、期待した体験を得たりすることがアウトカムの例になります。</p>
+<p>アウトカムは、単に「満足した」という主観的な感想だけではありません。業務を完了できるようになった、意思決定が早くなった、必要な知識を得た、といった具体的な結果も含まれます。</p>
+<p>研究開発活動のアウトプットである恐竜の再生は、見学サービスを実現するための重要な土台になります。しかし、恐竜が誕生しただけでは見学者が学びを得るとは限りません。案内や運行など、別の活動が必要なのです。</p>
+
+<h3>表で比較：どの活動を見るかが重要</h3>
+<table>
+<thead><tr><th scope="col">対象の活動</th><th scope="col">アウトプットの例</th><th scope="col">アウトカムの例</th></tr></thead>
+<tbody>
+<tr><td>恐竜再生の研究</td><td>再生された恐竜、研究記録</td><td>新しい展示・研究が可能になる</td></tr>
+<tr><td>見学ツアー運営</td><td>案内の実施、見学機会の提供</td><td>参加者が観察や学習を行える</td></tr>
+<tr><td>設備の点検</td><td>点検結果、異常の報告</td><td>必要な保全対応を判断できる</td></tr>
+</tbody>
+</table>
+<p>これらはITILの概念を理解するための分析例であり、映画のパークが実際にこの指標を管理していたという意味ではありません。アウトプットとアウトカムは「どちらが偉いか」を比較する言葉でもありません。双方をつなげて考えることに意味があります。</p>
+<p>アウトプットが存在しなければ実現しないアウトカムもあります。反対に、完成物ができたとしても、利用方法や周辺環境が整わなければ望む結果につながらない場合があります。</p>
+<!-- 本文挿絵2：活動→アウトプット→アウトカム -->
+
+<h3>アウトプットだけを目標にすると何が起きる？</h3>
+<p>運営チームの目標が「案内資料を10冊作ること」だけだったらどうでしょう。資料が完成した段階で仕事は終わったように見えます。しかし、内容が古い、文字が小さい、必要な場所で見られない、という状態なら、利用者は困ったままです。</p>
+<p>アウトプットを数える指標は作業の進み具合を把握するのに便利ですが、それだけでは成果の実現を保証しません。利用者が必要な情報を見つけられるか、誤った操作が減ったかなども確かめる必要があります。</p>
+<p>これは数値による管理をやめるという話ではありません。作業量を表す指標と、利用者の成果を表す指標を組み合わせることが有効なのです。</p>
+
+<h2>実際の仕事では？ 社内ヘルプデスクを例にする</h2>
+<p>ある会社のヘルプデスクが毎月1,000件の問い合わせを処理したとします。「1,000件対応した」という報告は重要ですが、回答を受けた社員が自分の業務を再開できたかは別に確認したいところです。</p>
+<p>例えば、パスワードの再設定手順を案内したことは活動のアウトプットとして整理できます。一方、社員が無事にログインでき、作業を続けられるようになったことは、期待するアウトカムに近い結果です。</p>
+<p>対応件数だけを増やすと、担当者は処理を急ぎ、同じ問い合わせが繰り返される原因に目を向けにくくなる可能性があります。問い合わせ後の解決状況や再問い合わせ件数を確認すると、サービス改善のヒントになります。</p>
+<p>ただし、業務再開までの時間にはネットワークや利用者の操作など複数の要因が関わります。すべてをヘルプデスク一部門の責任にするのではなく、関係者とともに結果を振り返ることが大切です。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+  <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">『問い合わせをたくさん処理しました！』だけでは、お客様の仕事が進んだかはわからないんですね。</p></div></div>
+  <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">はい。どんな成果を期待しているのかを先に決めてから、必要な活動や成果物を考えると整理しやすくなります。</p></div></div>
+</div>
+
+<h3>理解度チェック</h3>
+<p><strong>問題：</strong>パークのスタッフが見学者向けの案内資料を作成しました。このとき、「資料を作成したこと」と「見学者が安全な見学方法を理解できたこと」は、それぞれ何に当たるでしょうか。</p>
+<ol><li>両方ともアウトプット</li><li>前者がアウトプット、後者がアウトカム</li><li>前者がアウトカム、後者がアウトプット</li></ol>
+<p><strong>答え：2。</strong>資料という成果物ができたことと、その資料を通じて利用者が望む結果を得たことを区別します。作成後は、実際に理解されているかを確認することが重要です。</p>
+
+<h2>まとめ：何を作ったかだけでなく、何が変わったかを見る</h2>
+<ul>
+<li>アウトプットは、活動によって生み出された有形・無形の成果物。</li>
+<li>アウトカムは、そのアウトプットによって可能になった関係者にとっての結果。</li>
+<li>研究開発・運営・点検など、対象にする活動によってアウトプットの例は変わる。</li>
+<li>作業量と実際の成果を組み合わせて確認すると、改善につながる。</li>
+</ul>
+<p>恐竜を再生することは大きな成果です。しかし、その先にいる人が何を得られたかを考えることで、パークは「作る」段階から「価値を届ける」段階へ進めます。</p>
+<p>次回は<strong>「ITILの価値共創とは？ コストとリスクも考えよう」</strong>。同じ恐竜ツアーでも、人によって価値の感じ方が違う理由を考えます。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/" target="_blank" rel="noopener noreferrer">PeopleCert公式サイト</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式記事です。登場する馬木まきとAIの会話、分析例は架空の設定です。映画の権利者・PeopleCertによる公認、監修は受けていません。</small></p></aside>
+</article>
