@@ -9,7 +9,7 @@ Bloggerタイトル: RTO・RPOとは？災害復旧計画との違いも解説
 -->
 <article class="itil5-series-article">
 <p><strong>今回のテーマは「RTO・RPOとは？災害復旧計画との違いも解説」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
-<h2>物語：恐竜パークで何が起こった？</h2><p>パークの記録システムが停止した場合、いつまでに使える状態へ戻し、どの時点のデータまで取り戻すかを検討しています。</p><p>悪天候は移動や視界を妨げ、現場の捜索と救助を難しくする。電気柵停止の原因は暴風雨ではなく<strong>ネドリーの妨害</strong>だが、複数の問題が重なることで必要な判断は複雑になる。</p>
+<h2>物語：恐竜パークで何が起こった？</h2><p>【架空の演習】映画で描かれた危機を題材に、パークの記録システムが停止した状況を想定します。いつまでに使える状態へ戻し、どの時点のデータまで取り戻すかを考えてみましょう。</p><p>悪天候は移動や視界を妨げ、現場の捜索と救助を難しくする。電気柵停止の原因は暴風雨ではなく<strong>ネドリーの妨害</strong>だが、複数の問題が重なることで必要な判断は複雑になる。</p>
 <p>見学ツアーの運行再開を急ぐべきなのか。それとも、まず負傷者や行方のわからない人を探すべきなのか。<strong>この時点で優先されるのは、人命と安全を守る行動</strong>である。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">RTOとRPOって、どちらも復旧までの時間ですか？</p></div></div>
@@ -30,6 +30,7 @@ Bloggerタイトル: RTO・RPOとは？災害復旧計画との違いも解説
 <p>例えば、単なる過去の見学記録と、運営判断に必要な状態情報では、要求が異なる。必要な目標は、事業への影響、重要性、データの性質、適用される専門基準などを検討して決める。</p>
 <p>さらに、人の救助、避難、危険設備の停止・再開といった安全上の活動に対して、ITシステムのRTOやRPOをそのまま適用するのは適切ではない。</p>
 <h3>災害復旧計画とサービス継続計画の考え方</h3>
+<p>RTOとRPOは、復旧で目指す時間と復旧するデータの時点を示します。災害復旧計画では、それらの目標を参照しながら、人と役割、外部の支援先、技術、作業の流れを組み立てます。サービス継続性管理では、代替手段を含め、業務で必要なサービスをどう守るかまで検討します。</p>
 <p>ITIL 5で扱う<strong>災害復旧計画（Disaster Recovery Plans）</strong>は、災害からの回復と、災害前の状態へ戻るための方法を、4つの側面を考慮して定めた計画の集合である。</p>
 <p>ここでいう4つの側面とは、第4章で学んだ次の視点だ。</p>
 <ul><li>組織と人材</li><li>パートナーとサプライヤー</li><li>情報とテクノロジー</li><li>バリューストリームとプロセス</li></ul>
@@ -47,19 +48,18 @@ Bloggerタイトル: RTO・RPOとは？災害復旧計画との違いも解説
 <p>監視画面が戻っても、設備が安全な状態か、関係者の安否を確認できたか、サービス再開の条件が整ったかは別に確かめる。復旧操作の判断と受入テストについては第9章で扱う。</p>
 <!-- 本文挿絵2：RTO・RPOとは？災害復旧計画との違いも解説を図解したオリジナル画像を追加 -->
 <h2>実際の仕事ではどう使う？</h2><p>バックアップ設計では業務の許容データ損失と目標復旧時間を分けて検討します。</p>
-<p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
 <h3>【本書独自の演習】BIAを使い必要な機能を選ぶ</h3><p>連絡、避難支援、安否把握など、停止すると人や運営に大きな影響が及ぶ機能から必要な対応を考える。事業影響分析は優先度を整理する手段だが、安全上の法的要求を免除するものではない。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">RTOは復旧の目標時間、RPOは復旧を許容するデータ時点の目標です。人命の期限とは別に考えます。 判断の根拠も記録しておきましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">まず、停止すると影響する機能とデータを確認しましょう。そのうえで業務側と、許容できる停止時間やデータ損失を話し合い、目標の根拠を記録します。</p></div></div>
 </div>
 <p>RTOとRPOは目標であり、実際の復旧結果そのものではありません。訓練やバックアップの復元試験で、必要な条件を満たせるかを確かめます。</p>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>RPOが表すものは？</p>
-<ol><li>復旧するデータの時点に関する目標</li><li>サービス復旧までの目標時間</li><li>障害を検知するまでの時間</li></ol>
-<p><strong>正解：1。</strong>RTOは復旧の目標時間、RPOは復旧を許容するデータ時点の目標です。人命の期限とは別に考えます。</p>
+<p><strong>問題：</strong>RPOが示す目標はどれですか？</p>
+<ol><li>サービスをどの時間内に復旧する必要があるか</li><li>障害の発生から検知までを何分以内にするか</li><li>復旧時に、データをどの時点まで戻せる必要があるか</li></ol>
+<p><strong>正解：3。</strong>RPOは復旧するデータの時点に関する目標です。サービスの復旧時間はRTOで扱い、障害の検知時間とは区別します。</p>
 <h2>まとめ</h2>
-<ul><li>データをどの時点まで復旧するかに関わる目標。</li><li>RTOは復旧の目標時間、RPOは復旧を許容するデータ時点の目標です。人命の期限とは別に考えます。</li><li>バックアップ設計では業務の許容データ損失と目標復旧時間を分けて検討します。</li></ul>
+<ul><li>RTOは復旧の目標時間、RPOは復旧するデータの時点に関する目標です。どちらも人命の期限とは別に考えます。</li><li>災害復旧計画は、4つの側面を踏まえて災害からの回復と災害前の状態への復帰を計画します。</li><li>目標は業務への影響や許容できるデータ損失を確認して定め、訓練や復元試験で実現性を確かめます。</li></ul>
 <p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>
 <p>次回は<strong>「ITIL変更実現とは？緊急変更と承認の考え方」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>

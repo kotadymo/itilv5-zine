@@ -9,7 +9,7 @@ Bloggerタイトル: 可用性・信頼性・保守性の違いとは？
 -->
 <article class="itil5-series-article">
 <p><strong>今回のテーマは「可用性・信頼性・保守性の違いとは？」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
-<h2>物語：恐竜パークで何が起こった？</h2><p>まきは『車両は動いている』という報告を受けましたが、故障しやすさや修理時間は把握できていませんでした。</p><p>暴風雨が近づく中、コンピューター担当のネドリーは作業を口実に保安・電気系統の一部を意図的に停止させる。見学車両まで動かなくなり、乗客は恐竜のいる区域で立ち往生した。妨害の詳しい経緯は第7章で扱う。</p>
+<h2>物語：恐竜パークで何が起こった？</h2><p><strong>架空の演習：</strong>まきは「車両は動いている」という報告を受けましたが、故障しやすさや修理のしやすさは把握できていませんでした。</p><p>暴風雨が近づく中、コンピューター担当のネドリーは作業を口実に保安・電気系統の一部を意図的に停止させる。見学車両まで動かなくなり、乗客は恐竜のいる区域で立ち往生した。妨害の詳しい経緯は第7章で扱う。</p>
 <p>普段は人手を減らせる自動運行も、制御や保護の仕組みが止まれば状況が変わる。<strong>自動化された機能が動くことと、停止時にも安全を維持できることは別の条件</strong>なのである。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">今動いているだけでは、明日も安心して使えるとは限らないんですね。</p></div></div>
@@ -23,7 +23,7 @@ Bloggerタイトル: 可用性・信頼性・保守性の違いとは？
 <p>車両が出発時に動いていたとしても、ツアー中の必要な時間にわたって動作を続けられるかは、別に確認しなければならない。</p>
 <h3>可用性・信頼性・保守性を区別する</h3>
 <p>似た用語と比較しておくと理解しやすい。</p>
-<div class="table-scroll"><table><thead><tr><th>概念</th><th>主に問うこと</th><th>例</th></tr></thead><tbody><tr><td>可用性（Availability）</td><td>必要なときに利用できるか</td><td>指定した時間帯に監視サービスを利用できるか</td></tr><tr><td>信頼性（Reliability）</td><td>定めた時間や回数にわたり機能を果たせるか</td><td>所定の連続運行で意図した機能を維持できるか</td></tr><tr><td>保守性（Maintainability）</td><td>修理・変更を容易に行えるか</td><td>故障時に担当者が適切に修復しやすいか</td></tr></tbody></table></div>
+<div class="table-scroll"><table><thead><tr><th>概念</th><th>主に問うこと</th><th>例</th></tr></thead><tbody><tr><td>可用性（Availability）</td><td>必要なときに合意された機能を実行できるか</td><td>指定した時間帯に監視サービスを利用できるか</td></tr><tr><td>信頼性（Reliability）</td><td>定めた時間や回数にわたり機能を果たせるか</td><td>所定の連続運行で意図した機能を維持できるか</td></tr><tr><td>保守性（Maintainability）</td><td>修理・変更を容易に行えるか</td><td>故障時に担当者が適切に修復しやすいか</td></tr></tbody></table></div>
 <p>これらは関連するが、同じ意味ではない。</p>
 <p>たとえば故障してもすぐ復旧するシステムは、一定期間の可用性が高くなる可能性がある。しかし「途中で一度も止まらず機能を果たす」という信頼性の要求を同時に満たすとは限らない。</p>
 <p>逆に、ほとんど故障しなくても、ひとたび故障すると復旧に非常に長い時間がかかることもあり得る。</p>
@@ -38,7 +38,6 @@ Bloggerタイトル: 可用性・信頼性・保守性の違いとは？
 <p>稼働時間や警告件数は、利用者の安全や状況把握を直接保証しない。まず運営上必要な状態を決め、情報の鮮度や通知の確認状況などを測る。指標の設計と継続的改善は第11章で深める。</p>
 <!-- 本文挿絵2：可用性・信頼性・保守性の違いとは？を図解したオリジナル画像を追加 -->
 <h2>実際の仕事ではどう使う？</h2><p>社内システムの品質評価では稼働時間だけでなく、障害間隔や修理のしやすさも確認します。</p>
-<p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
 <h3>【本書独自の演習】「何を監視するか」より前に「何のためか」を決める</h3><p>まきは監視システムの画面を見ながら、必要な情報を整理する。</p>
 <h3>監視・オブザーバビリティの設計例</h3>
 <div class="table-scroll"><table><thead><tr><th>監視したい内容</th><th>収集方法の例</th><th>注意したいこと</th></tr></thead><tbody><tr><td>車両情報の鮮度</td><td>最終更新時刻を記録</td><td>古い値を現在値として表示しない</td></tr><tr><td>通信状態</td><td>成功・失敗の記録を集計</td><td>通信不能と車両の故障を混同しない</td></tr><tr><td>通知の伝達</td><td>送信・受信結果を記録</td><td>送信成功だけで受信済みとしない</td></tr><tr><td>システムへの変更</td><td>承認・実施・変更履歴を確認</td><td>作業名だけで正当な変更と判断しない</td></tr><tr><td>連絡の完了</td><td>担当者の確認・対応記録</td><td>通知したことと対応が完了したことを分ける</td></tr></tbody></table></div>
@@ -52,13 +51,13 @@ Bloggerタイトル: 可用性・信頼性・保守性の違いとは？
 <p>この演習では数値を作り込まず、<strong>どの証拠を使って条件を決めるのか</strong>を明確にする。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">可用性、信頼性、保守性は異なる観点です。目的に合わせて評価しましょう。 判断の根拠も記録しておきましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">まず、サービスの目的と利用者に必要な機能を確認しましょう。次に、その機能をどの条件で評価するかを決め、判断の根拠を記録します。</p></div></div>
 </div>
 <p>運用指標はサービスの特性に応じて選びます。重要な時間帯に停止が集中していないかを確認すると、平均値だけではわからない利用者への影響を把握できます。</p>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>故障した設備を修理しやすくする性質は？</p>
-<ol><li>保守性</li><li>可用性</li><li>信頼性</li></ol>
-<p><strong>正解：1。</strong>可用性、信頼性、保守性は異なる観点です。目的に合わせて評価しましょう。</p>
+<p><strong>問題：</strong>修理や変更のしやすさを表す用語はどれですか？</p>
+<ol><li>可用性</li><li>保守性</li><li>信頼性</li></ol>
+<p><strong>正解：2。</strong>保守性は、サービスなどを修理または変更しやすい度合いです。可用性は必要なときに合意された機能を実行できる能力、信頼性は定められた期間または回数にわたって意図した機能を果たす能力を指します。</p>
 <h2>まとめ</h2>
 <ul><li>利用できる割合、故障しにくさ、復旧しやすさを区別する。</li><li>可用性、信頼性、保守性は異なる観点です。目的に合わせて評価しましょう。</li><li>社内システムの品質評価では稼働時間だけでなく、障害間隔や修理のしやすさも確認します。</li></ul>
 <p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>

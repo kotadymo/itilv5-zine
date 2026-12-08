@@ -12,7 +12,7 @@ Bloggerタイトル: CI・継続的デリバリー・継続的デプロイの違
 <p>馬木まきの会話とパークの再建活動は本ブログ独自の架空設定です。映画の出来事と区別したうえで、身近なサービス運営の改善に応用します。</p>
 <h2>物語：馬木まきの恐竜パーク運営</h2>
 <p>新しい運営画面の変更が完成しましたが、まきはCIとデリバリー、デプロイを混同していました。</p>
-<p>再建を担当する馬木まきは、探検家風のベストのポケットからメモを取り出しました。新しい技術を使えることと、安全で役に立つサービスを続けられることは別です。そこで彼女は、このテーマで何を判断し、誰が確かめるのかをサポートAIと整理します。</p>
+<p>試験を通過した運営画面の更新について、まきは「いつでも本番に出せる状態」と「すでに本番へ反映された状態」を、同じ意味で使っていたことに気づきました。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">コードを統合したら、もう本番で利用できるんですか？</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">CI、継続的デリバリー、継続的デプロイは異なる活動や自動化の段階です。</p></div></div>
@@ -48,7 +48,6 @@ Bloggerタイトル: CI・継続的デリバリー・継続的デプロイの違
 <p><strong>この表だけを、危険設備の実際の開発・試験・本番反映手順として使ってはならない</strong>。</p>
 <!-- 本文挿絵2：「CI・継続的デリバリー・継続的デプロイの違いとは？」を示す独自の概念図 -->
 <h2>実際の仕事ではどう使う？</h2><p>業務システム更新では自動テストと配布準備、本番反映の承認を明確に分けます。</p>
-<p>実務で取り入れるときは、最初に達成したい成果を言葉にし、利用者と提供者の期待に違いがないかを確かめます。次に現状を記録して、小さく試し、結果を確認します。うまくいかなかった部分を隠さず、次の改善につなげることが重要です。</p>
 <h3>【本書独自の演習】CI/CDを段階的に導入する</h3><p>まきはまず、危険設備へ直接影響しない<strong>監視・報告用ソフトウェア</strong>を対象に、変更の流れを設計することにした。</p>
 <h3>運営情報システムの変更フロー</h3>
 <div class="table-scroll"><table><thead><tr><th>段階</th><th>行うこと</th><th>記録・証拠</th></tr></thead><tbody><tr><td>要求の確認</td><td>何を改善するか定める</td><td>目的、影響、受入条件</td></tr><tr><td>コード変更</td><td>変更を小さくしレビューする</td><td>差分、担当、レビュー</td></tr><tr><td>CI</td><td>自動ビルドとテストを行う</td><td>実行結果</td></tr><tr><td>統合・セキュリティ確認</td><td>ほかの機能とリスクを確認する</td><td>試験結果、課題</td></tr><tr><td>運用への引継ぎ</td><td>必要な手順・情報を伝える</td><td>手順、担当、連絡先</td></tr><tr><td>継続的デリバリー</td><td>反映できる版を準備する</td><td>版、構成、確認結果</td></tr><tr><td>実施判断</td><td>必要なリスク評価と承認を行う</td><td>判断と承認の記録</td></tr><tr><td>本番反映・確認</td><td>決めた範囲で実施し結果を確認</td><td>動作・監視・利用者影響</td></tr><tr><td>改善</td><td>実施結果を次へ活用する</td><td>改善候補と責任者</td></tr></tbody></table></div>
@@ -61,12 +60,12 @@ Bloggerタイトル: CI・継続的デリバリー・継続的デプロイの違
 <p><strong>自動化は確認を助けることがあるが、確認を不要にするものではない</strong>。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">CI、継続的デリバリー、継続的デプロイは異なる活動や自動化の段階です。 判断の根拠も記録しておきましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">まず、変更の影響範囲とテスト結果を確かめ、本番反映を個別に判断するか自動化するかを決めましょう。判断の根拠も記録しておきましょう。</p></div></div>
 </div>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>継続的デリバリーと継続的デプロイの違いは？</p>
-<ol><li>デリバリーは配信可能な状態を維持し、デプロイは条件を満たした変更を自動的に本番反映する</li><li>両方とも必ず手動で本番反映する</li><li>デリバリーはコード統合のみを指す</li></ol>
-<p><strong>正解：1。</strong>CI、継続的デリバリー、継続的デプロイは異なる活動や自動化の段階です。</p>
+<p><strong>問題：</strong>継続的デリバリーと継続的デプロイの違いはどれですか？</p>
+<ol><li>デリバリーは本番へ反映できる状態を整え、反映は個別に判断できる。デプロイは自動テストに合格した変更を追加承認なしで本番へ自動反映する。</li><li>デリバリーは自動テストに合格した変更を追加承認なしで本番へ自動反映する。デプロイは反映できる状態を整え、実施を個別に判断する。</li><li>デリバリーはコード変更を共通リポジトリへ統合して自動ビルド・テストする。デプロイは本番へ反映できる版を準備し、実施を個別に判断する。</li></ol>
+<p><strong>正解：1。</strong>継続的デリバリーは更新をいつでも本番へデプロイできる状態に整え、実際の反映を個別に判断できます。継続的デプロイは自動テストを通過した変更を追加承認なしで自動反映します。</p>
 <h2>まとめ</h2>
 <ul><li>配信可能な状態を維持することと、実際の本番反映は区別する。</li><li>CI、継続的デリバリー、継続的デプロイは異なる活動や自動化の段階です。</li><li>業務システム更新では自動テストと配布準備、本番反映の承認を明確に分けます。</li></ul>
 <p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>

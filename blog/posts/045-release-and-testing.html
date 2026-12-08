@@ -10,12 +10,11 @@ Bloggerタイトル: リリースとテストの違いとは？安全な変更�
 <article class="itil5-series-article">
 <p><strong>今回のテーマは「リリースとテストの違いとは？安全な変更の基本」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p>
 <p>馬木まきと恐竜型AIによる会話は、映画を題材にした架空の演習です。実際の業務でも応用できる考え方を、物語から段階的に整理します。</p>
-<h2>物語：恐竜パークで考えてみよう</h2><p>制御システムの新しいプログラムが完成し、まきは公開の準備をしています。しかしテストとリリースを同じ作業だと思っていました。</p><p>アーノルドはシステム全体を停止し、再起動を試みる。</p>
+<h2>物語：恐竜パークで考えてみよう</h2><p>映画では、パークの機能を戻すためにシステム全体の停止と再起動が検討されます。まきはこの場面を題材に、リリースとテストの違いを考えます。</p><p>アーノルドはシステム全体を停止し、再起動を試みる。</p>
 <p>しかし、思い描いたようには進まない。</p>
 <p>停止の影響で電気回路の遮断器が落ち、すべての必要な機能が自動的に元へ戻るわけではなくなったのである。</p>
 <p>パークには、建物の中でコンピューターを操作するだけではなく、現地の設備を確認し、電源を戻さなければならない箇所がある。</p>
-<p>アーノルドは、その作業のために保守施設へ向かう。</p>
-<p>ハモンドたちは非常用の退避場所で連絡を待つことになる。</p>
+<p>アーノルドは、その作業のために保守施設へ向かいます。ハモンドたちは非常用の退避場所で連絡を待ちますが、アーノルドは戻りません。エリーが作業を引き継いで電源を戻したとき、電気柵を登っていたティムが感電します。この場面から、設備の動作だけでなく、影響を受ける場所に人がいるかも確かめる必要があると分かります。</p>
 <p>制御室の操作でシステムの状態を変えることはできても、そこから先の復旧に、別の場所での作業が必要になった。</p>
 <p>一度の操作が、コンピューターの内部だけではなく、電気設備や現場の人員配置にまで影響している。</p>
 <p>「再起動すればよい」という一言の裏側には、現場の設備を知る人、復旧の影響を判断する人、退避している人々の安全を確認する人など、複数の仕事が含まれている。</p>
@@ -47,8 +46,7 @@ Bloggerタイトル: リリースとテストの違いとは？安全な変更�
 <p>アーノルドたちはシステムを再起動するが、<strong>映画に、新版のソフトウェアをリリースして利用可能にしたという描写があるわけではない</strong>。</p>
 <p>本章では、復旧に伴う影響を考える題材として映画を使い、リリースとテストの違いをITILの概念として整理する。</p>
 <!-- 本文挿絵2：リリースとテストの違いとは？安全な変更の基本の概念図 -->
-<h2>実際の仕事ではどう使う？</h2><p>社内アプリ更新では機能試験、利用者の受入、配布、稼働確認を区別します。</p>
-<p>改善する場合は、まず必要な成果を確認し、誰が次の作業をするのかを整理します。対応が完了したときの確認項目を先に決めておけば、途中で誤解が生まれにくくなります。状況が変わったときに見直せるよう、判断の根拠と引継ぎ事項も記録します。</p>
+<h2>実際の仕事ではどう使う？</h2><p>社内アプリを更新するときは、試験前に「承認者だけが申請を確定できる」などの受入条件を決めます。試験で条件を満たした後は、利用者への案内、切替や障害時の体制も確認して、提供開始を判断します。</p>
 <h3>【本書独自の演習】技術的な復旧と、安全確認の責任を分ける</h3><p>まきは、電源やシステムを扱う人だけでなく、現場の情報を確認する人や、安全上の判断を担う人が必要だと考えた。</p>
 <div class="table-scroll"><table><thead><tr><th>役割</th><th>この演習で担うこと</th></tr></thead><tbody><tr><td>復旧の技術担当</td><td>対象と技術的な影響、実施結果を報告する</td></tr><tr><td>構成・設備担当</td><td>依存関係と影響範囲を確認する</td></tr><tr><td>現場担当</td><td>施設・人員に関する確認済みの状況を報告する</td></tr><tr><td>安全の専門家</td><td>必要な安全評価・条件・承認を扱う</td></tr><tr><td>運営責任者</td><td>サービスの中止・再開に関する判断を行う</td></tr><tr><td>連絡担当</td><td>必要な関係者へ情報を伝え、受信と結果を確認する</td></tr></tbody></table></div>
 <p>この役割表は映画の組織図ではない。</p>
@@ -61,14 +59,14 @@ Bloggerタイトル: リリースとテストの違いとは？安全な変更�
 <p><strong>演習の目的は、誰が悪かったかを単純に決めることではなく、関係する情報と判断が分断されない仕組みを考えること</strong>にある。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">リリースとテストは役割が異なります。どんな品質を確認し、いつ利用可能にするかを分けましょう。 判断の根拠も記録しておきましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">まず、何を利用可能にするのか、テストでどの条件を確かめるのかを決めます。結果と未確認事項を記録し、組織の手順に沿って提供開始を判断しましょう。</p></div></div>
 </div>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>新しい機能を利用可能にするリリースと、テストの関係は？</p>
-<ol><li>リリースした事実がテスト合格を保証する</li><li>テストに合格したら必ず全利用者へ公開する</li><li>リリースと品質を確かめるテストは別の活動であり、条件を確認する</li></ol>
-<p><strong>正解：3。</strong>リリースとテストは役割が異なります。どんな品質を確認し、いつ利用可能にするかを分けましょう。</p>
+<p><strong>問題：</strong>新版の監視ソフトウェアがテストに合格しました。新版を利用者が使えるようにするとき、テスト結果とリリース判断をどう扱うのが適切でしょうか。</p>
+<ol><li>テストに合格した版はその時点で利用者へリリースされたと扱い、配布時期は後で決める。</li><li>切替後の稼働確認で正常なら、利用開始前のテストの結果はリリース判断に使わない。</li><li>テスト結果は品質の根拠として使い、利用可能にする対象や時期は受入条件と影響を確かめて判断する。</li></ol>
+<p><strong>正解：3。</strong>テストは条件を定め、結果を観察・評価する活動です。製品やサービスを利用できる状態にする際は、テスト結果に加えて、利用者への案内や切替の条件を確かめます。</p>
 <h2>まとめ</h2>
-<ul><li>必要なテスト結果とリリース条件を別に確認する。</li><li>リリースとテストは役割が異なります。どんな品質を確認し、いつ利用可能にするかを分けましょう。</li><li>社内アプリ更新では機能試験、利用者の受入、配布、稼働確認を区別します。</li></ul>
+<ul><li>必要なテスト結果とリリース条件を別に確認する。</li><li>復旧の操作では、影響する設備と現場の状況を確認する。</li><li>社内アプリ更新では機能試験、利用者の受入、配布、稼働確認を区別します。</li></ul>
 <p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>
 <p>次回は<strong>「TransitionとOperateの違いとは？復旧後の運用へつなぐ」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>『ジュラシック・パーク』を題材とした非公式の学習記事です。馬木まきとAIによる会話および演習は架空設定です。権利者やPeopleCertによる公認・監修は受けていません。</small></p></aside>

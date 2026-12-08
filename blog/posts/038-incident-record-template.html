@@ -9,7 +9,7 @@ Bloggerタイトル: インシデント対応票の作り方とは？事実・�
 -->
 <article class="itil5-series-article">
 <p><strong>今回のテーマは「インシデント対応票の作り方とは？事実・仮説を分ける」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
-<h2>物語：恐竜パークで何が起こった？</h2><p>まきは障害の報告を引き継ぎましたが、『誰が悪いか』という推測しか書かれていません。影響と事実を記録し直すことにします。</p>
+<h2>物語：恐竜パークで何が起こった？</h2><p>架空の演習では、まきは障害の報告を引き継ぎましたが、『誰が悪いか』という推測しか書かれていません。影響と事実を記録し直すことにします。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">原因がわからないと、インシデント票を書けないんですか？</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">確認済みの影響と経過を記録し、原因の仮説や未確認事項は分けて残します。</p></div></div>
@@ -28,25 +28,24 @@ Bloggerタイトル: インシデント対応票の作り方とは？事実・�
 <p>状態を観察すること、サービスを回復すること、原因を分析すること、不正な操作を防ぐことには、それぞれ異なる能力が必要だ。管理プラクティスを組み合わせる考え方は第11章で詳しく説明する。</p>
 <!-- 本文挿絵2：インシデント対応票の作り方とは？事実・仮説を分けるを図解したオリジナル画像を追加 -->
 <h2>実際の仕事ではどう使う？</h2><p>受付票には発生日時、影響範囲、確定事実、仮説、初動対応、次の担当者と確認時刻を記載します。</p>
-<p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
 <h3>馬木まきの実践演習：事実・仮説・未確認事項を分ける記録演習</h3>
 <p>馬木まきは、見学ツアーの停止について、最初の連絡を受けた時点で何がわかっていたかを整理した。原因が確定していない段階で一人の担当者を責めるのではなく、確認できた情報と推測を分ける。</p><div class="table-scroll"><table><thead><tr><th>記録の種類</th><th>架空の記入例</th></tr></thead><tbody><tr><td>確認済みの事実</td><td>案内担当から車両停止の報告が届いた</td></tr><tr><td>影響</td><td>見学の継続ができず、現場の安全確認が必要</td></tr><tr><td>仮説</td><td>関連するシステムに障害がある可能性</td></tr><tr><td>未確認事項</td><td>停止の原因、影響範囲、現場の詳細な状況</td></tr><tr><td>次の対応</td><td>必要な安全対応を優先し、担当者へ情報を引き継ぐ</td></tr></tbody></table></div><p>この記録は原因を証明するものではない。新しい情報が得られるたびに、情報源、確認時刻、更新した担当者を記録し、現在の判断と以前の判断の違いを追えるようにする。</p><p>人命への危険が疑われるときには記録作成を理由に救援を遅らせず、役割を分けて対応する。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">確認済みの影響と経過を記録し、原因の仮説や未確認事項は分けて残します。 判断の根拠も記録しておきましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">まず、いつ・どのサービスで何が起き、利用者にどんな影響が出ているかを確かめましょう。原因の仮説は、確認した事実と分けて記録します。</p></div></div>
 </div>
-<h3>インシデント票に残したい情報</h3><p>記録の目的は、きれいな報告書を作ることではありません。途中から参加した担当者でも、利用者の影響と次に必要な対応を把握できるようにすることです。最低限、発生を知った日時、影響を受けたサービス、利用者に起きている現象、現在の状態、暫定措置、担当者、次の確認時刻を整理します。</p>
+<h3>インシデント票に残したい情報</h3><p>記録の目的は、きれいな報告書を作ることではありません。途中から参加した担当者でも、利用者の影響と次に必要な対応を把握できるようにすることです。例えば実務では、発生を知った日時、影響を受けたサービス、利用者に起きている現象、現在の状態、暫定措置、担当者、次の確認時刻などを記録項目として検討できます。項目はサービスや組織の運用に合わせて決めます。</p>
 <div class="table-scroll"><table><thead><tr><th>項目</th><th>記入例（架空）</th></tr></thead><tbody><tr><td>発生事象</td><td>見学車両が停止し、電気柵の監視情報にも異常</td></tr><tr><td>利用者影響</td><td>ツアー参加者の移動ができない</td></tr><tr><td>確認済みの事実</td><td>運行画面から車両停止を確認した</td></tr><tr><td>未確認事項</td><td>設備停止の原因、現場の安否</td></tr><tr><td>初動</td><td>関係者への連絡と現場状況の確認を依頼</td></tr><tr><td>次の対応</td><td>安否と設備への影響を確認し、優先順位を判断</td></tr></tbody></table></div>
 <p>「誰かが間違えたから止まった」など、確証のない説明を事実欄へ書かないことも大切です。更新するたびに変更時刻と確認者を残すと、後から状況を振り返りやすくなります。対策を実施した後には、利用者が再びサービスを使えるようになったかも確認しましょう。</p>
 <h3>インシデント票は更新履歴まで含めて管理する</h3><p>初報では原因が不明でも構いません。例えば「車両の停止を確認」「監視データが更新されていない」という事実を記録し、何が未確認なのかを明記します。次の担当者が同じ調査を一から繰り返さないよう、実施した確認とその結果、継続して調べる事項を残します。</p><p>状況が変わった場合には、時刻と確認者を付けて更新します。最初の記録を書き換えてしまうと経緯が追えなくなることがあるため、変更履歴を保持できる仕組みが望まれます。暫定措置を実施した場合も、誰が承認したか、利用者へどのような制約を伝えたか、いつ解除する予定かを記録します。</p><p>インシデント票は原因分析や改善にも利用できます。よく似た現象が繰り返されている場合には、関連する記録をまとめ、問題管理につなげることができます。ただし、個人情報や認証情報を必要以上に記録してはいけません。閲覧権限や保存期間も、組織のルールに合わせて決めておきましょう。</p>
 <h3>さらに考えてみよう</h3><p>なお、初動の記録を丁寧に残すことと、利用者の保護を遅らせないことは両立させる必要があります。人命に関わる緊急事態では、必要な救援や連絡を優先し、記録担当を別にするなど役割を分けて対応します。</p>
 <p>記録に不明点が残っていても、わかった時点で更新すれば調査は続けられます。確定した事実と推測を分けることが、正しい引継ぎの第一歩です。</p>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>障害の原因がまだ判明していない場合、インシデント票に何を記録する？</p>
-<ol><li>最初の推測を確定原因として記録する</li><li>確認済みの事実、影響、未確認事項を分ける</li><li>原因が判明するまで記録しない</li></ol>
-<p><strong>正解：2。</strong>確認済みの影響と経過を記録し、原因の仮説や未確認事項は分けて残します。</p>
+<p><strong>問題：</strong>原因が未確定のインシデントを引き継ぐとき、記録方法として最も適切なのはどれですか？</p>
+<ol><li>確認済みの事実と利用者への影響を記し、仮説や未確認事項は分けて更新する</li><li>確認した現象と原因の仮説を、区別せずに一つの説明として記録する</li><li>技術的な症状を記録し、利用者への影響は原因が判明してから追記する</li></ol>
+<p><strong>正解：1。</strong>原因が未確定でも、確認済みの現象や利用者への影響は記録できます。仮説と未確認事項を明示して分け、確認時刻や担当者とともに更新すれば、引継ぎ先が事実と推測を取り違えずに対応を続けられます。</p>
 <h2>まとめ</h2>
-<ul><li>影響と時系列を先に記録し、原因は調査状況に応じて更新する。</li><li>確認済みの影響と経過を記録し、原因の仮説や未確認事項は分けて残します。</li><li>受付票には発生日時、影響範囲、確定事実、仮説、初動対応、次の担当者と確認時刻を記載します。</li></ul>
+<ul><li>確認した事実・利用者への影響・未確認事項を分け、原因は調査状況に応じて更新する。</li><li>次の担当者が対応を続けられるよう、実施した確認、担当者、次の確認時刻を記録する。</li></ul>
 <p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>
 <p>次回は<strong>「重大インシデントとは？初動対応と優先順位の決め方」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>

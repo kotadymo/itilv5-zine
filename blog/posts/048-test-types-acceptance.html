@@ -10,7 +10,7 @@ Bloggerタイトル: テストの種類と受入基準とは？本番復旧前�
 <article class="itil5-series-article">
 <p><strong>今回のテーマは「テストの種類と受入基準とは？本番復旧前の確認」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p>
 <p>馬木まきと恐竜型AIによる会話は、映画を題材にした架空の演習です。実際の業務でも応用できる考え方を、物語から段階的に整理します。</p>
-<h2>物語：恐竜パークで考えてみよう</h2><p>電源を入れたあと、制御室のランプは緑色に戻りました。しかし現場で実際に使えるかは未確認でした。</p><p>エリーは保守施設でラプトルに襲われる危険にも直面する。そこでは、アーノルドがラプトルの被害に遭っていたことも明らかになる。</p>
+<h2>物語：恐竜パークで考えてみよう</h2><p>映画では、エリーが電源を戻そうとしたとき、柵の上にいたティムが感電します。以下ではこの場面をもとに、復旧後の確認を考えます。</p><p>エリーは保守施設でラプトルに襲われる危険にも直面する。そこでは、アーノルドがラプトルの被害に遭っていたことも明らかになる。</p>
 <p>一方、グラントは子どもたちを連れてビジターセンターへ向かう。</p>
 <p>電源が戻ったとはいえ、パーク全体の危険がなくなったわけではない。恐竜はまだ自由に動き回り、見学者やスタッフは危険な状況に置かれている。</p>
 <p>そして、ビジターセンターで使えなくなったコンピューター上の機能の一部も、別途の操作を必要としている。</p>
@@ -24,7 +24,7 @@ Bloggerタイトル: テストの種類と受入基準とは？本番復旧前�
 </div>
 <!-- 本文挿絵1：テストの種類と受入基準とは？本番復旧前の確認と馬木まきのオリジナル場面 -->
 <h2>ITIL 5の考え方を解説</h2><p>特に大切なのは、<strong>「テストの目的と受入条件を事前に明確化する」</strong>という視点です。記事のテーマに関係する概念を整理し、パークの状況で確かめていきましょう。</p>
-<h3>テストの種類と受入条件：何を確認すれば十分か</h3><p>ITILのテストの定義を実務へ当てはめるには、<strong>どの条件で、何を評価するのか</strong>が重要になる。</p>
+<h3>テストの種類と受入条件：何を確認すれば十分か</h3><p>テストでは、決めた条件でシステムや構成要素を動かし、観察・記録した結果をもとに評価します。以下は復旧前後の試験にこの定義を当てはめた確認観点の例です。</p>
 <p>例えば、システムの復旧後に監視画面が表示されたとしよう。</p>
 <p>それは、画面表示機能が動いている証拠にはなる。しかし、実際の設備から新しいデータを取得できているか、異常時に正しい警告が出るか、関係者へ情報が届くかは、別の確認が必要だ。</p>
 <h3>テストを分けて考える</h3>
@@ -40,22 +40,21 @@ Bloggerタイトル: テストの種類と受入基準とは？本番復旧前�
 <p>ただし、安全上の基準は運営側の都合で自由に緩和してよいものではない。</p>
 <!-- 本文挿絵2：テストの種類と受入基準とは？本番復旧前の確認の概念図 -->
 <h2>実際の仕事ではどう使う？</h2><p>本番復旧の確認ではログイン、データ参照、外部連携、権限などを業務の視点から確かめます。</p>
-<p>改善する場合は、まず必要な成果を確認し、誰が次の作業をするのかを整理します。対応が完了したときの確認項目を先に決めておけば、途中で誤解が生まれにくくなります。状況が変わったときに見直せるよう、判断の根拠と引継ぎ事項も記録します。</p>
 <h3>馬木まきの実践演習：テスト条件と受入基準を先に決める</h3>
 <p>まきは案内システムの試験を行う前に、期待する動作、必要な試験データ、合否の判断方法を整理した。通信が途絶えた場合に情報の鮮度を誤認しないか、担当者へ必要な情報が届くか、復旧後の表示に矛盾がないかを確かめる。専門的な安全評価はこれらの試験と区別して実施する。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">受入基準を事前に決め、機能・連携・利用者の操作など目的に合った検証を行います。 判断の根拠も記録しておきましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">まず、何をもって復旧とするかを決めましょう。画面表示だけでなく、データの更新時刻や通知の受信まで確認し、その結果を記録します。</p></div></div>
 </div>
 <h3>テストに求める証拠を明確にする</h3><p>機能が動くことを確かめるテストと、実際の利用環境でサービスを使えることを確かめるテストは、確認したい点が異なります。例えばツアー車両の制御装置が単体で正しく動いても、通信設備と組み合わせたときに問題がないかは別に検証する必要があります。</p><p>本番へ反映する前には、対象となる機能、期待する結果、合格と判断する条件、実施者、記録する証拠を決めます。確認できない項目が残った場合の判断方法も必要です。特に安全に関わる設備については、ITILのテスト管理だけでは足りず、専門的な安全試験や承認基準が適用されます。</p><p>テストで不具合が見つかったときは、単に「失敗した」と記載するのではなく、再現条件、利用者への影響、対応方針を共有しましょう。次の変更や改善に使える情報を残すことにも意味があります。</p>
 <p>また、一度のテスト合格で将来の動作を保証できるわけではありません。環境や設定が変更されたときには、影響する部分を再確認しましょう。テスト結果は次の担当者が検証できる形で残すことが重要です。</p>
 <h3>合格条件はテストの前に決める</h3><p>テスト結果を見たあとで合格基準を緩めると、都合のよい判断になりかねません。機能、性能、連携、利用者の操作など、目的に応じた受入条件を先に定めます。正常なケースだけでなく、異常が起きたときにどのように知らせるかも確認しましょう。安全上の重要な検証には専門的な基準を適用します。</p>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>テストの受入基準を決める適切な時期は？</p>
-<ol><li>結果が出た後に合格するよう決める</li><li>本番利用を開始した後だけ</li><li>原則としてテストの実施前</li></ol>
-<p><strong>正解：3。</strong>受入基準を事前に決め、機能・連携・利用者の操作など目的に合った検証を行います。</p>
+<p><strong>問題：</strong>受入基準を定める時期として適切なのはどれですか。</p>
+<ol><li>最初のテスト結果を見てから、実現可能な水準に合わせて定める</li><li>テストを実施する前に、関係者と合意して定める</li><li>テスト終了後、本番へ反映する直前に定める</li></ol>
+<p><strong>正解：2。</strong>テスト前に基準を合意しておけば、結果を見てから合格条件を都合よく変えず、観測した結果を同じ条件で評価できます。</p>
 <h2>まとめ</h2>
-<ul><li>対象と合格条件に合わせた検証が必要。</li><li>受入基準を事前に決め、機能・連携・利用者の操作など目的に合った検証を行います。</li><li>本番復旧の確認ではログイン、データ参照、外部連携、権限などを業務の視点から確かめます。</li></ul>
+<ul><li>テストの目的と受入基準を事前に決め、結果を記録する。</li><li>画面表示、データ更新、連携や通知など、目的に応じた機能を確かめる。</li><li>技術的な試験結果と、安全評価・サービス再開の判断は分けて扱う。</li></ul>
 <p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>
 <p>次回は<strong>「RecoveryとResolutionの違いとは？復旧完了の判断」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>『ジュラシック・パーク』を題材とした非公式の学習記事です。馬木まきとAIによる会話および演習は架空設定です。権利者やPeopleCertによる公認・監修は受けていません。</small></p></aside>

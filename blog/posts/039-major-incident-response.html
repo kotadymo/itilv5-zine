@@ -9,8 +9,9 @@ Bloggerタイトル: 重大インシデントとは？初動対応と優先順�
 -->
 <article class="itil5-series-article">
 <p><strong>今回のテーマは「重大インシデントとは？初動対応と優先順位の決め方」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
-<h2>物語：恐竜パークで何が起こった？</h2><p>雨の中で見学車両が停止し、危険区域へ近づく可能性が生じました。まきは復旧担当を呼ぶ前に、誰の安全が脅かされているかを確認します。</p><p>暴風雨の近づく島で、ネドリーの妨害により保安・電気設備の一部と見学車両が停止した。制御室ではアーノルドが復旧を試みるが、乗客には原因も復旧の見通しも伝わっていない。</p>
+<h2>物語：恐竜パークで何が起こった？</h2><p>暴風雨の近づく島で、ネドリーの妨害により保安・電気設備の一部と見学車両が停止した。制御室ではアーノルドが復旧を試みるが、乗客には原因も復旧の見通しも伝わっていない。</p>
 <p>グラント、マルコム、レックス、ティムたちを乗せた車両は、ティラノサウルスの区域近くで立ち往生する。雨の向こうに見える電気柵は、すでに通電していない。<strong>乗り物の停止が、人の安全を脅かす事態へ変わろうとしていた。</strong></p>
+<p>やがてティラノサウルスが車両を襲います。グラントは子どもたちを救出し、負傷したマルコムにも救助が必要になります。ここからは、まきがこの状況で誰の安全を先に確かめ、どう連絡するかを考える演習です。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">故障の原因がわかるまで、動かないほうがいいですか？</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">重大インシデントでは原因の確定を待たず、人命の保護と必要な連絡を優先します。</p></div></div>
@@ -43,7 +44,6 @@ Bloggerタイトル: 重大インシデントとは？初動対応と優先順�
 <p>第5章で扱ったガバナンスは、緊急時にも必要だ。誰が避難・中止を判断し、どの情報が届かなければ代替手順に切り替えるかを、平常時に定めておく。実際の救助や危険設備の操作は、専門的な判断と適用される規則に従う。</p>
 <!-- 本文挿絵2：重大インシデントとは？初動対応と優先順位の決め方を図解したオリジナル画像を追加 -->
 <h2>実際の仕事ではどう使う？</h2><p>社内の重大障害では利用者への影響と事業上の優先順位を即時に共有し、適切な指揮系統を立ち上げます。</p>
-<p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
 <h3>【本書独自の演習】馬木まき、最初の報告を整理する</h3><p><strong>【本書独自の演習】</strong> ここからは、馬木まきが緊急時の運営の仕組みを設計するとした場合の演習である。</p>
 <p>まきは、見学車両の停止と電気柵の異常について報告を受けたと想定する。</p>
 <p>最初から詳しい原因がわかっているわけではない。まず、確認済みの情報と未確認のことを整理する。</p>
@@ -52,12 +52,12 @@ Bloggerタイトル: 重大インシデントとは？初動対応と優先順�
 <p>そもそも、乗客の安否が確認できていないなら、技術面の復旧だけで十分とは言えない。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">重大インシデントでは原因の確定を待たず、人命の保護と必要な連絡を優先します。 判断の根拠も記録しておきましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">まず発生時刻、影響を受けたサービス、確認できた影響と未確認事項を分けて記録しましょう。</p></div></div>
 </div>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>人命への危険が疑われる重大な事象の初動として適切なのは？</p>
-<ol><li>原因を完全に確定するまで保護を待つ</li><li>設備の稼働率を先に報告する</li><li>必要な保護と連絡を優先し、影響を把握する</li></ol>
-<p><strong>正解：3。</strong>重大インシデントでは原因の確定を待たず、人命の保護と必要な連絡を優先します。</p>
+<p><strong>問題：</strong>パークのツアー車両が停止し、乗客に危険が迫っているとの連絡がありました。最初の対応として最も適切なのはどれでしょうか。</p>
+<ol><li>乗客への保護と専門の緊急対応への連絡を優先し、関係者で影響を把握する。</li><li>技術チームに復旧見込みを出してもらい、その見込みを基に緊急対応を始めるか判断する。</li><li>まず担当部署が重大インシデントに該当するかを判定し、その結論を受けて安全担当に連絡する。</li></ol>
+<p><strong>正解：1。</strong>人命への危険が疑われるため、原因の確定やIT上の分類の前に、必要な保護と専門担当への連絡を進めます。事業への重大な影響があり即時の調整が必要なら、重大インシデントとしての対応も並行して検討します。</p>
 <h2>まとめ</h2>
 <ul><li>影響を把握し、緊急の保護と連絡を並行して進める。</li><li>重大インシデントでは原因の確定を待たず、人命の保護と必要な連絡を優先します。</li><li>社内の重大障害では利用者への影響と事業上の優先順位を即時に共有し、適切な指揮系統を立ち上げます。</li></ul>
 <p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>

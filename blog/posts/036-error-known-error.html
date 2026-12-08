@@ -9,7 +9,7 @@ Bloggerタイトル: エラーと既知のエラーの違いとは？ITILで学�
 -->
 <article class="itil5-series-article">
 <p><strong>今回のテーマは「エラーと既知のエラーの違いとは？ITILで学ぶ原因分析」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
-<h2>物語：恐竜パークで何が起こった？</h2><p>制御プログラムの欠陥が疑われていますが、調査が終わっていません。まきは原因が分析された状態と推測だけの状態を混同しないようにします。</p><p>一方、見学ツアーに参加していた人々は、制御室で起きたことを知らない。</p>
+<h2>物語：恐竜パークで何が起こった？</h2><p>映画では、ネドリーの操作の後、見学ツアーの車両が停止し、電気柵の一部も電力を失う。ここからは記事独自の学習用設定として、原因がまだ調査中の段階を考えてみよう。まきは、確認できた事実と原因の推測を分けて整理する。</p>
 <p>グラント博士、マルコム、ハモンドの孫であるレックスとティムたちを乗せた車両は、恐竜のいる区域に沿って進んでいた。決められた走行路を移動する無人車両は、パークの見せ場の一つである。</p>
 <p>しかし、車両は突然動かなくなる。</p>
 <p>乗客たちは、その理由を知らないまま島の中で立ち往生する。さらに、周囲の電気柵の一部も電力を失っている。</p>
@@ -35,7 +35,7 @@ Bloggerタイトル: エラーと既知のエラーの違いとは？ITILで学�
 <p>欠陥や脆弱性が、問題として分析すべき原因の一部になることがある。</p>
 <p>また、映画のパスワードの描写だけから、どの設定・ソフトウェアに具体的な欠陥があったかまで断定できるわけではない。</p>
 <h3>既知のエラー：分析されたが、未解決の問題</h3>
-<p><strong>既知のエラー（Known Error）</strong>は、<strong>分析されたが、まだ解決していない問題</strong>である。</p>
+<p><strong>問題（Problem）</strong>は、一つまたは複数のインシデントの原因、または潜在的原因です。<strong>既知のエラー（Known Error）</strong>は、分析されたが、まだ解決していない問題を指します。</p>
 <p>この定義は、よく似た用語を覚える際に特に注意したい。</p>
 <p>「誰かがエラーの存在を知っている」「原因を推測した」「画面にエラーメッセージが出た」というだけで、既知のエラーになるわけではない。</p>
 <p>また、回避策が必ず存在することや、根本原因が完全に解明されていることが、定義上の必須条件だと考えるのも適切ではない。</p>
@@ -54,18 +54,17 @@ Bloggerタイトル: エラーと既知のエラーの違いとは？ITILで学�
 <p><strong>既知のエラーがあるからといって、安全に実行できる回避策があるとは限らない。</strong></p>
 <!-- 本文挿絵2：エラーと既知のエラーの違いとは？ITILで学ぶ原因分析を図解したオリジナル画像を追加 -->
 <h2>実際の仕事ではどう使う？</h2><p>不具合の既知情報と回避策をナレッジとして共有すると、再発時の対応が早くなります。</p>
-<p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
 <h3>【本書独自の演習】状態変化と原因分析をつなぐ</h3><p>車両停止という記録だけで原因を断定しない。まきはイベントの時刻、利用者への影響、確認した事実、仮説を分けてインシデント票から問題分析へ引き継ぐことにした。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">分析済みでも未解決の問題を既知のエラーとして管理します。単なるうわさや原因未確定とは区別します。 判断の根拠も記録しておきましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">まず、確認できた事実と未確認事項を分けましょう。そのうえで、問題が分析済みか、まだ解決していないかを確認し、判断の根拠も記録します。</p></div></div>
 </div>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>分析済みだが未解決の問題を指す用語は？</p>
-<ol><li>サービス要求</li><li>イベント</li><li>既知のエラー</li></ol>
-<p><strong>正解：3。</strong>分析済みでも未解決の問題を既知のエラーとして管理します。単なるうわさや原因未確定とは区別します。</p>
+<p><strong>問題：</strong>サービス停止を引き起こす問題を分析し、どの条件で起きるかは分かりました。問題そのものはまだ解決していません。この問題の呼び方として最も適切なのはどれでしょうか。</p>
+<ol><li>インシデント</li><li>既知のエラー</li><li>イベント</li></ol>
+<p><strong>正解：2。</strong>既知のエラーは、分析されたが未解決の問題です。サービスが止まった事象はインシデント、管理上意味のある状態変化はイベントとして扱います。</p>
 <h2>まとめ</h2>
-<ul><li>問題の分析状況と未解決の状態を確認する。</li><li>分析済みでも未解決の問題を既知のエラーとして管理します。単なるうわさや原因未確定とは区別します。</li><li>不具合の既知情報と回避策をナレッジとして共有すると、再発時の対応が早くなります。</li></ul>
+<ul><li>エラーはインシデントにつながり得る欠陥または脆弱性。</li><li>問題はインシデントの原因または潜在的原因で、既知のエラーは分析済みでも未解決の問題。</li><li>ワークアラウンドは影響を減らす方法であり、問題そのものの解決とは区別する。</li></ul>
 <p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>
 <p>次回は<strong>「内部不正を防ぐには？アクセス権限とリスク管理の基本」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>

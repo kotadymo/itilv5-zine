@@ -9,7 +9,7 @@ Bloggerタイトル: BIAとは？事業影響分析で復旧優先順位を決�
 -->
 <article class="itil5-series-article">
 <p><strong>今回のテーマは「BIAとは？事業影響分析で復旧優先順位を決める」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
-<h2>物語：恐竜パークで何が起こった？</h2><p>通信が途切れると受付だけでなく車両の運行案内にも影響が及びました。まきは業務の依存関係を洗い出します。</p><p>ビジターセンターでは、創設者ジョン・ハモンドが孫たちの身を案じている。</p>
+<h2>物語：恐竜パークで何が起こった？</h2><p>映画では、車両や電気設備の停止が人命に関わる事態へ発展しました。ここからは、この場面をもとにした架空の演習として、まきが業務の依存関係を洗い出します。</p><p>ビジターセンターでは、創設者ジョン・ハモンドが孫たちの身を案じている。</p>
 <p>ハモンドはロバート・マルドゥーンに救助を指示し、エリー・サトラーも同行する。</p>
 <p>二人は車両が襲われた場所へ向かい、生存者を探す。</p>
 <p>そこで、負傷していたマルコムを発見し、救助する。</p>
@@ -38,20 +38,19 @@ Bloggerタイトル: BIAとは？事業影響分析で復旧優先順位を決�
 <p>安全上の重要度、必要な法的条件、専門的な安全評価などを前提として、どの機能を維持・回復するか検討する。</p>
 <!-- 本文挿絵2：BIAとは？事業影響分析で復旧優先順位を決めるを図解したオリジナル画像を追加 -->
 <h2>実際の仕事ではどう使う？</h2><p>社内ネットワークのBIAでは決済や連絡など、停止時間が業務に及ぼす影響を関係部署と確認します。</p>
-<p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
 <h3>【本書独自の演習】安否確認を復旧判断に先行させる</h3><p>まきはまず人の位置と安否、避難経路、通信不能な場所を確認する。技術担当が設備を復旧させても、安全の専門家と運営責任者による必要な確認なしに見学ツアーを再開しない。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">BIAでは停止が業務や利用者に与える影響を分析し、復旧優先順位の判断に使います。 判断の根拠も記録しておきましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">まず、どの重要な業務機能が止まり、誰にどんな影響が出るかを関係者と確認します。その結果を、継続や復旧の優先順位を考える材料にしましょう。</p></div></div>
 </div>
 <h3>BIAを始めるための具体的な問い</h3><p>事業影響分析（BIA）は、どのシステムが高価かを調べるだけの作業ではありません。重要なのは、そのシステムが停止したときに、誰のどの活動が、どの程度の時間で困難になるかを理解することです。直接利用する部署だけでなく、情報を受け取る別部門や外部の関係者への影響も確認します。</p><p>例えば、見学ツアーの予約情報が使えなくなった場合、受付作業だけでなく、車両の乗車人数の確認や利用者への案内にも影響する可能性があります。停止直後は手書きで代替できても、長時間続けば誤記や引継ぎの負担が増えるかもしれません。影響を時間軸で分けて考えると、必要な復旧時間や代替策を議論しやすくなります。</p><p>分析の結果は、財務面、利用者の安全、法令順守、評判、業務上の負荷など複数の観点から整理します。数字だけでは表せない制約があれば、無理に単一の点数へまとめず、意思決定者へ明確に伝えることが大切です。</p>
 <h3>さらに考えてみよう</h3><p>事業影響分析の結果は、復旧する機器の順番を決める資料として使うだけではありません。代替業務の準備、人員配置、取引先との調整を考えるときにも役立ちます。重要性の評価は関係者の視点によって異なるため、前提条件を明確にして判断結果を共有しましょう。</p>
 <p>影響を考える際は、復旧する機器の順番だけでなく、業務を継続するために必要な人や情報の準備も確認します。</p>
 <p>分析結果を更新するときは、業務の構成や利用者の状況が変わっていないかを確認しましょう。古い前提のまま優先順位を決めないことも重要です。</p>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>BIA（事業影響分析）の主な目的は？</p>
-<ol><li>機器の購入価格を比較する</li><li>障害の技術的根本原因を特定する</li><li>業務停止の影響を評価し、継続・復旧の優先順位の判断に使う</li></ol>
-<p><strong>正解：3。</strong>BIAでは停止が業務や利用者に与える影響を分析し、復旧優先順位の判断に使います。</p>
+<p><strong>問題：</strong>BIA（事業影響分析）の説明として最も適切なのはどれですか？</p>
+<ol><li>インシデントの技術的な根本原因を特定し、恒久的な解決策を決める。</li><li>サービスの復旧時間と、復元するデータの時点の目標を定める。</li><li>重要な事業機能と依存関係を特定し、停止の影響を継続・復旧の検討に役立てる。</li></ol>
+<p><strong>正解：3。</strong>BIAは、サービス継続性管理において重要な事業機能とその依存関係を明らかにする活動です。停止による影響の分析は継続・復旧の優先順位を考える材料になります。根本原因の特定、RTO・RPOの設定、災害復旧計画の策定は関連する別の作業です。</p>
 <h2>まとめ</h2>
 <ul><li>停止による事業・安全・法令などの影響を評価する。</li><li>BIAでは停止が業務や利用者に与える影響を分析し、復旧優先順位の判断に使います。</li><li>社内ネットワークのBIAでは決済や連絡など、停止時間が業務に及ぼす影響を関係部署と確認します。</li></ul>
 <p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>

@@ -10,20 +10,21 @@ Bloggerタイトル: RecoveryとResolutionの違いとは？復旧完了の判�
 <article class="itil5-series-article">
 <p><strong>今回のテーマは「RecoveryとResolutionの違いとは？復旧完了の判断」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p>
 <p>馬木まきと恐竜型AIによる会話は、映画を題材にした架空の演習です。実際の業務でも応用できる考え方を、物語から段階的に整理します。</p>
-<h2>物語：恐竜パークで考えてみよう</h2><p>復旧作業が完了したと報告が届きましたが、障害の原因はまだわからず、見学者が利用を再開できるかも不明でした。</p>
+<h2>物語：恐竜パークで考えてみよう</h2><p>パークの運営陣は、停止した設備を復旧させるため、システム全体を止めて再起動する方法を検討します。しかし再起動だけで電気設備は元に戻らず、保守施設での作業が必要になりました。エリーが復電したとき、電気柵にいたティムが感電します。</p>
+<p>この場面をもとにした架空の演習で、まきは「監視設備の復旧が完了した」という報告を受けます。原因の調査は続いており、見学ツアーを始められるかどうかも確認が残っています。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">『復旧した』と『原因が解決した』は同じではないんですね。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">Recovery、Resolution、サービスの再開可否を区別して判断します。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">報告では機器が直ったそうです。これで、利用者への影響も、停止した原因も解消したと考えていいんでしょうか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">機器が通常どおり動くか、サービスの中断や品質低下が解消したかを順に確かめましょう。回避策でインシデントを解決できても、原因となる問題が残ることはあります。ツアー再開には、別に安全の確認が必要です。</p></div></div>
 </div>
 <!-- 本文挿絵1：RecoveryとResolutionの違いとは？復旧完了の判断と馬木まきのオリジナル場面 -->
-<h2>ITIL 5の考え方を解説</h2><p>特に大切なのは、<strong>「機能の回復と原因の解決、サービス再開の判断を区別する」</strong>という視点です。記事のテーマに関係する概念を整理し、パークの状況で確かめていきましょう。</p>
+<h2>ITIL 5の考え方を解説</h2><p>特に大切なのは、<strong>「機器の復旧、インシデントの解決、原因となる問題の解決、サービス再開の判断を分ける」</strong>という視点です。記事のテーマに関係する概念を整理し、パークの状況で確かめていきましょう。</p>
 <h3>復旧（Recovery）と解決（Resolution）と再開を区別する</h3><p>ITIL 5では、<strong>復旧（Recovery）</strong>を、故障した構成アイテムを通常動作へ戻す活動としている。</p>
-<p>一方、<strong>解決（Resolution）</strong>は、インシデントや問題を解決する行動を指す。</p>
+<p><strong>解決（Resolution）</strong>は、インシデントまたは問題を解決する行動を指す。たとえば、予備画面で必要な監視を通常どおり行えるなら、回避策でインシデントを解決できる。元の画面が更新されなかった原因が残っている場合、原因となる問題は未解決であり、調査と対策を続ける。</p>
 <p>そして、利用者へのサービスを再開できるかどうかは、さらに運営や安全上の条件にも関係する。</p>
-<p>この三つを区別しよう。</p>
-<div class="table-scroll"><table><thead><tr><th>観点</th><th>問い</th><th>例</th></tr></thead><tbody><tr><td>構成アイテムの復旧</td><td>故障した対象は通常動作へ戻ったか</td><td>監視サーバーが正常に動作する</td></tr><tr><td>インシデントの解決</td><td>中断・品質低下の状態が解決したか</td><td>必要な監視サービスを再び利用できる</td></tr><tr><td>サービス提供の再開</td><td>利用者へ提供を始めてよいか</td><td>安全と運営の条件を満たしている</td></tr></tbody></table></div>
+<p>記録するときは、次の四つを分けて確かめよう。</p>
+<div class="table-scroll"><table><thead><tr><th>観点</th><th>問い</th><th>例</th></tr></thead><tbody><tr><td>構成アイテムの復旧</td><td>故障した対象は通常動作へ戻ったか</td><td>監視サーバーが正常に動作する</td></tr><tr><td>インシデントの解決</td><td>サービスの中断や品質低下を解消できたか</td><td>予備画面で必要な監視を通常どおり行える</td></tr><tr><td>原因となる問題の解決</td><td>原因に対処し、問題が解消したことを確かめたか</td><td>更新が止まる原因に対処し、元の画面で更新が続くことを確認する</td></tr><tr><td>サービス提供の再開判断</td><td>安全と運営の条件が揃い、利用者への提供を再開できるか</td><td>担当者が現場の安全と運営条件を確認し、見学ツアーの再開を判断する</td></tr></tbody></table></div>
 <p>例えば、監視画面のサーバーが起動したとしても、データの更新が止まっていれば、必要な監視サービスはまだ正常とは言えないかもしれない。</p>
-<p>また、監視サービスが使える状態になったとしても、恐竜が危険な区域の外にいるような状況なら、通常の見学ツアーを再開してよいとは言えない。</p>
+<p>また、監視サービスが使える状態になったとしても、恐竜が所定の収容区域から出ている場合は、通常の見学ツアーを再開できない。現場の安全を確認し、運営側が再開の可否を判断する。</p>
 <h3>【発展学習】ロールバックはいつでもできるのか</h3>
 <p><strong>ロールバック（Rollback）</strong>は、変更前の状態へ戻すための実務上の方法を指すことがある。</p>
 <p>例えばソフトウェアの設定を変更した後、不具合が発生した場合に、検証済みの以前の設定へ戻す計画を用意することがある。</p>
@@ -38,22 +39,21 @@ Bloggerタイトル: RecoveryとResolutionの違いとは？復旧完了の判�
 <p><strong>これらは活動の違いを学ぶための本書独自の例であり、公式の指標一覧ではない。</strong> 例えばSupportで復旧時間が短くても、影響を受けた利用者への連絡が不十分なら成功とは言い切れない。数値を活動の目的と利用者への価値に照らして評価し、安全上の条件を指標で代替しない。</p>
 <!-- 本文挿絵2：RecoveryとResolutionの違いとは？復旧完了の判断の概念図 -->
 <h2>実際の仕事ではどう使う？</h2><p>通信の一時回復後も原因調査を続け、再発の制約を利用者へ伝えます。</p>
-<p>改善する場合は、まず必要な成果を確認し、誰が次の作業をするのかを整理します。対応が完了したときの確認項目を先に決めておけば、途中で誤解が生まれにくくなります。状況が変わったときに見直せるよう、判断の根拠と引継ぎ事項も記録します。</p>
 <h3>【本書独自の演習】馬木まき、スイッチを入れる前に確認する</h3>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">Recovery、Resolution、サービスの再開可否を区別して判断します。 判断の根拠も記録しておきましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">故障した機器の動作、監視サービスの状態、原因の対策状況、見学ツアーの再開条件を別々に記録しましょう。予備画面で監視が戻った場合も、問題管理には未解決の原因と回避策を伝えます。</p></div></div>
 </div>
-<h3>「直った」を三つの状態に分ける</h3><p>故障した機能が再び動く状態と、原因が取り除かれた状態と、利用者が安心してサービスを再開できる状態は一致するとは限りません。例えば一時的な設定変更で通信が回復しても、なぜ停止したのかが未解明なら再発の可能性があります。</p><p>復旧確認では、影響を受けた機能が使えるか、他の機能に新しい問題を起こしていないか、運用担当者が状況を把握しているかを確認します。原因が残る場合は、回避策と制約を明記して問題管理につなげます。利用者に対しても、何が復旧したかと、引き続き注意が必要な点を区別して伝えましょう。</p>
+<h3>「直った」という報告を四つの観点で確かめる</h3><p>予備回線で必要な通信が戻れば、回避策でインシデントを解決できる場合があります。その時点でも、故障した機器の復旧や障害原因への対策が済んでいないことがあります。提供を中止していたサービスは、運営上の条件を担当者が確認してから再開します。</p><p>復旧確認では、影響を受けた機能が使えるか、他の機能に新しい問題を起こしていないか、運用担当者が状況を把握しているかを確認します。原因が残る場合は、回避策と制約を明記して問題管理につなげます。利用者に対しても、何が復旧したかと、引き続き注意が必要な点を区別して伝えましょう。</p>
 <p>復旧後の利用者への連絡では、「どの機能が使えるか」「何をまだ調査しているか」を区別して伝えます。業務上の制約が残る場合には、回避策と問い合わせ先を明確にしておくと混乱を減らせます。</p>
 <h3>復旧・解決・再開を分けた記録</h3><p>機能が一時的に回復しても原因が残る場合には、暫定的な制約と再発時の対応を記録します。技術者が復旧を報告する時刻と、利用者へサービス再開を案内する時刻が異なることもあります。誰が再開を承認し、何を確認したかを残しておけば、問題が再発した際の初動を改善できます。</p>
 <h3>再開の確認を誰が担当する？</h3><p>利用者にサービス再開を通知する前に、実際の業務が行えるかを担当部門と確かめます。技術的に使える状態と、安全に利用してよい状態が一致しない場合もあるため、残るリスクと制約を明確にします。</p>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>一時的な回避策で利用が再開できた。何が言える？</p>
-<ol><li>サービス回復と原因の解決は区別して判断する</li><li>根本原因は必ず解決済みである</li><li>問題管理の記録は直ちに削除する</li></ol>
-<p><strong>正解：1。</strong>Recovery、Resolution、サービスの再開可否を区別して判断します。</p>
+<p><strong>問題：</strong>予備画面を使うと監視サービスを通常どおり利用できました。故障したサーバーは修理中で、原因も調査中です。見学ツアーの安全確認はまだ済んでいません。この時点で何が言えるでしょうか。</p>
+<ol><li>故障した機器が復旧していないので、監視サービスが通常どおり使えても、インシデントは未解決である。</li><li>回避策で通常の監視が戻ったので、原因となる問題も解決し、見学ツアーを再開できる。</li><li>回避策でインシデントを解決できた。故障した機器の復旧、原因となる問題の解決、ツアー再開の判断は残っている。</li></ol>
+<p><strong>正解：3。</strong>予備画面で監視の中断が解消したため、監視サービスのインシデントは回避策で解決できています。故障した機器の復旧と、原因となる問題の解決は未完了です。ツアーの提供を再開するかは、安全と運営の条件を確かめて判断します。</p>
 <h2>まとめ</h2>
-<ul><li>回復と解決は別で、再開条件も確認する。</li><li>Recovery、Resolution、サービスの再開可否を区別して判断します。</li><li>通信の一時回復後も原因調査を続け、再発の制約を利用者へ伝えます。</li></ul>
+<ul><li>構成アイテムの復旧では、故障した対象が通常動作へ戻ったかを確認する。</li><li>サービスの中断や品質低下を解消できれば、回避策でもインシデントは解決し得る。</li><li>原因となる問題が未解決なら、回避策と制約を記録し、問題管理で調査と対策を続ける。</li><li>利用者へのサービス提供を再開する際は、安全と運営上の条件を担当者が確認する。</li></ul>
 <p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>
 <p>次回は<strong>「バリューストリームとは？仕事を端から端まで見るITIL入門」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>『ジュラシック・パーク』を題材とした非公式の学習記事です。馬木まきとAIによる会話および演習は架空設定です。権利者やPeopleCertによる公認・監修は受けていません。</small></p></aside>
