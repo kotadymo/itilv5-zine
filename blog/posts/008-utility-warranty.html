@@ -1,0 +1,75 @@
+<!--
+記事番号: 008
+Bloggerタイトル: ITILの有用性と保証とは？役に立つことと安心して使えること
+検索向け説明文: 有用性は目的への適合、保証は必要な条件で使えることに関わる。ITIL 5を恐竜パークの物語と実務例でやさしく学びます。
+ラベル: ITIL 5, ITIL入門, サービスマネジメント
+元原稿: manuscript/02.md
+制作状態: 初稿・個別校閲前／Blogger未投稿
+共通CSS: blog/css/blogger-dialogue.css
+アイキャッチ制作案: 探検家の服装をした既存デザインの馬木まきが「ITILの有用性と保証とは？役に立つことと安心して使えること」を考える恐竜パークのオリジナルイラスト。
+本文挿絵: 物語シーン1枚、概念説明図1枚。画像本体は未作成。
+編集メモ: 元原稿をテーマ別に再構成したドラフトです。物語の連続性、技術用語、重複、図解は公開前に個別校閲する。
+-->
+<article class="itil5-series-article">
+<p><strong>ITILの有用性と保証とは？役に立つことと安心して使えること</strong> ITIL 5（ITIL Version 5）を学ぶと、言葉の定義だけではなく、何のためにその考え方が必要なのかが重要になります。この記事では恐竜テーマパークの出来事を手掛かりに、有用性は目的への適合、保証は必要な条件で使えることに関わることを、初心者にもわかるように整理します。</p><p>映画の物語と、そこから発展させた馬木まきの架空の運営演習を区別しながら、身近なITサービスにも置き換えて考えていきましょう。</p>
+<h2>物語で考えてみよう：馬木まきの恐竜パーク</h2>
+<p>見学車両から恐竜の姿が見えないとき、運営側と視察者では何を問題と感じるでしょうか。</p>
+<p>昼食を終えた一行に、ハモンドの孫であるレックスとティムも加わり、パークの見学ツアーが始まる。</p>
+<p>参加者が乗り込むのは、敷設された走行路に沿って進む無人運転の車両だ。車内から恐竜を眺められるように設計されており、車両の進行はビジターセンターの制御室から監視される。</p>
+<p>運営側から見れば、最新の技術を使った見せ場の一つである。来園者が自分で運転する必要はなく、用意されたコースを巡るだけで恐竜を観察できるはずだった。</p>
+<p>ところが、期待していた光景はなかなか現れない。</p>
+<p>車両が見学ポイントを通っても、肝心の恐竜が姿を見せないのだ。制御室でツアーを見守るハモンドは、思うようにいかない状況にいら立つ。</p>
+<p>考えてみれば、恐竜は人間の都合に合わせて動く展示物ではない。決められた場所を車両が通ったからといって、必ずそこで恐竜が姿を見せてくれるとは限らない。</p>
+<p>車両を走らせる仕組みは動いている。しかし、ツアー参加者が楽しみにしていた体験が、そのまま実現するわけではない。</p>
+<p><strong>運営側が「予定どおりに動いた」と判断することと、お客様が「期待していた体験ができた」と感じることは、必ずしも一致しないのである。</strong></p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">今回のテーマは「有用性・保証・UX・持続可能性からサービスを考える」ですね。どこから考えればいいのでしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">有用性は目的への適合、保証は必要な条件で使えることに関わることが大切です。パークの状況を一つずつ整理してみましょう。</p></div></div></div>
+<!-- 挿絵1：ITILの有用性と保証とは？役に立つことと安心して使えることを恐竜パークの場面で示すオリジナルイラスト。既存の探検家風の馬木まきを使用 -->
+<h2>ITIL 5の考え方を解説</h2>
+<p>有用性は目的への適合、保証は必要な条件で使えることに関わることは、サービスを構築・運営するうえで重要な観点です。ここでは専門用語を、何を判断するためのものかに着目して説明します。</p>
+<h3>有用性・保証・UX・持続可能性からサービスを考える</h3>
+<p>なぜ、見学車両が正常に走っていても、参加者は満足しないことがあるのだろうか。</p>
+<p>この疑問を考えるときに役立つのが、ITIL 5で扱う<strong>有用性（Utility）・保証（Warranty）・ユーザー体験（UX）・持続可能性（Sustainability）</strong>という四つの視点である。</p>
+<h3>有用性：そのサービスは何の役に立つのか</h3>
+<p><strong>有用性</strong>とは、特定のニーズを満たすために製品・サービスが提供する機能であり、「サービスが何をするのか」に着目する。目的への適合（fit for purpose）という観点で考えられる。</p>
+<p>見学ツアーの有用性を考えるなら、単に「車両が走る」ことだけではない。来園者が恐竜を観察し、説明を受け、恐竜の生態について学べることが、目的に結びつく機能になる。</p>
+<p>一方、車両が走行路を進んでも恐竜を見る機会が乏しければ、期待された目的を十分に果たせない可能性がある。</p>
+<h3>保証：必要な条件で利用できるか</h3>
+<p><strong>保証</strong>とは、製品・サービスが合意した要件を満たすという確証であり、「サービスがどのように機能するか」に着目する。利用への適合（fit for use）という観点で考えられる。</p>
+<p>保証では、一般に可用性、容量、情報セキュリティ、継続性などを検討する。見学ツアーであれば、予定時刻に車両を利用できること、所定の人数を受け入れられること、連絡手段や中止時の対応が準備されていることなどが、保証を考える際の具体例になる。</p>
+<p>ただし、<strong>ITILの保証だけで恐竜や施設の物理的安全性を認証できるわけではない</strong>。人身の安全に関わる条件は、専門分野の安全基準、法令、運用ルールと合わせて定める必要がある。</p>
+<h3>UX：実際に利用した人はどう感じたか</h3>
+<p><strong>ユーザー体験（User Experience：UX）</strong>は、ユーザーがサービスと提供者との関わりを通して感じる機能的・感情的な体験を指す。</p>
+<p>同じツアーでも、子どもは期待どおりの恐竜が見えずに残念に感じるかもしれない。研究者は病気のトリケラトプスに出会い、学術的な関心を持つかもしれない。不安な来園者は、説明不足や予定外の停車によって安心感を失うかもしれない。</p>
+<p>UXは、単なる「画面の使いやすさ」だけではない。案内が理解できるか、待ち時間の理由が伝わるか、スタッフがどう対応するかといった要素も体験に影響する。</p>
+<p>なお、<strong>顧客体験（Customer Experience：CX）</strong>は顧客の視点から捉える体験であり、UXと関連するが必ずしも同じではない。ツアーの体験者が満足していても、契約担当者が必要とする報告や説明が不足していれば、顧客からの評価は別のものになり得る。</p>
+<h3>持続可能性：将来にわたって成り立つか</h3>
+<p>ITIL 5では、<strong>持続可能性</strong>もサービスを考える重要な視点である。環境への配慮、社会的な発展、経済的な持続可能性について、現在および将来の要求を満たしていくという観点を含む。</p>
+<p>パークであれば、自然環境や動物の生態への影響、従業員や来園者の安全、長期的な維持管理費、組織として継続して運営できるかといった問いが考えられる。</p>
+<p>これは単に「省エネルギーであればよい」という意味ではない。短期的に人気を集めても、その運営方法が環境・社会・経済の面で成り立たなければ、持続的な価値の提供は難しい。</p>
+<h3>四つの視点を並べてみる</h3>
+<div class="table-scroll"><table><thead><tr><th>視点</th><th>確かめたいこと</th><th>見学ツアーでの例</th></tr></thead><tbody><tr><td>有用性</td><td>目的を満たす機能があるか</td><td>恐竜を観察し、説明を受けられる</td></tr><tr><td>保証</td><td>合意した条件で利用できるか</td><td>車両の提供、連絡、運行継続・中止の条件</td></tr><tr><td>UX</td><td>利用者がどう体験するか</td><td>発見の喜び、説明のわかりやすさ、不安</td></tr><tr><td>持続可能性</td><td>将来も責任を持って提供できるか</td><td>環境・安全・維持費を踏まえた運営</td></tr></tbody></table></div>
+<p>重要なのは、この四つを一つの数値で置き換えないことだ。運行システムの稼働率が高くても、恐竜をほとんど見られなければ有用性やUXに課題が残る。逆に、迫力ある体験があっても、必要な安全上の条件を満たさなければ提供すべきではない。</p>
+<!-- 挿絵2：ITILの有用性と保証とは？役に立つことと安心して使えることの概念・流れ・関係を示す図解。映画のロゴや公式図版を転載しない -->
+<h2>実際の仕事ではどう使う？</h2>
+<p>社内のシステム管理でも、利用者、費用を負担する担当者、外部ベンダーが同じ目的を持つとは限りません。立場ごとの期待を聞き、提供内容や連絡経路を文書化しておくことが重要です。</p>
+<p>この考え方を使うときは、最初に「誰が何を達成したいか」を確認し、観測できる事実と未確認の仮説を分けることが役立ちます。小さな改善でも、責任者、対応の順番、成果の確認方法を決めると継続しやすくなります。</p>
+<h3>馬木まきの運営演習：SLA案を作る前に、測り方を決める</h3>
+<p>まきはサービスレベルを検討するため、運営側と顧客側で話し合う項目を並べた。</p>
+<div class="table-scroll"><table><thead><tr><th>管理する項目</th><th>測定方法の例</th><th>合意前に決めること</th></tr></thead><tbody><tr><td>予定どおりの出発</td><td>出発記録と予定時刻の比較</td><td>許容する遅れと例外条件</td></tr><tr><td>案内・問い合わせへの応答</td><td>受付から初回回答までの時間</td><td>受付窓口、対応時間、緊急連絡の区別</td></tr><tr><td>状況変更の通知</td><td>判断から参加者への連絡までの時間</td><td>誰が通知し、何を伝えるか</td></tr><tr><td>説明の理解度</td><td>視察後の簡単なアンケート</td><td>何を尋ね、誰に共有するか</td></tr><tr><td>安全上の判断</td><td>点検・中止判断の記録</td><td>適用する専門基準と責任者</td></tr></tbody></table></div>
+<p>これらは、<strong>SLAを締結するために顧客と協議する候補項目</strong>であって、まだ合意済みのSLAではない。単に測定項目を表に並べただけでは契約上の約束は成立しない。</p>
+<p>仮に数値目標を設定する場合にも、現状の実測データを集め、達成可能性や安全性を確認し、顧客と合意する必要がある。「わかりやすいから」という理由だけで99％や100％を掲げても、適切なサービスレベルにはならない。</p>
+<h3>保証できることと、保証すべきでないこと</h3>
+<p>見学ツアーには、車両の提供、案内の実施、連絡や安全のための運行中止手順など、運営側が管理すべき事項がある。</p>
+<p>しかし、恐竜が指定時刻に現れるかどうかは別の話である。そこで「必ず恐竜を見せます」という約束を掲げれば、現場に無理な運行や危険な行動を促すかもしれない。</p>
+<p>運営側が直接制御できる事項と、制御できない事項を区別し、利用者にわかりやすく伝えること。それも、期待を適切に管理するための重要な仕事になる。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">有用性は目的への適合、保証は必要な条件で使えることに関わることを意識して、見学ツアーの運営を見直したいです！</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">よいですね。関係者に確認し、実際の結果から次の改善につなげましょう。</p></div></div></div>
+<h3>理解度チェック</h3>
+<p><strong>問題：</strong>「有用性・保証・UX・持続可能性からサービスを考える」について、サービス運営で特に重視したい考え方はどれでしょうか。</p>
+<ol><li>画面に問題が表示されなければ、利用者への確認は不要である。</li><li>有用性は目的への適合、保証は必要な条件で使えることに関わることを踏まえ、状況に合った判断をする。</li><li>担当者一人の経験だけで決定し、確認記録は残さない。</li></ol>
+<p><strong>正解：2。</strong>ITILの考え方は、利用者への価値、運営の条件、必要な関係者との連携を意識して適用します。安全に関する判断には別途、専門的な基準と適切な責任体制が必要です。</p>
+<h2>まとめ：ITILの有用性と保証とは</h2>
+<ul><li>有用性は目的への適合、保証は必要な条件で使えることに関わる。</li><li>有用性・保証・UX・持続可能性からサービスを考えるについて、目的と対象、実務での使い方を確認する。</li></ul>
+<p>馬木まきのパーク運営でも、システムが動いているという事実だけで判断は完結しません。関係者の期待、責任、影響を確認し、利用者へ届けたい価値と結びつけることが重要です。</p>
+<p>次回は<strong>「UXと持続可能性はサービス品質にどう影響する？」</strong>を取り上げます。</p>
+<aside><h3>参考情報と注記</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式：ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』を題材にした非公式学習記事です。馬木まき・恐竜型AIとパーク運営の改善演習は独自の架空設定です。映画の権利者・PeopleCertの公認や監修を受けていません。</small></p></aside>
+</article>
