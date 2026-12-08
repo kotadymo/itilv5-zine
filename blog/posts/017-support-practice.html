@@ -37,14 +37,10 @@ Bloggerタイトル: Supportとは？問い合わせ対応を改善につなげ�
 <h2>実際の仕事ではどう使う？</h2>
 <p>社内ヘルプデスクでは、古い手順を原因とする問い合わせを集計し、説明文の更新に結びつけます。</p>
 <p>目標が不明確なら、最初に利用者が何を実現したいかを尋ねます。問題が発生しているなら、確認できた事実、影響を受ける範囲、担当者、必要な対応を区別します。改善後にどんな変化が起きたかを測れるようにしておくと、次の活動に学びをつなげられます。</p>
-<h3>馬木まきの実践演習：プロダクト仕様とプロトタイプを作る</h3><p>まきは、監視システムの要件を簡単な仕様にまとめる。</p>
-<h3>見学ツアー監視システム・仕様例</h3>
-<div class="table-scroll"><table><thead><tr><th>ID</th><th>要求項目</th><th>仕様の考え方</th></tr></thead><tbody><tr><td>R-01</td><td>車両の状態表示</td><td>車両ごとに状態と最終更新時刻を表示する</td></tr><tr><td>R-02</td><td>通信状態の確認</td><td>更新できない場合は「正常」と表示せず、情報が古いことを示す</td></tr><tr><td>R-03</td><td>連絡先の表示</td><td>状況に応じた連絡先と担当部門を参照できる</td></tr><tr><td>R-04</td><td>対応記録</td><td>誰が、いつ、何を確認したかを記録できる</td></tr><tr><td>R-05</td><td>権限管理</td><td>記録の参照・変更を役割に応じて制限する</td></tr><tr><td>R-06</td><td>運用継続</td><td>システム利用不可時の代替連絡方法を別途定める</td></tr></tbody></table></div>
-<p>この時点では、更新間隔や応答性能などの数値を確定していない。必要な数値は、現場の要求や実測データ、関連する安全基準に基づいて決める。</p>
-<p>仕様とは別に、まきは<strong>画面プロトタイプ</strong>を考える。</p>
-<p>例えば、車両一覧の試作画面には、車両名・現在位置・最終更新時刻・通信状態・担当部門への連絡手段を並べる。実際の制御機器に接続せず、試験用のデータを使えば、画面の見やすさや操作の流れを検討できる。</p>
-<p>試作品を見た運用担当者から「情報が古くなった車両はもっと目立たせてほしい」という意見が出れば、設計を修正する。</p>
-<p>一方、<strong>試作画面が見やすかったからといって、本番環境で安全に動作することが証明されたわけではない</strong>。仕様の確認、機能・統合テスト、必要な安全評価、運用への引継ぎは別に行う必要がある。</p>
+<h3>馬木まきの実践演習：問い合わせから改善につなげる</h3>
+<p>まきは案内画面の試験利用で寄せられた問い合わせを整理した。問い合わせを解決するだけでなく、同じ困りごとが繰り返される理由を調べ、運用や設計の担当者へ改善の材料を渡す。</p>
+<div class="table-scroll"><table><thead><tr><th>問い合わせの例</th><th>初期対応</th><th>次の改善</th></tr></thead><tbody><tr><td>案内の見方がわからない</td><td>利用者が見ている画面と目的を確認</td><td>案内手順とヘルプ表示を見直す</td></tr><tr><td>試験画面が表示されない</td><td>影響範囲と発生時刻を確認</td><td>必要に応じてインシデント対応へ引き継ぐ</td></tr><tr><td>同じ質問が繰り返される</td><td>問い合わせ記録と回答を整理</td><td>ナレッジの更新や画面設計の改善を検討</td></tr></tbody></table></div>
+<p>対応後は、利用者が本来の作業を再開できたかを確認する。受付票の終了だけを成功とせず、利用者の成果や問い合わせの再発状況を見ながら改善する。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">Supportは利用者の困りごとを支え、その情報を運用や設計の改善へ戻します。 判断の根拠も記録しておきましょう。</p></div></div>
