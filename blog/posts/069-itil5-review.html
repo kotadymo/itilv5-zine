@@ -1,105 +1,64 @@
-<!-- 記事番号:69
+<!-- 記事番号:069
 Bloggerタイトル:ITIL 5の重要ポイント総復習！恐竜パークから学ぶ7つの視点
-検索向け説明文:価値・ライフサイクル・側面・原則・運用・改善の関係を振り返る。ITIL 5を物語でわかりやすく解説。
-ラベル:ITIL 5,ITIL入門,サービスマネジメント
-元原稿:manuscript/99-epilogue.md
-状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
+検索向け説明文:ITIL 5の学習内容を7つの視点で整理。価値、サービス関係、ライフサイクル、4つの側面、ガバナンス、障害対応、AI活用を恐竜パークの物語で復習します。
+ラベル:ITIL 5,ITIL入門,総復習,サービスマネジメント
+元原稿:manuscript/01.md〜12.md・99-epilogue.md（七つの観点のみ参照）
+状態:連載再編のため改稿、Blogger未投稿
 共通CSS:blog/css/blogger-dialogue.css
-アイキャッチ画像1枚と本文挿絵2枚は後から作成する。未作成画像へのリンクなし。
+アイキャッチ案:探検家風の馬木まきがパークの運営ボードで学習内容を振り返るオリジナルイラスト
+本文挿絵案:七つの観点をまとめたオリジナルの学習マップ
+画像本体は未制作
 -->
 <article class="itil5-series-article">
-<p><strong>今回のテーマは「ITIL 5の重要ポイント総復習！恐竜パークから学ぶ7つの視点」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p>
-<p>馬木まきの会話とパークの再建活動は本ブログ独自の架空設定です。映画の出来事と区別したうえで、身近なサービス運営の改善に応用します。</p>
-<h2>物語：馬木まきは定時に帰れる？</h2><p>パークで起きた問題を振り返り、まきは設備、組織、顧客、改善の各視点がつながっていると感じました。</p><p>夕方の会議室に、窓からやわらかな光が差し込んでいた。</p>
-<p>机の上には、何度も書き直した再建計画書。隣のノートパソコンには、新しい監視システムの試作画面が表示されている。</p>
-<p>いくつかの項目には、緑色の「正常」という表示が並んでいた。</p>
-<p>馬木まきは、それを見ながら少しだけ笑った。</p>
-<p>はじめてジュラシック・パークの管理エリアへ案内された日も、こんなふうに画面の緑色を見て安心した。</p>
-<p>ツアー車両も、電気柵も、通信も、そのとき画面に表示されていた状態は正常だった。</p>
-<p>「全部正常なら、きっと大丈夫」</p>
-<p>そう思った自分を、今なら少しだけ心配に思う。</p>
-<p>あの視察で起きたことを、まきは忘れていない。</p>
-<p>ネドリーによる妨害で一部の保安設備や車両が停止したこと。</p>
-<p>ティラノサウルスが脱走し、人々が危険にさらされたこと。</p>
-<p>復旧のためにシステム全体を再起動しても、元の状態には簡単に戻らなかったこと。</p>
-<p>エリーが電源を復帰させ、離れた場所で電気柵を登っていたティムが感電したこと。</p>
-<p>レックスが制御室のコンピューターから扉や電話の機能を回復させ、グラントが助けを求めたこと。</p>
-<p>一人ひとりの仕事が、次の人の仕事へつながらなければ、必要な成果には届かないこと。</p>
-<p>そして、あの映画で生存者たちが島を離れた後、パークの再建が実現したわけではないことも。</p>
-<p>今、まきがいるのは映画の制御室ではない。</p>
-<p>再建計画を検討するための事務所であり、パソコンに表示されているのは<strong>試験用の運営システム</strong>だ。パークは再開しておらず、危険な設備をこの画面から動かしているわけでもない。</p>
-<p>それでも、ここから始められる仕事はある。</p>
-<p>まきは緑色の表示だけでなく、最後にデータを取得した時刻や、確認を担当した人の記録にも目を通した。</p>
-<p>画面の一番下に、黄色い表示がある。</p>
-<p><strong>「監視データの更新確認：未完了」</strong></p>
-<p>以前なら、「こんなに緑色なのに、まだ終わらないんですか！」と焦っていたかもしれない。</p>
-<p>でも、今日は少し違った。</p>
-<p>黄色い表示は、確認していないことを、確認したふりで隠していない証拠でもある。</p>
-<p>何がわかっていて、何がまだわからないのか。</p>
-<p>それが見えれば、次に何を確認するべきかも考えられる。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">どの章を一番覚えておけばいいですか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">一つの用語だけでなく、価値・ライフサイクル・四つの側面・原則・改善を結びつけて考えましょう。</p></div></div>
-</div>
-<!-- 本文挿絵1：「ITIL 5の重要ポイント総復習！恐竜パークから学ぶ7つの視点」の物語場面。オリジナルキャラクター馬木まきを探検家風衣装で描く -->
-<h2>ITIL 5の考え方を解説</h2><p>特に大切なのは、<strong>「価値・ライフサイクル・側面・原則・運用・改善の関係を振り返る」</strong>という視点です。記事のテーマに関係する概念を整理し、パークの状況で確かめていきましょう。</p>
-<h3>もう一度、緑色の画面を前にして</h3><p>夕方の会議室に、窓からやわらかな光が差し込んでいた。</p>
-<p>机の上には、何度も書き直した再建計画書。隣のノートパソコンには、新しい監視システムの試作画面が表示されている。</p>
-<p>いくつかの項目には、緑色の「正常」という表示が並んでいた。</p>
-<p>馬木まきは、それを見ながら少しだけ笑った。</p>
-<p>はじめてジュラシック・パークの管理エリアへ案内された日も、こんなふうに画面の緑色を見て安心した。</p>
-<p>ツアー車両も、電気柵も、通信も、そのとき画面に表示されていた状態は正常だった。</p>
-<p>「全部正常なら、きっと大丈夫」</p>
-<p>そう思った自分を、今なら少しだけ心配に思う。</p>
-<p>あの視察で起きたことを、まきは忘れていない。</p>
-<p>ネドリーによる妨害で一部の保安設備や車両が停止したこと。</p>
-<p>ティラノサウルスが脱走し、人々が危険にさらされたこと。</p>
-<p>復旧のためにシステム全体を再起動しても、元の状態には簡単に戻らなかったこと。</p>
-<p>エリーが電源を復帰させ、離れた場所で電気柵を登っていたティムが感電したこと。</p>
-<p>レックスが制御室のコンピューターから扉や電話の機能を回復させ、グラントが助けを求めたこと。</p>
-<p>一人ひとりの仕事が、次の人の仕事へつながらなければ、必要な成果には届かないこと。</p>
-<p>そして、あの映画で生存者たちが島を離れた後、パークの再建が実現したわけではないことも。</p>
-<p>今、まきがいるのは映画の制御室ではない。</p>
-<p>再建計画を検討するための事務所であり、パソコンに表示されているのは<strong>試験用の運営システム</strong>だ。パークは再開しておらず、危険な設備をこの画面から動かしているわけでもない。</p>
-<p>それでも、ここから始められる仕事はある。</p>
-<p>まきは緑色の表示だけでなく、最後にデータを取得した時刻や、確認を担当した人の記録にも目を通した。</p>
-<p>画面の一番下に、黄色い表示がある。</p>
-<p><strong>「監視データの更新確認：未完了」</strong></p>
-<p>以前なら、「こんなに緑色なのに、まだ終わらないんですか！」と焦っていたかもしれない。</p>
-<p>でも、今日は少し違った。</p>
-<p>黄色い表示は、確認していないことを、確認したふりで隠していない証拠でもある。</p>
-<p>何がわかっていて、何がまだわからないのか。</p>
-<p>それが見えれば、次に何を確認するべきかも考えられる。</p>
-<h3>十二章で学んだ、七つのこと</h3><p>まきは再建計画書の裏表紙を開いた。</p>
-<p>そこには、これまで学んだことを整理した一枚のメモが挟んである。</p>
-<p>はじめてITILという言葉を聞いたとき、まきはシステム障害への対処方法をまとめた難しい手順集のように思っていた。</p>
-<p>今は少し違う。</p>
-<p>インシデントへの対応は重要だ。でも、それだけがサービスの運営ではない。</p>
-<p>利用者が必要とする価値は何か。どんな期待や約束があるか。どのような人と技術が関わるか。誰が方向づけ、判断し、運営を改善していくか。</p>
-<p>まきは十二章の学びを、自分なりに七つの観点にまとめた。</p>
-<div class="table-scroll"><table><thead><tr><th>学びの観点</th><th>忘れたくないこと</th></tr></thead><tbody><tr><td>価値とサービス</td><td>恐竜やシステムを用意することと、利用者へ価値を届けることは違う</td></tr><tr><td>顧客とサービス関係</td><td>運営側の都合だけでなく、利用者や関係者の期待と責任を考える</td></tr><tr><td>製品・サービスライフサイクル</td><td>作る前から運用・支援・改善までをつなぎ、必要に応じて反復する</td></tr><tr><td>4つの側面</td><td>人、パートナー、情報・技術、仕事の流れを全体として捉える</td></tr><tr><td>バリューシステムと管理</td><td>原則、ガバナンス、プラクティスによって責任ある運営を支える</td></tr><tr><td>障害対応・バリューストリーム・改善</td><td>影響を見極め、仕事をつなぎ、結果から学び続ける</td></tr><tr><td>AIと他の方法論</td><td>AI、DevOps、PRINCE2を目的に合わせて使い、導入を成功と混同しない</td></tr></tbody></table></div>
-<p>この七つは、まきが学習を振り返るためにまとめた観点だ。ITIL Foundationの公式な七分類という意味ではない。</p>
-<p>一つの仕組みだけを覚えても、すべての問題を解決できるわけではない。</p>
-<p>例えば、監視画面を新しくしても、現場の状態を正しく取得できなければ判断を誤る可能性がある。</p>
-<p>変更の手順を作っても、影響を受ける利用者や専門的な安全条件を考えなければ、新たな危険を生むかもしれない。</p>
-<p>AIによって作業を速くしても、その仕事の目的が曖昧なら、必要な価値は生まれないかもしれない。</p>
-<p>まきはメモの一番下に、大きな字で書いた。</p>
-<p><strong>「技術が動いたか」だけでなく、「人に必要な価値が届いたか」を考える。</strong></p>
-<!-- 本文挿絵2：「ITIL 5の重要ポイント総復習！恐竜パークから学ぶ7つの視点」を示す独自の概念図 -->
-<h2>実際の仕事ではどう使う？</h2><p>自社のサービスを選び、目標、利用者、責任、測定、改善策を一枚にまとめると復習できます。</p>
-<p>実務で取り入れるときは、最初に達成したい成果を言葉にし、利用者と提供者の期待に違いがないかを確かめます。次に現状を記録して、小さく試し、結果を確認します。うまくいかなかった部分を隠さず、次の改善につなげることが重要です。</p>
-
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">自社のサービスを選び、目標、利用者、責任、測定、改善策を一枚にまとめると復習できます。</p></div></div>
-</div>
+<p><strong>ITIL 5の用語を一通り学んでも、実際の問題にどう使えばよいのかわからない。</strong>そんなときは、個々の言葉の暗記から一度離れ、サービスを全体として見てみましょう。</p>
+<p>ここまでの連載では、恐竜がいるだけではサービスにならないこと、設備が正常でも利用者が困ること、ひとつの障害が人や組織に大きな影響を与えることを学んできました。今回は馬木まきが再建計画を振り返り、ITIL 5で押さえたい考え方を七つの観点で整理します。この七分類はブログ独自の復習用整理であり、ITILの公式な七分類ではありません。</p>
+<h2>物語：再建計画書を見返した馬木まき</h2>
+<p>夕方の会議室。机の上には、何度も修正した恐竜パークの再建計画書が置かれていました。壁には「監視システムの更新」「スタッフの訓練」「安全確認」「ツアーの見直し」と書かれた付箋が貼られています。</p>
+<p>馬木まきは探検家風のベストのポケットからペンを出すと、少し困った顔で言いました。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">ITILの言葉をいっぱい勉強しました。でも全部覚えていないと、パークを運営できないんでしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">言葉を思い出すだけでなく、起きている問題に適切な問いを立てられることが重要です。七つの観点で整理してみましょう。</p></div></div></div>
+<p>まきは最初の日の管理センターを思い出しました。画面は緑色で、車両も電気柵も正常に見えたのに、開園前の視察では恐ろしい事態が起きました。事故の原因を一つの部署や装置だけで説明することはできません。</p>
+<p>まきは付箋を並べ替え始めました。利用者の価値、関係者の期待、サービスを作る仕事、運営の責任、障害への対応。ばらばらに見えた事柄が、少しずつ一つにつながっていきます。</p>
+<!-- 本文挿絵1：馬木まきと七つの観点を示す学習マップ -->
+<h2>1. 価値とサービス：何を作ったかより、何を実現したか</h2>
+<p>最初に確認するのは「誰のために、どんな成果を実現したいのか」です。見学車両を完成させたことは重要ですが、そのことと利用者が安全に恐竜を見学できたことは同じではありません。</p>
+<p>プロダクトは価値の提供を支えるリソースの組み合わせであり、サービスは利用者が望む成果を得られるよう支援します。アウトプットとアウトカムを区別し、価値を一方的に決めず利用者と共創することが出発点です。</p>
+<h2>2. 顧客とサービス関係：同じ『お客様』でも役割が違う</h2>
+<p>費用を承認するスポンサー、必要な成果や条件を定める顧客、実際にサービスを使うユーザーは、必ずしも同じ人ではありません。パークの創設者、視察者、運営組織も関心が異なります。</p>
+<p>提供者と利用者がどんな情報を共有し、どこまで協力するかによって関係の形も変わります。契約の中身だけでなく、案内、問い合わせ、障害時の連絡までを含めて考える必要があります。</p>
+<h2>3. 製品・サービスライフサイクル：完成したら終わりではない</h2>
+<p>ITIL 5では、Discover、Design、Acquire、Build、Transition、Operate、Deliver、Supportという八つの活動が互いにつながることを学びました。構想だけでも、開発だけでも、運用だけでも価値は届けられません。</p>
+<p>運用中に得られた利用者の声は、再び発見や設計の活動へ戻せます。試験用の画面が完成したとしても、安全な運用に必要な準備が整わなければ利用を始めてよいとは限りません。</p>
+<h2>4. 四つの側面：人・外部組織・技術・仕事の流れ</h2>
+<p>四つの側面は、組織と人材、パートナーとサプライヤー、情報とテクノロジー、バリューストリームとプロセスです。監視画面を新しくしても、担当者が判断できなければ問題は残ります。</p>
+<p>協力会社との契約や連絡経路が曖昧なら、障害対応が遅れることもあります。情報の更新時刻や正しさ、仕事の引継ぎまで含め、技術だけに偏らず確認しましょう。</p>
+<h2>5. ガバナンスと原則：何を許可し、何を止めるか</h2>
+<p>開園するという判断には、責任を持つ人と必要な評価が関わります。ガバナンスは方向づけと監視を通して組織の判断を支えます。七つの従うべき原則は、そのときの意思決定の指針です。</p>
+<p>例えば「シンプルにする」とは、重要な安全確認を省くことではありません。「自動化する」とは、判断の責任を機械へ押し付けることでもありません。複数の原則を組み合わせ、価値と必要な統制を両立させます。</p>
+<h2>6. 障害対応と改善：復旧だけでは十分ではない</h2>
+<p>ネドリーによるシステム停止から、インシデント、問題、原因分析、変更、継続性の違いを学びました。重大な影響が生じたときには、人命の保護や必要な連絡を優先し、原因調査とサービス復旧を適切につなぎます。</p>
+<p>一時的にシステムが動いても、再発の原因が残っている場合があります。事実と仮説を分け、次に何を調べるかを明確にすることが重要です。責任者を責めて終わらず、組織が学べる仕組みを整えます。</p>
+<h2>7. AIと他の手法：新しい技術を目的にしない</h2>
+<p>AI、DevOps、PRINCE2はいずれも、使い方を誤れば目的から離れてしまいます。AIで監視情報を分析できても、重要設備を自動操作してよいとは限りません。開発を速く進められても、運用や安全の受入基準が不要になるわけではありません。</p>
+<p>新しい技術や手法を取り入れる際は、どの成果を改善したいのか、どんな失敗が起こり得るか、誰が責任を持つのかを確認します。</p>
+<h2>七つの観点を一覧で復習する</h2>
+<div class="table-scroll"><table><thead><tr><th>観点</th><th>自分に問いかけること</th></tr></thead><tbody>
+<tr><td>価値とサービス</td><td>誰がどんな成果を得たいか？</td></tr>
+<tr><td>顧客と関係</td><td>誰が決め、誰が使い、誰と協力するか？</td></tr>
+<tr><td>ライフサイクル</td><td>設計から運用・支援までつながるか？</td></tr>
+<tr><td>四つの側面</td><td>人・外部組織・技術・仕事の流れに抜けはないか？</td></tr>
+<tr><td>ガバナンス</td><td>誰が何を許可し、どんな条件で止めるか？</td></tr>
+<tr><td>障害・改善</td><td>復旧後に何を学び、再発をどう防ぐか？</td></tr>
+<tr><td>AI・関連手法</td><td>技術の導入が目的になっていないか？</td></tr></tbody></table></div>
+<h2>実務に当てはめる：社内ポータルを改善するなら</h2>
+<p>社内ポータルの手順が古く、社員から問い合わせが増えているとします。価値の視点では「社員が正しい手順を見つけて仕事を完了できること」を成果として定めます。関係者の視点では、情報の責任部署、更新担当者、利用者の役割を明確にします。</p>
+<p>ライフサイクルの視点では、問い合わせの分析から内容の修正、公開、運用、再確認までをつなぎます。四つの側面では人材と情報の更新方法、外部サービスへの依存、承認の流れを確認します。改善後の問い合わせ件数や自己解決の状況を測り、次に直す箇所を決めます。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">技術が動くかだけじゃなくて、利用者の成果を中心に考えると全部つながるんですね！</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">はい。言葉を一つずつ覚えるより、複数の視点で同じサービスを見てみることが実務に役立ちます。</p></div></div></div>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>サービスの成功を監視装置の稼働率だけで評価できる？</p>
-<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>いいえ。価値、関係者、運営、改善など複数の観点を総合する。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
-<p><strong>正解：2。</strong>一つの用語だけでなく、価値・ライフサイクル・四つの側面・原則・改善を結びつけて考えましょう。</p>
+<p><strong>問題：</strong>システムの稼働率が高いのに利用者の業務が進まないとき、最初に見直すべきことはどれでしょうか。</p>
+<ol><li>稼働率が高いのでサービスは成功と判断する。</li><li>利用者が達成したい成果と、サービス全体の流れを確認する。</li><li>新しいAIツールを必ず導入する。</li></ol>
+<p><strong>正解：2。</strong>技術の状態だけでなく、利用者の成果と関係者の活動を確かめ、改善する対象を判断します。</p>
 <h2>まとめ</h2>
-<ul><li>いいえ。価値、関係者、運営、改善など複数の観点を総合する。</li><li>一つの用語だけでなく、価値・ライフサイクル・四つの側面・原則・改善を結びつけて考えましょう。</li><li>自社のサービスを選び、目標、利用者、責任、測定、改善策を一枚にまとめると復習できます。</li></ul>
-<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
-<p>次回は<strong>「ITIL 5を実務で使うには？馬木まきの改善チェックリスト」</strong>を学びます。</p>
-<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>非公式の学習記事です。映画の権利者およびPeopleCertから公認・監修を受けていません。馬木まきと恐竜型AIの会話と再建演習は独自の架空設定です。</small></p></aside>
+<p>ITIL 5の学びは、一つの技術だけでサービスの成功を判断しないことにつながります。馬木まきは、パークの再建計画に「誰へ何を届けるのか」「誰が判断するのか」「どう改善するのか」を書き足しました。</p>
+<p>次回は<strong>「ITIL 5を実務で使うには？馬木まきの改善チェックリスト」</strong>です。自分の仕事で何から始めるかを整理しましょう。</p>
+<aside><h3>参考情報と注記</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154/" target="_blank" rel="noopener noreferrer">PeopleCert：ITIL Foundation（Version 5）</a></p><p><small>本記事は映画『ジュラシック・パーク』に着想を得た非公式学習記事です。映画の権利者・PeopleCertの公認・監修を受けていません。馬木まきとAIの会話、および演習は独自の架空設定です。</small></p></aside>
 </article>
