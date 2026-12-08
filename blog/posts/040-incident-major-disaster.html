@@ -1,0 +1,57 @@
+<!-- 記事番号:40
+タイトル:インシデント・重大インシデント・災害の違いとは？
+SEO説明文:サービス影響と対応能力を見て危機の性質を理解する。ITIL 5を恐竜パークの物語で解説。
+ラベル:ITIL 5,ITIL入門,サービスマネジメント
+元原稿:manuscript/08.md
+状態:編集初稿・個別校閲前／Blogger未投稿
+共通CSS:blog/css/blogger-dialogue.css
+画像:アイキャッチ1枚、本文挿絵2枚の制作・挿入を予定。未作成画像は埋め込まない。
+-->
+<article class="itil5-series-article">
+<p><strong>インシデント・重大インシデント・災害の違いとは？</strong> ITIL 5（ITIL Version 5）の考え方を、映画『ジュラシック・パーク』と馬木まきの運営演習を通じて学びます。今回のポイントは、サービス影響と対応能力を見て危機の性質を理解することです。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
+<h2>物語：恐竜パークで何が起こった？</h2><p>暴風雨と施設の停止が重なる島では、来園者の安否と運営システムの復旧を切り分けて考える必要があります。</p><p>車両が止まったまま、雨が降り続いている。</p>
+<p>やがて、ティラノサウルスが柵の向こうから姿を現す。いつもなら人間の見学区域と恐竜の区域を分けるはずの設備は、すでに機能を失っていた。</p>
+<p>ティラノサウルスは柵の外へ出て、停車中の車両に近づいてくる。</p>
+<p>車両の中にいるレックスとティムは恐怖におびえ、懐中電灯の光が恐竜の注意を引いてしまう。</p>
+<p>巨大な恐竜は車両を襲い、ひっくり返す。</p>
+<p>混乱の中、弁護士のドナルド・ジェナーロは車から離れて逃げ出すが、ティラノサウルスに襲われ、命を落とす。マルコムも負傷する。</p>
+<p>少し前まで、乗客にとっての問題は「車が動かない」「ツアーが予定どおり進まない」ということだった。</p>
+<p>しかし、今はまったく状況が違う。</p>
+<p>人が命を落とし、けが人が出て、子どもたちが危険な場所に取り残されている。</p>
+<p>車両を再び動かせるかどうかだけを考えていては、目の前の事態に対応できない。</p>
+<p>必要なのは、人々がどこにいるのかを把握し、その場の危険から守り、助けを必要とする人へ適切な支援を届けることだ。</p>
+<p><strong>サービスの停止が、人命に関わる緊急事態へと変わってしまったのである。</strong></p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">今回の「インシデント・重大インシデント・災害の違いとは？」について、どんな点を確認すればいいですか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">サービス影響と対応能力を見て危機の性質を理解することを意識しましょう。状況と関係者の役割を確認するのが出発点です。</p></div></div></div>
+<!-- 本文挿絵1：インシデント・重大インシデント・災害の違いとは？の学習場面。探検家風の馬木まきを描く -->
+<h2>ITIL 5の考え方を解説</h2><p>サービス影響と対応能力を見て危機の性質を理解するというポイントを踏まえ、言葉の定義と関連する概念を確認します。</p>
+<h3>災害：単に規模が大きい障害ではない</h3>
+<p>ITIL 5では、<strong>災害（Disaster）</strong>の定義を学ぶ。</p>
+<p>ここでいう災害は、<strong>組織に大きな損害または深刻な損失をもたらす、突然の計画外の出来事</strong>であり、その結果、<strong>重要な事業機能を、事前に定めた最小期間にわたり提供できなくなる状態</strong>を伴う。</p>
+<p>この定義には、重要な要素がいくつかある。</p>
+<ul><li>突然の計画外の出来事である。</li><li>組織に大きな損害や深刻な損失を生じさせる。</li><li>重要な事業機能が利用できなくなる。</li><li>その停止が、あらかじめ定めた最小期間に及ぶ。</li></ul>
+<h3>インシデント・重大インシデント・災害の違い</h3>
+<div class="table-scroll"><table><thead><tr><th>用語</th><th>判断の中心</th></tr></thead><tbody><tr><td>インシデント</td><td>サービスが計画外に中断・低下したか</td></tr><tr><td>重大インシデント</td><td>重大な事業影響があり、即時の調整が必要か</td></tr><tr><td>災害</td><td>深刻な損害・損失があり、重要事業機能が所定の期間提供できなくなったか</td></tr></tbody></table></div>
+<p>これらは「小→中→大」の順に並べるだけでは理解できない。</p>
+<p>災害は、単に障害の件数が増えたことではなく、<strong>組織の重要な事業機能が維持できない状況</strong>に注目する。</p>
+<p>パークのように人命への深刻な影響がある場合、一般的な感覚では「大災害」と呼びたくなるだろう。しかし、ITILの正式な災害に分類するには、重要機能の停止範囲と、あらかじめ定められた最小期間などの条件を確認する必要がある。</p>
+<p><strong>映画だけから、パークが事前に設定した災害判定の時間基準を確認することはできない。</strong> したがって、本書では映画の出来事を、災害の定義やその準備を考える題材として扱い、ITILの正式な分類を断定しない。</p>
+<h3>災害を認定するまで、人命対応を待つのか</h3>
+<p>待つべきではない。</p>
+<p>ITILの用語上、重大インシデントか災害かという分類を検討することと、人命の危険に対応することは、別の問題である。</p>
+<p>人命にかかわる切迫した危険が確認できれば、組織の災害判定条件を満たしたかどうかに関係なく、専門的な緊急対応を始めなければならない。</p>
+<p><strong>「災害と認定されていないから避難対応をしない」という判断は、ITILの定義から導かれるものではない。</strong></p>
+<!-- 本文挿絵2：インシデント・重大インシデント・災害の違いとは？を図解したオリジナル画像を追加 -->
+<h2>実際の仕事ではどう使う？</h2><p>災害対応では、復旧速度だけでなく、従業員と利用者の安全を優先します。限られた人員と通信手段の中で重要なサービスを守る計画が必要です。</p>
+<p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
+<h3>【本書独自の演習】重大インシデントの判断表を作る</h3><p>まきは、通常のITサポートだけでは扱えない状況に気づけるよう、判断材料を整理した。</p>
+<h3>緊急時の評価表（設計例）</h3>
+<div class="table-scroll"><table><thead><tr><th>確認すること</th><th>状況の例</th><th>取り扱い</th></tr></thead><tbody><tr><td>利用者への影響</td><td>車両が停止し移動できない</td><td>インシデントの影響を確認</td></tr><tr><td>事業への影響</td><td>ツアー全体を提供できない</td><td>重大インシデントとしての調整を検討</td></tr><tr><td>人命への危険</td><td>危険区域に人がいる可能性</td><td>専門の緊急・安全対応を最優先</td></tr><tr><td>重要機能の停止</td><td>複数の機能が利用できない</td><td>継続性・復旧の必要性を評価</td></tr><tr><td>災害判定</td><td>重要機能の停止と所定の期間</td><td>事前定義した条件で評価</td></tr><tr><td>原因の状況</td><td>確定していない</td><td>仮説と事実を分けて調査</td></tr></tbody></table></div>
+<p><strong>この表にある「災害判定」は、人命対応を開始するための条件ではない</strong>。</p>
+<p>重大な危険があるなら、分類が確定していなくても専門的な対応が必要だ。</p>
+<p>また、インシデントの重大性を単に「影響人数×緊急度」のような数値だけで判断するのではなく、人命、安全上の必須条件、影響範囲、組織の責任などを考える必要がある。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">サービス影響と対応能力を見て危機の性質を理解することを、運用チェックに入れます。</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">はい。誰に影響するのかを確かめ、必要な情報を残して改善につなげてください。</p></div></div></div>
+<h3>理解度チェック</h3><p><strong>問題：</strong>インシデント・重大インシデント・災害の違いとは？について、正しい判断はどれでしょうか。</p><ol><li>担当者が経験豊富なら、影響の確認は不要である。</li><li>サービス影響と対応能力を見て危機の性質を理解することを前提に、目的と影響を確認する。</li><li>異常があっても、記録を残さずに進める。</li></ol><p><strong>答え：2。</strong>ITILは状況と目標に沿った判断を支えるものです。人命や危険設備に関わる場面では専門的な安全基準と責任体制が別途必要です。</p>
+<h2>まとめ</h2><ul><li>サービス影響と対応能力を見て危機の性質を理解する。</li><li>「災害：単に規模が大きい障害ではない」を、サービス運営の具体的な判断につなげる。</li><li>利用者への影響と、情報の引継ぎを重視する。</li></ul>
+<p>馬木まきのパーク運営を通して見えてくるのは、技術の正しさだけでなく、どんな価値を誰に届けるのかという問いです。今日の学びを職場のシステムにも当てはめてみてください。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>
+</article>
