@@ -1,0 +1,63 @@
+<!-- 記事番号:47
+Bloggerタイトル:システムの依存関係とは？変更の影響範囲を見抜く
+検索向け説明文:一つの操作が複数の機能に与える影響を確認する。ITIL 5を恐竜パークの物語でわかりやすく学べます。
+ラベル:ITIL 5,ITIL入門,サービスマネジメント
+元原稿:manuscript/09.md
+状態:編集初稿・個別校閲前／Blogger未投稿
+共通CSS:blog/css/blogger-dialogue.css
+アイキャッチ1枚と本文挿絵2枚は後から制作。未作成画像URLは使わない。
+-->
+<article class="itil5-series-article">
+<p><strong>システムの依存関係とは？変更の影響範囲を見抜く</strong> ITIL 5（ITIL Version 5）の基本を、恐竜テーマパークの出来事から学びます。今回のテーマでは、一つの操作が複数の機能に与える影響を確認することが重要です。技術だけでなくサービス利用者や運営の条件も考えましょう。</p>
+<p>馬木まきと恐竜型AIによる会話は、映画を題材にした架空の演習です。実際の業務でも応用できる考え方を、物語から段階的に整理します。</p>
+<h2>物語：恐竜パークで考えてみよう</h2><p>パークを復旧するための操作が、別の設備や現場の人に影響する可能性を考えましょう。</p><p>エリーが保守施設で電源を戻そうとしているころ、グラントはレックスとティムを連れて、ビジターセンターへ戻る途中にいた。</p>
+<p>三人の前には高い電気柵がある。</p>
+<p>その電気柵は、システム全体が停止した影響で通電していない。</p>
+<p>三人は柵を越えて進もうとする。</p>
+<p>グラントとレックスは先に降りるが、ティムはまだ柵の上にいる。</p>
+<p>そのころ、離れた保守施設では、エリーが遮断器を操作していた。</p>
+<p>次の瞬間、柵に電気が流れ始める。</p>
+<p>ティムは感電し、柵から落下してしまう。</p>
+<p>グラントは倒れたティムに駆け寄り、心肺蘇生を行う。やがてティムは息を吹き返す。</p>
+<p>この場面で起こったことは、単に「復旧に失敗した」という話ではない。</p>
+<p>エリーの操作によって、電気設備は再び機能した。</p>
+<p>しかし、その設備が通電した場所には、まだ人がいた。</p>
+<p>技術的には元へ戻そうとした操作が、現場にいる人の命を脅かしてしまったのである。</p>
+<p>重要なのは、電源を戻すこと自体が常に悪いという話ではない。</p>
+<p><strong>設備の状態が変わるとき、その影響を受ける場所に何があり、誰がいるのかを確認する必要がある</strong>ということだ。</p>
+<p>もちろん、映画から「エリーが正式な復電手順を無視した」「制御室から特定の警告が送られなかった」といった詳細な運用規則の有無を断定することはできない。</p>
+<p>だが、少なくとも復電と同時にティムが感電したという事実は、運営と現場の状況が一致しないまま設備の状態が変わったことの危険性を考えさせる。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">「システムの依存関係とは？変更の影響範囲を見抜く」を考えると、どこまで確認すればよいのでしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">一つの操作が複数の機能に与える影響を確認することが判断の鍵になります。まず関係する人と活動を確かめましょう。</p></div></div></div>
+<!-- 本文挿絵1：システムの依存関係とは？変更の影響範囲を見抜くと馬木まきのオリジナル場面 -->
+<h2>ITIL 5の考え方を解説</h2><p>一つの操作が複数の機能に与える影響を確認することを理解するため、関連する専門用語と具体的な活動を見ていきます。</p>
+<h3>依存関係：一つの操作は、どこへ影響するか</h3><p>パークのシステム全体を停止させると、関係する設備やサービスの状態も変わる。</p>
+<p>「コンピューターだけを再起動すれば元に戻る」と思っていても、電源や制御の状態、現場の設備などに影響する場合がある。</p>
+<p>このような場合、製品・サービスを支える構成要素とその関係を把握することが重要だ。</p>
+<p>ITILの<strong>構成アイテム（Configuration Item：CI）</strong>は、構成管理の対象となる製品、サービス、構成要素などを指す。ハードウェア、ソフトウェア、ネットワーク、文書、施設などが含まれ得る。</p>
+<p>また、<strong>構成（Configuration）</strong>は、価値を提供するために組み合わされたCIや資源の配置・関係を指す。</p>
+<h3>依存関係の例</h3>
+<div class="table-scroll"><table><thead><tr><th>対象</th><th>支えるものの例</th><th>確認したい関係</th></tr></thead><tbody><tr><td>見学ツアー</td><td>運行制御、車両、案内</td><td>どの機能が停止すると提供できないか</td></tr><tr><td>中央監視</td><td>情報取得、通信、表示</td><td>更新停止時に何がわからなくなるか</td></tr><tr><td>施設の電源</td><td>電源設備、遮断器、制御</td><td>切替で影響を受ける範囲はどこか</td></tr><tr><td>電気柵の状態把握</td><td>設備、電源、状態の取得</td><td>表示と現場の状態が一致しているか</td></tr><tr><td>運営連絡</td><td>通信手段、連絡先、担当者</td><td>通信不能時に何を使えるか</td></tr></tbody></table></div>
+<p>これは本書が作成した学習用の依存関係表であり、映画のパークの配線図や実際の通信・電源構成を示すものではない。</p>
+<h3>一つの依存先が複数の機能を支えている</h3>
+<p>同じ電源設備や通信手段が複数のサービスを支えている場合、その依存先が停止すると複数の機能へ影響が広がる可能性がある。</p>
+<p>しかし、どの設備が実際に同じ構成を共有しているかは、確認された設計図や現場の情報がなければわからない。</p>
+<p>「停電が起きた」という事実だけで、すべての装置が同じ配線に接続されていたと決めつけないようにしよう。</p>
+<p>重要なのは、影響の範囲を推測だけで確定せず、必要な構成情報と専門家の確認を使って判断することである。</p>
+<!-- 本文挿絵2：システムの依存関係とは？変更の影響範囲を見抜くの概念図 -->
+<h2>実際の仕事ではどう使う？</h2><p>業務システムの復旧では、機器が再起動しただけで完了と判断しないことが重要です。外部連携やデータ、権限、利用者の画面まで確認したうえで業務再開の可否を検討します。</p>
+<p>改善する場合は、まず必要な成果を確認し、誰が次の作業をするのかを整理します。対応が完了したときの確認項目を先に決めておけば、途中で誤解が生まれにくくなります。状況が変わったときに見直せるよう、判断の根拠と引継ぎ事項も記録します。</p>
+<h3>【本書独自の演習】復旧確認テストを設計する</h3><p>まきは、「電源が戻りました」という報告だけでサービスを再開してよいとは判断しないことにした。</p>
+<p>そこで、デジタルシステムの復旧後に必要な確認事項を整理する。</p>
+<h3>デジタルサービスの復旧確認（設計例）</h3>
+<div class="table-scroll"><table><thead><tr><th>確認事項</th><th>どのように確かめるか</th><th>完了とする条件</th></tr></thead><tbody><tr><td>システムの起動</td><td>運用記録と状態を確認</td><td>必要な機能が動作している</td></tr><tr><td>通信の復旧</td><td>試験用の情報を送受信する</td><td>必要な経路で確認できる</td></tr><tr><td>情報の鮮度</td><td>最終更新時刻を確認する</td><td>古い値を現在値と誤認しない</td></tr><tr><td>異常の通知</td><td>安全な試験条件で通知を検証</td><td>担当者が受信を確認できる</td></tr><tr><td>操作・変更の記録</td><td>作業履歴を確認する</td><td>結果を追跡できる</td></tr><tr><td>運営への引継ぎ</td><td>担当者と連絡先を確認する</td><td>必要な人が状況を理解している</td></tr><tr><td>安全上の条件</td><td>専門的な別の確認・承認</td><td>適用要件を満たしたと確認される</td></tr></tbody></table></div>
+<p>これは一般的なテスト観点を使った例であり、電気柵や高電圧設備を実際に操作・試験する方法ではない。</p>
+<p>また、<strong>試験項目に合格したことと、パークの一般向けサービスを再開してよいことは別</strong>である。</p>
+<p>再開の判断には、現在の現場の状況や必要な専門的承認が関係する。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">一つの操作が複数の機能に与える影響を確認することをパークの手順にも取り入れてみます。</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">そうですね。必要な関係者の意見を集め、現実の運用条件を満たせるか確かめましょう。</p></div></div></div>
+<h3>理解度チェック</h3><p><strong>問題：</strong>「システムの依存関係とは？変更の影響範囲を見抜く」を職場で活用するとき、もっとも適切なのはどれですか。</p>
+<ol><li>作業を完了した担当者の判断だけで、利用者に影響がないと決める。</li><li>一つの操作が複数の機能に与える影響を確認することを踏まえて、必要な確認や連携を行う。</li><li>不明な事項は記録せず、改善後も結果を調べない。</li></ol><p><strong>正解：2。</strong>ITILは目的に沿ってサービス全体を捉えるための考え方です。安全性に関わる判断には、専門的な安全基準や責任体制が必要です。</p>
+<h2>まとめ</h2><ul><li>一つの操作が複数の機能に与える影響を確認する。</li><li>「依存関係：一つの操作は、どこへ影響するか」の意味を、具体的な運営判断と結びつける。</li><li>利用者の価値と現場の制約を両方確かめる。</li></ul>
+<p>馬木まきの演習を通して、どの活動が利用者の成果につながるのかを考えられます。仕事の全体像を見ながら、改善後の結果も確認していきましょう。</p>
+<p>次回は<strong>「テストの種類と受入基準とは？本番復旧前の確認」</strong>です。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>『ジュラシック・パーク』を題材とした非公式の学習記事です。馬木まきとAIによる会話および演習は架空設定です。権利者やPeopleCertによる公認・監修は受けていません。</small></p></aside>
+</article>
