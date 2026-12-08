@@ -3,13 +3,13 @@
 SEO説明文:欠陥の存在と分析された問題を区別し、ワークアラウンドも検討する。ITIL 5を恐竜パークの物語で解説。
 ラベル:ITIL 5,ITIL入門,サービスマネジメント
 元原稿:manuscript/07.md
-状態:編集初稿・個別校閲前／Blogger未投稿
+状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
 共通CSS:blog/css/blogger-dialogue.css
 画像:アイキャッチ1枚、本文挿絵2枚の制作・挿入を予定。未作成画像は埋め込まない。
 -->
 <article class="itil5-series-article">
-<p><strong>エラーと既知のエラーの違いとは？ITILで学ぶ原因分析</strong> ITIL 5（ITIL Version 5）の考え方を、映画『ジュラシック・パーク』と馬木まきの運営演習を通じて学びます。今回のポイントは、欠陥の存在と分析された問題を区別し、ワークアラウンドも検討することです。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
-<h2>物語：恐竜パークで何が起こった？</h2><p>ネドリーによるシステム停止は、ひとつの操作がさまざまな設備の動作に影響することを考えさせます。</p><p>一方、見学ツアーに参加していた人々は、制御室で起きたことを知らない。</p>
+<p><strong>今回のテーマは「エラーと既知のエラーの違いとは？ITILで学ぶ原因分析」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
+<h2>物語：恐竜パークで何が起こった？</h2><p>制御プログラムの欠陥が疑われていますが、調査が終わっていません。まきは原因が分析された状態と推測だけの状態を混同しないようにします。</p><p>一方、見学ツアーに参加していた人々は、制御室で起きたことを知らない。</p>
 <p>グラント博士、マルコム、ハモンドの孫であるレックスとティムたちを乗せた車両は、恐竜のいる区域に沿って進んでいた。決められた走行路を移動する無人車両は、パークの見せ場の一つである。</p>
 <p>しかし、車両は突然動かなくなる。</p>
 <p>乗客たちは、その理由を知らないまま島の中で立ち往生する。さらに、周囲の電気柵の一部も電力を失っている。</p>
@@ -17,9 +17,12 @@ SEO説明文:欠陥の存在と分析された問題を区別し、ワークア�
 <p>車両が動かないことだけなら、運行の遅延と受け取る人もいるかもしれない。しかし、車両が停止した場所は、恐竜の生息する島だ。危険な動物と人を隔てる設備まで影響を受ければ、単なる乗り物の不調では済まない。</p>
 <p>ここではまだ、ティラノサウルスが車両を襲う場面や、救助・避難の詳細には踏み込まない。それは第8章で扱う。</p>
 <p>本章で注目したいのは、<strong>一部のシステムへの操作が、ツアーの運行と警備設備という異なる機能へ広がった</strong>という点だ。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">今回の「エラーと既知のエラーの違いとは？ITILで学ぶ原因分析」について、どんな点を確認すればいいですか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">欠陥の存在と分析された問題を区別し、ワークアラウンドも検討することを意識しましょう。状況と関係者の役割を確認するのが出発点です。</p></div></div></div>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">『既知のエラー』って、誰かが知っている不具合のことですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">分析済みでも未解決の問題を既知のエラーとして管理します。単なるうわさや原因未確定とは区別します。</p></div></div>
+</div>
 <!-- 本文挿絵1：エラーと既知のエラーの違いとは？ITILで学ぶ原因分析の学習場面。探検家風の馬木まきを描く -->
-<h2>ITIL 5の考え方を解説</h2><p>欠陥の存在と分析された問題を区別し、ワークアラウンドも検討するというポイントを踏まえ、言葉の定義と関連する概念を確認します。</p>
+<h2>ITIL 5の考え方を解説</h2><p>特に大切なのは、<strong>「欠陥の存在と分析された問題を区別し、ワークアラウンドも検討する」</strong>という視点です。記事のテーマに関係する概念を整理し、パークの状況で確かめていきましょう。</p>
 <h3>エラー：インシデントにつながる欠陥や脆弱性</h3>
 <p><strong>エラー（Error）</strong>は、インシデントを引き起こし得る<strong>欠陥または脆弱性</strong>である。</p>
 <p>ここでいうエラーは、画面に表示される「エラーメッセージ」や、単なる操作失敗を意味するのではない。</p>
@@ -50,12 +53,20 @@ SEO説明文:欠陥の存在と分析された問題を区別し、ワークア�
 <p>また、パークの危険設備について、思いつきの代替操作や未検証の切替を実施してよいわけではない。安全上の対応は専門的な検証と必要な承認が不可欠である。</p>
 <p><strong>既知のエラーがあるからといって、安全に実行できる回避策があるとは限らない。</strong></p>
 <!-- 本文挿絵2：エラーと既知のエラーの違いとは？ITILで学ぶ原因分析を図解したオリジナル画像を追加 -->
-<h2>実際の仕事ではどう使う？</h2><p>社内のサービス障害では、影響が出ている事実と原因の推測を分けて記録します。一時対応で利用者を支えながら、関連部署と原因調査や再発防止策を進めます。</p>
+<h2>実際の仕事ではどう使う？</h2><p>不具合の既知情報と回避策をナレッジとして共有すると、再発時の対応が早くなります。</p>
 <p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
 <h3>【本書独自の演習】状態変化と原因分析をつなぐ</h3><p>車両停止という記録だけで原因を断定しない。まきはイベントの時刻、利用者への影響、確認した事実、仮説を分けてインシデント票から問題分析へ引き継ぐことにした。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">欠陥の存在と分析された問題を区別し、ワークアラウンドも検討することを、運用チェックに入れます。</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">はい。誰に影響するのかを確かめ、必要な情報を残して改善につなげてください。</p></div></div></div>
-<h3>理解度チェック</h3><p><strong>問題：</strong>エラーと既知のエラーの違いとは？ITILで学ぶ原因分析について、正しい判断はどれでしょうか。</p><ol><li>担当者が経験豊富なら、影響の確認は不要である。</li><li>欠陥の存在と分析された問題を区別し、ワークアラウンドも検討することを前提に、目的と影響を確認する。</li><li>異常があっても、記録を残さずに進める。</li></ol><p><strong>答え：2。</strong>ITILは状況と目標に沿った判断を支えるものです。人命や危険設備に関わる場面では専門的な安全基準と責任体制が別途必要です。</p>
-<h2>まとめ</h2><ul><li>欠陥の存在と分析された問題を区別し、ワークアラウンドも検討する。</li><li>「エラー：インシデントにつながる欠陥や脆弱性」を、サービス運営の具体的な判断につなげる。</li><li>「既知のエラー：分析されたが、未解決の問題」を、サービス運営の具体的な判断につなげる。</li><li>利用者への影響と、情報の引継ぎを重視する。</li></ul>
-<p>馬木まきのパーク運営を通して見えてくるのは、技術の正しさだけでなく、どんな価値を誰に届けるのかという問いです。今日の学びを職場のシステムにも当てはめてみてください。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">不具合の既知情報と回避策をナレッジとして共有すると、再発時の対応が早くなります。</p></div></div>
+</div>
+<h3>理解度チェック</h3>
+<p><strong>問題：</strong>原因未確定の障害を、必ず既知のエラーと呼べる？</p>
+<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>いいえ。問題の分析状況と未解決の状態を確認する。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
+<p><strong>正解：2。</strong>分析済みでも未解決の問題を既知のエラーとして管理します。単なるうわさや原因未確定とは区別します。 いいえ。問題の分析状況と未解決の状態を確認する。</p>
+<h2>まとめ</h2>
+<ul><li>いいえ。問題の分析状況と未解決の状態を確認する。</li><li>分析済みでも未解決の問題を既知のエラーとして管理します。単なるうわさや原因未確定とは区別します。</li><li>不具合の既知情報と回避策をナレッジとして共有すると、再発時の対応が早くなります。</li></ul>
+<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
+<p>次回は<strong>「内部不正を防ぐには？アクセス権限とリスク管理の基本」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>
 </article>
