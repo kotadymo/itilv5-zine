@@ -89,4 +89,4 @@
     return {html:s,chars:visibleLength(s),dialogues:replaced.count};
   }
   return {rewrite, visibleLength};
-})
+})()
