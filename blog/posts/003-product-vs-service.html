@@ -1,0 +1,131 @@
+<!--
+Blogger投稿管理メモ（投稿前にこのコメントを削除）
+記事番号: 003
+タイトル: プロダクトとサービスの違いとは？ITIL 5を恐竜パークでやさしく解説
+検索向け説明文: ITIL 5におけるプロダクト（製品）とサービスの違いを初心者向けに解説。システム・人材・情報を組み合わせたプロダクトと、利用者に価値を届けるサービスを恐竜パークや社内ITの例で比較します。
+ラベル: ITIL 5, ITIL入門, プロダクト, サービスマネジメント
+元原稿: manuscript/01.md
+状態: レビュー待ち・Blogger未投稿
+CSS: blog/css/blogger-dialogue.css（Bloggerのテーマに一度だけ追加）
+アイキャッチ画像制作案: 既存デザインの馬木まきがサファリ風の服装で恐竜パークの案内図と車両制御設備を指差し、恐竜型AIが隣にいるオリジナルイラスト。文字を置く余白を確保、映画のロゴ・ポスター・画面を模写しない。
+挿絵1案: 恐竜を見る視察者、ツアー車両、監視室、スタッフを一枚のオリジナル場面に配置。「恐竜を再生しただけでは見学サービスが成立しない」を視覚化。
+挿絵2案: 車両・システム・スタッフ・情報・手順を左側に、見学ツアーを右側に置いた関係図。alt="複数のリソースで構成するプロダクトが見学サービスを支える図"
+画像は未制作。指定位置はコメントのみで、未完成画像へのリンクは挿入しない。
+-->
+<article class="itil5-series-article">
+  <p><strong>プロダクト（製品）とサービスは何が違うのでしょうか？</strong> ITIL 5を学び始めると、似ているようで役割が異なる二つの言葉に出会います。アプリを作ることと、そのアプリを使って仕事を進められるようにすることは、必ずしも同じではありません。</p>
+  <p>この記事では映画『ジュラシック・パーク』の出来事を手掛かりに、プロダクトとサービスの違い、それぞれを支えるリソース、デジタル製品とデジタルサービスの関係を整理します。専門用語を丸暗記せず、身近なシステムにも置き換えられるようにしましょう。</p>
+
+  <h2>物語：恐竜を再生できたら、パークは完成？</h2>
+  <p>島を訪れた専門家たちの前に、長い首を持つ巨大なブラキオサウルスが現れます。映画の印象的な場面です。絶滅したはずの恐竜が目の前で動いている――この驚きだけでも、パークに使われた技術が特別であることは伝わります。</p>
+  <p>運営担当の馬木まきも、草木の向こうを歩く恐竜に見とれていました。探検家風の帽子を押さえながら、管理用タブレットのチェック項目を読み上げます。</p>
+  <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+  <div class="dialogue-line dialogue-line--maki">
+    <img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" />
+    <div class="dialogue-bubble"><p class="dialogue-message">恐竜の再生に成功しているし、車両も用意されています。こんなにすごいものができたなら、もうパークは完成ですよね？</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--ai">
+    <img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" />
+    <div class="dialogue-bubble"><p class="dialogue-message">まだそうとは言えません。恐竜を生み出せたことと、お客様に見学サービスを提供できることは、別の話です。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--maki">
+    <img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" />
+    <div class="dialogue-bubble"><p class="dialogue-message">えっ？　恐竜がいるのに、サービスにならないんですか？</p></div>
+  </div>
+</div>
+  <p>映画ではビジターセンターや研究施設が紹介され、恐竜の卵が孵化する場面も描かれます。しかし、来園者を安全に迎えるためには、見学用車両、運行を監視するシステム、案内する人、緊急時の連絡体制なども必要です。</p>
+  <p>見学ツアーが始まっても、恐竜たちがいつも車窓から見えるとは限りません。車両が運行できても、期待した見学体験を提供できるとは限らないのです。</p>
+  <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+  <div class="dialogue-line dialogue-line--ai">
+    <img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" />
+    <div class="dialogue-bubble"><p class="dialogue-message">恐竜はパークを特徴づける大切な存在です。でも、恐竜そのものをITILのプロダクトと決めつけると、運営全体を見落としてしまいます。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--maki">
+    <img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" />
+    <div class="dialogue-bubble"><p class="dialogue-message">なるほど。乗り物や監視設備、それを動かす人たちまで考えないと、見学ツアーは成り立たないんですね。</p></div>
+  </div>
+</div>
+  <p>ここからは、何を「プロダクト」と捉え、何を「サービス」と捉えるのかを、ITILの用語で整理してみます。</p>
+  <!-- 本文挿絵1を挿入：恐竜と見学サービスを支える複数の仕組み -->
+
+  <h2>ITIL 5におけるプロダクトとサービスの違い</h2>
+  <h3>プロダクトは、価値を提供するためのリソースの組み合わせ</h3>
+  <p>ITILでいう<strong>プロダクト（Product、製品）</strong>は、顧客に価値を提供するために組み合わせられた、組織のリソースの構成として考えます。日常会話でいう「完成した機械」や「店頭に並ぶ商品」だけを意味するわけではありません。</p>
+  <p>リソースには、コンピューターやアプリだけでなく、人、情報、設備、作業の仕組みなども関わります。恐竜パークのツアーを支えるプロダクトとして、例えば次の要素を一体で考えられます。</p>
+  <table>
+    <thead><tr><th scope="col">リソース</th><th scope="col">見学ツアーを支える例</th></tr></thead>
+    <tbody>
+      <tr><td>人材</td><td>運営スタッフ、監視担当者、整備担当者</td></tr>
+      <tr><td>技術</td><td>車両制御、通信、監視システム</td></tr>
+      <tr><td>情報</td><td>見学ルート、設備の状態、運行情報</td></tr>
+      <tr><td>設備</td><td>見学車両、柵、ビジターセンター</td></tr>
+      <tr><td>手順</td><td>運行点検、案内、緊急連絡の方法</td></tr>
+    </tbody>
+  </table>
+  <p>「車両制御ソフトウェア」は重要な構成要素ですが、それだけでツアー提供基盤のすべてではありません。車両の動きを把握する情報や、管理する人の活動も組み合わせる必要があります。</p>
+  <p>なお、恐竜の飼育や設備の安全基準そのものはITILだけで管理できるものではなく、専門的な管理が別途必要です。ここでは、デジタル技術によって支えられる見学の仕組みを例にしています。</p>
+
+  <h3>サービスは、利用者が望む成果を実現しやすくする手段</h3>
+  <p>一方、<strong>サービス（Service）</strong>は、利用者が望む成果を達成し、価値を共創できるようにする手段です。利用者が、サービスを支える特定のコストやリスクをすべて自分で管理しなくてもよいようにする、という特徴があります。</p>
+  <p>来園者は、自分で車両の制御プログラムを管理したいわけではありません。通信設備を点検したり、見学経路を設計したりすることも通常は求めていません。期待しているのは、必要な案内と運営のもとで恐竜を見学できることです。</p>
+  <p>パークが運営を担い、利用者は決められたルールに従ってツアーへ参加する。それによって、両者は見学という体験を実現します。ただしサービスを使えばコストやリスクが消えるわけではなく、利用料や移動負担などは残ります。</p>
+  <p>このように<strong>プロダクトが「価値を生み出すために組み合わせた仕組み」に着目する</strong>のに対し、<strong>サービスは「その仕組みを通じて利用者の成果を支えること」に着目します。</strong></p>
+
+  <h3>表で比較：プロダクトとサービス</h3>
+  <table>
+    <thead><tr><th scope="col">比較する点</th><th scope="col">プロダクト</th><th scope="col">サービス</th></tr></thead>
+    <tbody>
+      <tr><td>中心となる視点</td><td>提供に必要なリソースの構成</td><td>利用者の成果と価値の共創</td></tr>
+      <tr><td>パークの例</td><td>車両制御・監視・情報・人材をまとめた運営基盤</td><td>恐竜見学ツアーの提供</td></tr>
+      <tr><td>確認する問い</td><td>必要な機能と資源を備えているか</td><td>利用者が目的を達成できるか</td></tr>
+      <tr><td>改善の例</td><td>監視情報や制御機能を改良する</td><td>案内・運行・体験を改善する</td></tr>
+    </tbody>
+  </table>
+  <p>ここで注意したいのは、プロダクトとサービスを「物か人の仕事か」で分けないことです。アプリのように形がないものもプロダクトになり得ますし、デジタル技術に依存して提供されるサービスもあります。</p>
+  <!-- 本文挿絵2を挿入：リソースを組み合わせたプロダクトとサービスの関係図 -->
+
+  <h3>デジタルプロダクトとデジタルサービスはどう違う？</h3>
+  <p>ITIL 5では、デジタル製品とサービスをライフサイクル全体で管理する視点が重視されています。デジタルプロダクトはデジタル技術を基盤にリソースを組み合わせたもの、デジタルサービスはそのデジタル製品に大きく依存して提供されるサービス、と捉えると理解しやすくなります。</p>
+  <p>例えば、ツアー車両の走行を管理する制御・監視の仕組みは、デジタルプロダクトの例として考えられます。それを利用した見学ツアーはデジタル技術に支えられたサービスの例です。ただしパーク全体には飼育・接客・施設管理も含まれるため、すべてを純粋なデジタルサービスと呼ぶ必要はありません。</p>
+  <p>大切なのは、どこまでが製品として管理する対象で、どこからが利用者に対する提供内容なのかを整理することです。それにより、機能の追加だけでなく、運営や支援の改善も検討できます。</p>
+
+  <h2>実際の仕事ではどう使う？社内VPNの例</h2>
+  <p>身近な例として、在宅勤務用のVPN接続を考えてみましょう。VPNアプリ、認証基盤、設定情報、担当者の運用手順などを組み合わせた接続基盤は、プロダクトとして捉えられます。一方、社員が安全に社内システムへ接続し、必要な業務を行えるようにするのが、その基盤を使ったサービスの目的です。</p>
+  <p>もしVPNアプリが起動していても、ログイン方法の説明が古く、社員が接続できないならどうでしょう。必要なのは必ずしもアプリの作り直しではありません。案内の更新、問い合わせ窓口の整備、認証設定の見直しといった改善が有効かもしれません。</p>
+  <p>反対に、問い合わせを丁寧に受け付けても、認証基盤が頻繁に停止するなら、プロダクト側の安定性を改善する必要があります。<strong>製品側とサービス側の両方を見ることで、改善策を選びやすくなる</strong>のです。</p>
+  <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+  <div class="dialogue-line dialogue-line--maki">
+    <img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" />
+    <div class="dialogue-bubble"><p class="dialogue-message">新しい機能を作ることと、使う人が困らず仕事をできるようにすることは、別の課題なんですね。</p></div>
+  </div>
+  <div class="dialogue-line dialogue-line--ai">
+    <img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" />
+    <div class="dialogue-bubble"><p class="dialogue-message">そのとおりです。プロダクトとサービスを切り分けて考えると、どこに手を入れるべきかが見えてきます。</p></div>
+  </div>
+</div>
+  <p>なお、プロダクトとサービスの区別は、組織の管理範囲や提供形態によって具体的な境界が変わることもあります。ラベルを機械的に付けるより、「何を管理し、誰にどんな価値を届けたいか」を明確にすることが先決です。</p>
+
+  <h3>理解度チェック</h3>
+  <p><strong>問題：</strong>パークが車両の制御システム、監視情報、運営スタッフの手順を整備し、来園者へ見学ツアーを提供しています。ITILのプロダクトとサービスの違いを説明したものとして、最も適切なのはどれでしょうか。</p>
+  <ol>
+    <li>制御システムはプロダクトだが、監視情報や手順はプロダクトに関係しない。</li>
+    <li>リソースを組み合わせたツアー提供基盤をプロダクトとして捉え、見学という成果を支える提供をサービスとして捉える。</li>
+    <li>恐竜そのものがプロダクトなので、ツアーの案内や運行は考えなくてよい。</li>
+  </ol>
+  <p><strong>正解：2。</strong>プロダクトは価値提供のためのリソースの構成であり、サービスは利用者が望む成果の達成を支えるものです。技術だけではなく、情報や人、活動との関係も含めて考えます。</p>
+
+  <h2>まとめ：作ったものと、届ける価値を分けて考えよう</h2>
+  <ul>
+    <li><strong>プロダクト：</strong>顧客に価値を提供するために構成された、組織のリソースの組み合わせ。</li>
+    <li><strong>サービス：</strong>利用者が望む成果を達成しやすくし、価値を共創するための手段。</li>
+    <li>プロダクトは機器やソフトウェア単体に限らず、人材や情報、手順なども関わる。</li>
+    <li>両者を区別すると、機能の改善と利用者体験の改善をつなげて考えられる。</li>
+  </ul>
+  <p>恐竜を再生するだけでは、安心して恐竜を見学できるサービスは完成しません。馬木まきがパークを運営するには、見学を支えるさまざまな仕組みと、来園者に届けたい体験の両方を見る必要があるのです。</p>
+  <p>次回は<strong>「サービス提供物とは？ ITILの3つの提供方式」</strong>を解説します。車両を使ってもらうこと、スタッフが案内すること、記念品を渡すことはどう区別できるのでしょうか。</p>
+  <aside>
+    <h3>参考情報</h3>
+    <p><a href="https://www.peoplecert.org/jp/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式：ITIL Foundation（Version 5）</a></p>
+    <p><small>映画『ジュラシック・パーク』とITILの概念を題材とした非公式の学習記事です。映画の権利者およびPeopleCertによる公認・監修を受けていません。馬木まきと恐竜型AIの会話は本ブログ独自の架空設定です。</small></p>
+  </aside>
+</article>
