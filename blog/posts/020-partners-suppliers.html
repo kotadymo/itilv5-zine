@@ -9,10 +9,10 @@ SEO説明文:委託や協業があっても最終的な責任の所在を明確�
 挿絵:物語1枚・概念図1枚を後から追加。未作成画像のURLは入れない。
 -->
 <article class="itil5-series-article">
-<p><strong>パートナーとサプライヤーの違いとは？ITILの外部連携</strong> ITIL 5（ITIL Version 5）を理解するには、用語を暗記するだけでなく、何のためにその考え方を使うのかを知ることが大切です。この記事では、恐竜パークの出来事と日常のIT運用を結びつけながら、委託や協業があっても最終的な責任の所在を明確にすることを考えます。</p>
+<p><strong>今回のテーマは「パートナーとサプライヤーの違いとは？ITILの外部連携」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p>
 <p>映画の出来事と、馬木まきが運営担当として行う架空の改善演習を分けて紹介します。前回の記事を読んでいなくても大丈夫です。</p>
 <h2>物語：恐竜パークの運営を考えてみよう</h2>
-<p>制御室と飼育区域、さらに島の外の協力組織まで視野を広げます。</p>
+<p>外部の設備業者とパーク運営側のどちらが保守の判断をするのかが不明でした。まきは契約の範囲を確認する必要を感じます。</p>
 <p>見学ツアーが進むころ、島には熱帯性の暴風雨が近づいていた。</p>
 <p>雨や風は、パークの運営側の予定に合わせてくれるわけではない。安全な移動を妨げるかもしれないし、視界や通信、施設の維持にも影響する可能性がある。</p>
 <p>パークの人々は天候の変化を意識し、ツアーをどう扱うか考えなければならなくなる。</p>
@@ -22,10 +22,13 @@ SEO説明文:委託や協業があっても最終的な責任の所在を明確�
 <p>こうした問いは、ソフトウェアの動作だけを調べていても答えられない。</p>
 <p>パークの運営には、<strong>人と組織、設備や情報、専門家との協力、仕事をつなぐ手順、そして外部環境への対応</strong>が関わっている。</p>
 <p>映画は、さまざまな立場の人々が同じ島で働きながら、必ずしも同じ情報や認識を共有しているとは限らないことを見せてくれる。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">「パートナーとサプライヤーの違いとは？ITILの外部連携」というテーマ、どう考えればいいでしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">委託や協業があっても最終的な責任の所在を明確にすることが大切です。今の状況を整理しましょう。</p></div></div></div>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">外の会社に任せれば、パーク側は何もしなくていいんですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">外部協力によって役割は分担できますが、サービス全体への責任がなくなるわけではありません。</p></div></div>
+</div>
 <!-- 本文挿絵1：パートナーとサプライヤーの違いとは？ITILの外部連携に関するオリジナルの恐竜パーク場面 -->
 <h2>ITIL 5の考え方を解説</h2>
-<p>委託や協業があっても最終的な責任の所在を明確にすることは、利用者に価値を届けるための判断につながります。まず対象となる活動と責任を確認し、関連する概念を整理します。</p>
+<p>特に大切なのは、<strong>「委託や協業があっても最終的な責任の所在を明確にする」</strong>という視点です。記事のテーマに関係する概念を整理し、パークの状況で確かめていきましょう。</p>
 <h3>パートナーとサプライヤー：自分の組織だけで完結しない</h3><p><strong>パートナーとサプライヤー（Partners and Suppliers）</strong>の側面では、製品・サービスの提供に関わる外部組織との関係、調達、契約、協働、供給網への依存などを考える。</p>
 <p>企業がすべての技術や設備を、自分たちだけで作り、管理するとは限らない。</p>
 <p>現実のテーマパークなら、車両メーカー、通信事業者、機器保守会社、システム開発会社、専門的な検査機関など、多様な組織との関係を持つことがあるだろう。</p>
@@ -44,7 +47,7 @@ SEO説明文:委託や協業があっても最終的な責任の所在を明確�
 <p>この場面から学べるのは、専門知識を持つ人や部署と運営判断をつなぐ必要性である。外部の専門家がその役割を担うケースでは、さらに契約・情報共有・責任範囲が関係する、と考えるのが自然だ。</p>
 <!-- 本文挿絵2：パートナーとサプライヤーの違いとは？ITILの外部連携の要点を示すオリジナル図解 -->
 <h2>実際の仕事ではどう使う？</h2>
-<p>社内VPNのトラブル一つを取っても、専門家の役割、外部委託、情報の質、問い合わせの流れが関係します。設備だけ直しても利用者の困りごとが残ることがあります。</p>
+<p>クラウド利用では提供事業者の責任範囲と社内で管理する設定・データ・アクセス権限を区別しておきます。</p>
 <p>目標が不明確なら、最初に利用者が何を実現したいかを尋ねます。問題が発生しているなら、確認できた事実、影響を受ける範囲、担当者、必要な対応を区別します。改善後にどんな変化が起きたかを測れるようにしておくと、次の活動に学びをつなげられます。</p>
 <h3>馬木まきの実践演習：4つの側面で、通信障害を分析する</h3><p>次に、まきは「見学車両との通信が切れた」という想定で、4つの側面を使って問題を整理した。</p>
 <p><strong>組織と人材</strong></p>
@@ -57,14 +60,17 @@ SEO説明文:委託や協業があっても最終的な責任の所在を明確�
 <p>異常の把握から、安全の確認、継続・中止の判断、参加者への案内、結果の記録まで、仕事はつながっているか。</p>
 <p>この分析を行うと、「通信機器を直すこと」だけでは運営上の問題が解決しないことがわかる。</p>
 <p>通信の復旧は大切だが、復旧までの間に人を守り、必要な情報を共有する仕組みも欠かせない。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">委託や協業があっても最終的な責任の所在を明確にすることを意識して、運営を見直してみます！</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">いいですね。状況に応じて関係者と確認し、より安全で役立つサービスにつなげましょう。</p></div></div></div>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">クラウド利用では提供事業者の責任範囲と社内で管理する設定・データ・アクセス権限を区別しておきます。</p></div></div>
+</div>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>「パートナーとサプライヤーの違いとは？ITILの外部連携」を実際のサービス運営に生かすとき、最も適切な考え方はどれでしょうか。</p>
-<ol><li>設備が動いていれば、利用者への影響を確認する必要はない。</li><li>委託や協業があっても最終的な責任の所在を明確にすることを踏まえて、関係者と状況を確認する。</li><li>決めた手順は状況に関係なく絶対に変えない。</li></ol>
-<p><strong>答え：2。</strong>ITILの考え方は、目的と現状に合わせて適用するものです。重大な安全上の問題がある場合は、別途、専門的な基準や責任体制に従う必要があります。</p>
+<p><strong>問題：</strong>重要設備の運用を委託すれば、利用者への責任はすべて委託先へ移る？</p>
+<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>いいえ。委託範囲、連絡先、責任分担を明確にする。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
+<p><strong>正解：2。</strong>外部協力によって役割は分担できますが、サービス全体への責任がなくなるわけではありません。 いいえ。委託範囲、連絡先、責任分担を明確にする。</p>
 <h2>まとめ</h2>
-<ul><li>委託や協業があっても最終的な責任の所在を明確にする。</li><li>「パートナーとサプライヤー：自分の組織だけで完結しない」の意味を、具体的な判断に結びつける。</li><li>利用者の成果と運営の条件を合わせて確認する。</li></ul>
-<p>馬木まきの経験からわかるように、設備の動作だけではサービスの成功を判断できません。現場の情報を集め、各活動の関係と責任を明らかにして改善へつなげましょう。</p>
-<p>次回は「情報とテクノロジーの側面とは？正常表示だけを信じない」を扱います。</p>
+<ul><li>いいえ。委託範囲、連絡先、責任分担を明確にする。</li><li>外部協力によって役割は分担できますが、サービス全体への責任がなくなるわけではありません。</li><li>クラウド利用では提供事業者の責任範囲と社内で管理する設定・データ・アクセス権限を区別しておきます。</li></ul>
+<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
+<p>次回は<strong>「情報とテクノロジーの側面とは？正常表示だけを信じない」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』を学習題材とした非公式記事です。馬木まきとAIの会話・改善演習は架空です。権利者・PeopleCertによる公認や監修は受けていません。</small></p></aside>
 </article>
