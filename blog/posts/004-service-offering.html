@@ -1,0 +1,91 @@
+<!--
+記事番号: 004
+Bloggerタイトル: サービス提供物とは？ITIL 5の3つの要素を恐竜パークで解説
+検索向け説明文: ITIL 5の「サービス提供物（Service Offering）」を初心者向けに解説。サービス活動・商品の移転・リソースへのアクセスの違いを恐竜ツアーと身近な例で学べます。
+ラベル: ITIL 5, ITIL入門, サービスマネジメント
+元原稿: manuscript/01.md
+状態: レビュー待ち・Blogger未投稿
+共通CSS: blog/css/blogger-dialogue.css
+アイキャッチ制作案: 探検家姿の馬木まきが恐竜パークの見学案内カウンターで「見学・記念品・施設利用」の3種類を示す案内ボードを確認。既存キャラクターと衣装を維持したオリジナルイラスト。
+本文挿絵1案: 馬木まきがツアーの提供内容を視察者に説明している場面。alt="恐竜パークの見学ツアー内容を案内する馬木まき"
+本文挿絵2案: サービス活動・商品の移転・リソースへのアクセスの3要素を示すオリジナル図。alt="サービス提供物を構成する3種類の要素"
+画像未制作のため挿入位置のみコメントで管理。本文に記事タイトルのh1は置かない。
+-->
+<article class="itil5-series-article">
+<p><strong>「サービス提供物」とは、利用者に何を、どのような条件で提供するのかを表したものです。</strong> ITIL 5では、サービスを説明する際に「サービス活動」「商品の移転」「リソースへのアクセス」という3種類の要素を区別します。難しそうですが、見学ツアーの案内を想像すると理解しやすくなります。</p>
+<p>今回は馬木まきが恐竜テーマパークの視察ツアーを準備する物語を通して、サービス提供物（Service Offering）の意味と使い方を整理します。前の記事を読んでいなくても理解できるように、具体例から始めましょう。</p>
+
+<h2>物語：見学ツアーで「何を提供しますか？」</h2>
+<p>南の島の管理センターでは、開園前の視察を迎える準備が進んでいました。運営担当の馬木まきは探検家風の帽子を机に置き、案内用の資料を広げます。そこには大きく「恐竜見学ツアー」と書かれていました。</p>
+<p>視察者を迎えるためには、車両が走れることだけでなく、集合場所、見学できる範囲、案内の方法、禁止事項なども説明しなければなりません。しかし、まきが作った最初の案内文は「恐竜を見られます」の一行だけでした。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+  <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">恐竜が見られるなら、それだけ書けば十分ですよね？</p></div></div>
+  <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">参加者は、何時にどこへ行けばよいか、車両に乗れるのか、スタッフが何をしてくれるのかを知りたいはずです。</p></div></div>
+  <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">確かに……。『恐竜を見られる』だけでは、何を申し込んだことになるのかわかりませんね。</p></div></div>
+</div>
+<p>まきは案内を作り直します。「視察者向けの説明」「車両を利用できる時間」「参加者が守るルール」。さらに案内所の棚にある記念品の見本を見て、ふと疑問に思いました。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+  <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">案内してもらうことと、車両を使うことと、記念品を買うことって、全部『サービス』なんですか？</p></div></div>
+  <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">一つのサービス提供物の中に、異なる種類の提供内容が含まれることがあります。3つに分けて考えましょう。</p></div></div>
+</div>
+<p>見学ツアーというひとつの案内にも、実際にはさまざまな提供内容が含まれています。その整理に使えるのが、ITILの「サービス提供物」という考え方です。</p>
+<!-- 本文挿絵1：見学ツアーを案内する馬木まき -->
+
+<h2>ITIL 5のサービス提供物とは？</h2>
+<p><strong>サービス提供物（Service Offering）</strong>は、特定の利用者グループのニーズに応えるため、一つ以上のサービスについて正式に記述したものです。サービスそのものと同じ意味ではなく、誰に対して、どのような内容を提供するかを具体的に示す役割があります。</p>
+<p>たとえば同じ施設でも、一般の来園者向けと、専門家による開園前視察向けでは、提供する説明や利用できる場所が異なるかもしれません。「誰に向けた提供物か」を決めると、案内文や担当者の役割も明確になります。</p>
+<p>ITILでは、サービス提供物に含まれ得る要素を、<strong>サービス活動・商品の移転・リソースへのアクセス</strong>の3つに分けます。すべての提供物に3種類が必須というわけではありません。</p>
+
+<h3>1. サービス活動：提供者が行う仕事</h3>
+<p><strong>サービス活動（Service Actions）</strong>は、サービス提供者が行う、または提供者と利用者が共同で行う活動です。パークなら、スタッフが見学方法を説明する、ツアーを運行する、緊急時に連絡を行う、といった活動が考えられます。</p>
+<p>利用者はこうした活動そのものを所有するわけではありません。案内やサポートを受けることで、自分だけでは難しい体験が可能になります。実務なら、ヘルプデスクによる問い合わせ対応や、技術者による設定支援もこの考え方で説明できます。</p>
+<p>活動の内容があいまいだと、利用者は「困ったとき誰に聞けるのか」がわかりません。運営者側でも担当範囲が不明確になり、サービス品質のばらつきが生じます。</p>
+
+<h3>2. 商品の移転：所有権などを利用者に渡す</h3>
+<p><strong>商品の移転（Transfer of Goods）</strong>は、物品の所有権や関連する権利・責任をサービス提供者から利用者へ移すことです。たとえば、パークの売店で購入して持ち帰るオリジナルの恐竜図鑑や記念品を考えてください。</p>
+<p>購入者は代金を支払い、その品物を自分のものとして受け取ります。これは車両を一時的に借りて乗ることとは異なります。なお、ここでの記念品販売は概念説明のために設定した仮想例であり、映画の当該場面にあった販売サービスを再現したものではありません。</p>
+<p>身近な例では、通信サービスの契約に付随して、所有権が移る機器を購入する場合などがあります。実際の取り決めは契約によって異なるため、貸与と販売は区別して確認します。</p>
+
+<h3>3. リソースへのアクセス：所有せずに使える</h3>
+<p><strong>リソースへのアクセス（Access to Resources）</strong>は、提供者が管理する設備や情報などを、合意された範囲で利用できるようにすることです。恐竜パークなら、来園者がツアー車両に乗って見学エリアへ入る場面がわかりやすい例です。</p>
+<p>来園者は車両の所有者になるわけではありません。決められた時間や区間で利用する権利を得ます。クラウドサービスでも、サーバーを購入して所有するのではなく、契約に応じて利用できるようにする場合があります。</p>
+<p>アクセスの提供では、利用期間、対象範囲、利用方法、禁止事項などを明確にする必要があります。「使える」とだけ書いても、どこまで使ってよいかが不明ならトラブルになりかねません。</p>
+
+<h3>3つの要素を比較すると？</h3>
+<table>
+<thead><tr><th scope="col">要素</th><th scope="col">パークでの例</th><th scope="col">区別するポイント</th></tr></thead>
+<tbody>
+<tr><td>サービス活動</td><td>スタッフによる案内、運行管理</td><td>提供者が活動を行う</td></tr>
+<tr><td>商品の移転</td><td>記念品の販売（仮想例）</td><td>所有権などが移る</td></tr>
+<tr><td>リソースへのアクセス</td><td>見学車両の一時利用</td><td>所有せず利用する</td></tr>
+</tbody>
+</table>
+<p>見学ツアーは、たとえば「案内活動」と「車両へのアクセス」を組み合わせて提供できます。記念品の販売がなければ、「商品の移転」は含まれなくても構いません。<strong>3つは選択肢であって、毎回全部そろえるチェックリストではない</strong>のです。</p>
+<!-- 本文挿絵2：サービス提供物の3要素を示す図 -->
+
+<h2>実際の仕事では？社内ITの提供内容を整理する</h2>
+<p>会社の新入社員向けに「業務開始サポート」を提供する例を考えます。ログインに必要なアカウント発行、PCの設定支援、社内ポータルの利用許可などが含まれているとします。</p>
+<p>アカウントの発行や初期設定の支援はサービス活動として説明できます。共有システムや社内データベースの利用許可はリソースへのアクセスに当たります。PCを会社から貸与する場合と、本人へ所有権を移す場合とでは扱いが異なります。</p>
+<p>こうした違いを整理したうえで、「誰が対象か」「利用開始はいつか」「どこへ問い合わせるか」「退職時に何を返却するか」を明記すると、利用者も提供者も迷いにくくなります。</p>
+<p>とくに複数部署が関わるサービスでは、提供物の説明があいまいだと責任の押し付け合いが起こりがちです。提供内容と条件を文章にすることは、運用の効率だけでなく、利用者の安心にもつながります。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+  <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">パークでも『車両に乗れる』『説明を受けられる』『記念品を買える』を区別して案内したほうが親切ですね！</p></div></div>
+  <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">そうですね。誰に何を提供するのかが明確なら、運営側も準備と確認を進めやすくなります。</p></div></div>
+</div>
+
+<h3>理解度チェック</h3>
+<p><strong>問題：</strong>ツアー参加者が、パーク所有の車両に決められた時間だけ乗る場合、サービス提供物の要素として最も適切なものはどれでしょうか。</p>
+<ol><li>商品の移転</li><li>リソースへのアクセス</li><li>記録媒体の所有権の譲渡</li></ol>
+<p><strong>答え：2。</strong>車両を利用できても、所有権が移るわけではありません。スタッフが運行や案内を行う部分は、別途サービス活動として整理できます。</p>
+
+<h2>まとめ：サービス提供物は、利用者との約束を明確にする</h2>
+<ul>
+<li>サービス提供物は、特定の利用者に提供するサービスの内容を正式に記述したもの。</li>
+<li>サービス活動は、提供者が行う仕事や共同で行う活動。</li>
+<li>商品の移転は、所有権などを渡すこと。リソースへのアクセスは、所有せずに利用できること。</li>
+<li>3つの要素がすべて必須ではなく、目的に合わせて組み合わせる。</li>
+</ul>
+<p>馬木まきの案内文も「恐竜を見られます」だけでは不十分でした。参加対象、見学の方法、利用条件、提供する支援を具体的にすることで、パークは初めてサービスの内容を伝えられます。</p>
+<p>次回は<strong>「アウトプットとアウトカムの違い」</strong>です。恐竜を再生したことと、来園者が満足することの違いを整理します。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/" target="_blank" rel="noopener noreferrer">PeopleCert公式サイト</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式の学習記事です。馬木まきとAIのやり取り、および改善演習は架空の設定です。映画の権利者・PeopleCertによる公認、監修は受けていません。</small></p></aside>
+</article>
