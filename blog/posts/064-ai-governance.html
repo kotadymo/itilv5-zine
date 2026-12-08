@@ -3,28 +3,22 @@ Bloggerタイトル:AIガバナンスとは？導入前に決める責任と品�
 検索向け説明文:AIの判断範囲と誤りを検知する仕組み、最終責任を明確にする。ITIL 5を物語でわかりやすく解説。
 ラベル:ITIL 5,ITIL入門,サービスマネジメント
 元原稿:manuscript/12.md
-状態:編集初稿・個別校閲前／Blogger未投稿
+状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
 共通CSS:blog/css/blogger-dialogue.css
 アイキャッチ画像1枚と本文挿絵2枚は後から作成する。未作成画像へのリンクなし。
 -->
 <article class="itil5-series-article">
-<p><strong>AIガバナンスとは？導入前に決める責任と品質管理</strong> ITIL 5（ITIL Version 5）を、映画『ジュラシック・パーク』に着想を得た物語で学びます。今回のポイントは、AIの判断範囲と誤りを検知する仕組み、最終責任を明確にすることです。専門用語の意味だけでなく、実際の判断にどうつながるかを考えましょう。</p>
+<p><strong>今回のテーマは「AIガバナンスとは？導入前に決める責任と品質管理」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p>
 <p>馬木まきの会話とパークの再建活動は本ブログ独自の架空設定です。映画の出来事と区別したうえで、身近なサービス運営の改善に応用します。</p>
-<h2>物語：馬木まきの恐竜パーク運営</h2><p>パークの再建という架空の演習で、AIや開発手法と運営をどう結びつけるかを考えます。</p><p>次に、古い運営ソフトウェアをどう更新するかを考える。</p>
-<p>ネドリーが扱っていた仕組みへの依存が、復旧を難しくしたことは忘れられない。</p>
-<p>今後は、誰が何のために変更し、どこまで試験し、どの版を使っているかを追えるようにしたい。</p>
-<p>開発担当者は、コードを小さく変更し、そのたびに自動でビルドとテストを行う方法を提案した。</p>
-<p>変更に伴う問題を、早い段階で見つけやすくなるかもしれない。</p>
-<p>さらに、試験を終えた版を、必要なときに本番へ反映できる状態へ整えることもできる。</p>
-<p>しかし、まきは別の提案を聞いて首をかしげた。</p>
-<p>「テストを通ったら、パークの重要設備へ自動的に反映する」という案だ。</p>
-<p>一般の案内画面を更新することと、高いリスクを持つ設備の制御ソフトウェアを変更することを、同じ扱いにしてよいのだろうか。</p>
-<p>テストの対象や、独立した安全確認、必要な承認が不足したまま自動反映すれば、別の危険を生む可能性がある。</p>
-<p><strong>「自動化できる」と「自動化してよい」は同じではない。</strong></p>
-<p>まきはまず、危険設備へ直接影響しない監視・報告機能の更新から、変更の流れを整えることにした。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">「AIガバナンスとは？導入前に決める責任と品質管理」について、どんな考え方が必要でしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">AIの判断範囲と誤りを検知する仕組み、最終責任を明確にすることを押さえ、関係者と確認しながら進めましょう。</p></div></div></div>
+<h2>物語：馬木まきの恐竜パーク運営</h2>
+<p>AIが異常を検出すると危険設備へ自動操作を行う案が出ました。まきは誰が許可し、どこで止められるのかを確認します。</p>
+<p>再建を担当する馬木まきは、探検家風のベストのポケットからメモを取り出しました。新しい技術を使えることと、安全で役に立つサービスを続けられることは別です。そこで彼女は、このテーマで何を判断し、誰が確かめるのかをサポートAIと整理します。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">AIが自信ありげに判断したら、そのまま設備を動かしていいですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">AIガバナンスでは用途、権限、品質、監視と責任を定めます。重要な操作には適切な人の判断が必要です。</p></div></div>
+</div>
 <!-- 本文挿絵1：「AIガバナンスとは？導入前に決める責任と品質管理」の物語場面。オリジナルキャラクター馬木まきを探検家風衣装で描く -->
-<h2>ITIL 5の考え方を解説</h2><p>AIの判断範囲と誤りを検知する仕組み、最終責任を明確にすることを理解するために、重要な概念を整理します。</p>
+<h2>ITIL 5の考え方を解説</h2><p>特に大切なのは、<strong>「AIの判断範囲と誤りを検知する仕組み、最終責任を明確にする」</strong>という視点です。記事のテーマに関係する概念を整理し、パークの状況で確かめていきましょう。</p>
 <h3>AIガバナンス：使い始める前に誰が責任を持つか</h3><p><strong>AIガバナンス（AI Governance）</strong>は、組織がAIの利用を方向づけ、管理し、監視して、AIを活用した製品・サービスが価値を生み、倫理的・安全・適法で組織の目的に沿ったものとなるようにする仕組みである。</p>
 <p>AIの提案が役立つからといって、すべての判断をAIへ委ねてよいわけではない。</p>
 <p>例えば、異常検知AIが「通常と異なる傾向があります」と通知したとしよう。</p>
@@ -44,7 +38,7 @@ Bloggerタイトル:AIガバナンスとは？導入前に決める責任と品�
 <p>データの偏り、環境の変化、モデル更新、外部事業者の仕様変更などが起きれば、以前の評価結果をそのまま使えない場合もある。</p>
 <p>AIの評価は、機能の検証と運用後の見直しを組み合わせて考える。</p>
 <!-- 本文挿絵2：「AIガバナンスとは？導入前に決める責任と品質管理」を示す独自の概念図 -->
-<h2>実際の仕事ではどう使う？</h2><p>AIによる自動応答や運営画面の改善でも、開発速度だけでなく、安全性、責任、変更の影響を考えます。AIの提案をそのまま危険設備の操作につなげてはいけません。</p>
+<h2>実際の仕事ではどう使う？</h2><p>AIの自動応答では誤回答を報告・修正できる仕組みを作り、重要操作の実行権限は慎重に設計します。</p>
 <p>実務で取り入れるときは、最初に達成したい成果を言葉にし、利用者と提供者の期待に違いがないかを確かめます。次に現状を記録して、小さく試し、結果を確認します。うまくいかなかった部分を隠さず、次の改善につなげることが重要です。</p>
 <h3>【本書独自の演習】6Cを使い、導入機能ごとのリスクを整理する</h3><p>ITIL AI能力モデルの6Cを、AI導入の検討に使ってみよう。</p>
 <div class="table-scroll"><table><thead><tr><th>機能</th><th>再建の用途</th><th>特に確認したいこと</th></tr></thead><tbody><tr><td>Creation</td><td>報告文案の生成</td><td>ない事実を作っていないか</td></tr><tr><td>Curation</td><td>記録の整理</td><td>必要な証拠を消していないか</td></tr><tr><td>Clarification</td><td>手順の要約</td><td>重要な注意を省略していないか</td></tr><tr><td>Cognition</td><td>異常傾向の分析</td><td>見逃し・誤検知はどうか</td></tr><tr><td>Communication</td><td>担当者との対話</td><td>誤った説明や権限外情報がないか</td></tr><tr><td>Coordination</td><td>許可された情報処理の連携</td><td>想定外の処理を起こさないか</td></tr></tbody></table></div>
@@ -55,12 +49,17 @@ Bloggerタイトル:AIガバナンスとは？導入前に決める責任と品�
 <div class="table-scroll"><table><thead><tr><th>確認項目</th><th>記入例</th></tr></thead><tbody><tr><td>利用目的</td><td>監視データから異常候補を整理する</td></tr><tr><td>利用するデータ</td><td>承認された範囲の監視記録</td></tr><tr><td>許される操作</td><td>読み取り・分析・報告案の作成</td></tr><tr><td>許されない操作</td><td>危険設備の直接制御、無断の設定変更</td></tr><tr><td>責任者</td><td>デジタル運営の責任者</td></tr><tr><td>品質確認</td><td>適切な試験データと現場の情報で評価</td></tr><tr><td>失敗時の扱い</td><td>AIの結果だけで確定せず担当者へ確認を促す</td></tr><tr><td>変更の管理</td><td>モデル・データ・設定の変更を記録する</td></tr><tr><td>継続評価</td><td>品質と運営負担、必要な成果を測る</td></tr></tbody></table></div>
 <p><strong>AIの設定、モデル、利用データが変われば、以前の確認だけで十分とは限らない</strong>。</p>
 <p>運営が始まった後も、継続的な見直しが必要になる。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">AIの判断範囲と誤りを検知する仕組み、最終責任を明確にすることを意識すれば、改善の優先順位も考えやすくなりそうです！</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">はい。目指す成果と安全上の条件を分けて、判断の根拠を残しましょう。</p></div></div></div>
-<h3>理解度チェック</h3><p><strong>問題：</strong>「AIガバナンスとは？導入前に決める責任と品質管理」を実務に応用する際、もっとも適切な考え方はどれでしょうか。</p>
-<ol><li>新しい技術を導入したら、担当者による確認は不要になる。</li><li>AIの判断範囲と誤りを検知する仕組み、最終責任を明確にすることを踏まえ、実際の成果とリスクを確認する。</li><li>システムの稼働状況だけ見れば、利用者の体験は考えなくてよい。</li></ol>
-<p><strong>正解：2。</strong>ITILはデジタル製品・サービスのマネジメントを改善するための枠組みです。重要な判断では担当者と専門家の責任を明確にし、必要に応じて適切な安全基準や法令にも従います。</p>
-<h2>まとめ</h2><ul><li>AIの判断範囲と誤りを検知する仕組み、最終責任を明確にする。</li><li>「AIガバナンス：使い始める前に誰が責任を持つか」を、運営での判断に結びつける。</li><li>「AIの品質を「正解率」だけで判断しない」を、運営での判断に結びつける。</li><li>結果を確かめて、次の改善につなぐ。</li></ul>
-<p>馬木まきが学んだのは、技術の導入そのものを目的にしないことです。誰に何を届けたいのか、どんな責任と条件があるのかを考え続けることが、サービスを支えます。</p>
-<p>次回は<strong>「ITILのAI能力モデル6Cとは？意味と活用例を解説」</strong>を考えます。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">AIの自動応答では誤回答を報告・修正できる仕組みを作り、重要操作の実行権限は慎重に設計します。</p></div></div>
+</div>
+<h3>理解度チェック</h3>
+<p><strong>問題：</strong>誤判断の影響が大きい操作も、AIの回答だけで実行してよい？</p>
+<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>いいえ。必要な安全基準と承認・監督を設ける。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
+<p><strong>正解：2。</strong>AIガバナンスでは用途、権限、品質、監視と責任を定めます。重要な操作には適切な人の判断が必要です。 いいえ。必要な安全基準と承認・監督を設ける。</p>
+<h2>まとめ</h2>
+<ul><li>いいえ。必要な安全基準と承認・監督を設ける。</li><li>AIガバナンスでは用途、権限、品質、監視と責任を定めます。重要な操作には適切な人の判断が必要です。</li><li>AIの自動応答では誤回答を報告・修正できる仕組みを作り、重要操作の実行権限は慎重に設計します。</li></ul>
+<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
+<p>次回は<strong>「ITILのAI能力モデル6Cとは？意味と活用例を解説」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>非公式の学習記事です。映画の権利者およびPeopleCertから公認・監修を受けていません。馬木まきと恐竜型AIの会話と再建演習は独自の架空設定です。</small></p></aside>
 </article>
