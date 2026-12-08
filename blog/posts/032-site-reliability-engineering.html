@@ -1,9 +1,9 @@
-<!-- 記事番号:32
-タイトル:SREとは？ITILと組み合わせた信頼性の高め方
-SEO説明文:ソフトウェア工学の方法で運用上の問題を改善する。ITIL 5を恐竜パークの物語で解説。
+<!-- 記事番号: 032
+Bloggerタイトル: SREとは？ITILと組み合わせた信頼性の高め方
+検索向け説明文: ソフトウェア工学の方法で運用上の問題を改善する。ITIL 5を恐竜パークの物語で解説。
 ラベル:ITIL 5,ITIL入門,サービスマネジメント
 元原稿:manuscript/06.md
-状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
+状態: 第二次構成・文章レビュー／専門校閲・画像制作・Blogger表示確認前
 共通CSS:blog/css/blogger-dialogue.css
 画像:アイキャッチ1枚、本文挿絵2枚の制作・挿入を予定。未作成画像は埋め込まない。
 -->
@@ -39,18 +39,18 @@ SEO説明文:ソフトウェア工学の方法で運用上の問題を改善す�
 <p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
 <h3>【本書独自の演習】警告を人の判断へつなぐ</h3><p>警告は通知しただけでは完了しない。まきは受信者、判断者、必要な初動、代替連絡方法を決め、確認できない状態を「正常」と扱わない運用を設計する。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">定型ログ確認は目的を整理して自動化し、運用者が重要な判断と改善に時間を使えるようにします。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">SREはソフトウェア工学の考え方を運用に使い、信頼性と改善の両立を目指します。 判断の根拠も記録しておきましょう。</p></div></div>
 </div>
 <h3>SREの考え方を小さな運営チームに取り入れる</h3><p>SREは単に「サーバーを監視する新しい役職」ではありません。繰り返し発生する運用の負担を、ソフトウェア開発の技術や仕組みの改善によって減らす考え方を含みます。例えば、毎晩担当者が同じログを見て確認する仕事があるなら、何を検出したいのかを整理し、必要な通知や集計を自動化できるか検討します。</p><p>一方、すべての警告を即時に通知すると、担当者は重要でないアラートに埋もれます。利用者への影響、対応の必要性、通知を受ける時間帯を考えて運用します。信頼性に関する測定値は、技術者だけが理解できる数字ではなく、サービスとして何を守りたいのかと結びつけることが大切です。</p><p>【発展学習】実務では、サービスレベル指標（SLI）やサービスレベル目標（SLO）を使って、何をどこまで満たしたいかを具体化する場合があります。ただし、数値目標を設定する前に、利用者が困る場面とその影響を理解する必要があります。</p>
 <h3>さらに考えてみよう</h3><p>信頼性の改善では、障害の発生回数だけを見ないことも大切です。利用者が困っていた時間や、復旧のために担当者が負担した作業、同じ障害の再発などを組み合わせて振り返ります。運用の現実を開発チームへ伝えることで、場当たり的な対応を恒久的な仕組みの改善につなげられます。指標は数値を良く見せるためではなく、次に何を改善するかを判断するために使いましょう。</p>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>同じ障害への手作業を繰り返すだけで、運用の負担は十分減る？</p>
-<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>いいえ。問題の仕組みを調べ、適切な自動化や改善を検討する。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
+<p><strong>問題：</strong>SREの考え方に合う運用改善は？</p>
+<ol><li>手作業の確認項目を増やすだけにする</li><li>反復する手作業の原因を調べ、ソフトウェア工学で負担と信頼性を改善する</li><li>障害対応の記録をなくす</li></ol>
 <p><strong>正解：2。</strong>SREはソフトウェア工学の考え方を運用に使い、信頼性と改善の両立を目指します。</p>
 <h2>まとめ</h2>
-<ul><li>いいえ。問題の仕組みを調べ、適切な自動化や改善を検討する。</li><li>SREはソフトウェア工学の考え方を運用に使い、信頼性と改善の両立を目指します。</li><li>定型ログ確認は目的を整理して自動化し、運用者が重要な判断と改善に時間を使えるようにします。</li></ul>
-<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
+<ul><li>問題の仕組みを調べ、適切な自動化や改善を検討する。</li><li>SREはソフトウェア工学の考え方を運用に使い、信頼性と改善の両立を目指します。</li><li>定型ログ確認は目的を整理して自動化し、運用者が重要な判断と改善に時間を使えるようにします。</li></ul>
+<p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>
 <p>次回は<strong>「オブザーバビリティとは？監視・ログ・メトリクスの違い」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>
 </article>
