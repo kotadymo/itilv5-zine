@@ -4,26 +4,29 @@ Bloggerタイトル: AcquireとBuildの違いとは？調達と構築の進め�
 検索向け説明文: 外部から取得する資源と、組み合わせて構築する活動を区別する。ITIL 5を恐竜パークの物語と実務例でやさしく学びます。
 ラベル: ITIL 5, ITIL入門, サービスマネジメント
 元原稿: manuscript/03.md
-制作状態: 初稿・個別校閲前／Blogger未投稿
+状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
 共通CSS: blog/css/blogger-dialogue.css
 アイキャッチ制作案: 探検家の服装をした既存デザインの馬木まきが「AcquireとBuildの違いとは？調達と構築の進め方」を考える恐竜パークのオリジナルイラスト。
 本文挿絵: 物語シーン1枚、概念説明図1枚。画像本体は未作成。
 編集メモ: 元原稿をテーマ別に再構成したドラフトです。物語の連続性、技術用語、重複、図解は公開前に個別校閲する。
 -->
 <article class="itil5-series-article">
-<p><strong>AcquireとBuildの違いとは？調達と構築の進め方</strong> ITIL 5（ITIL Version 5）を学ぶと、言葉の定義だけではなく、何のためにその考え方が必要なのかが重要になります。この記事では恐竜テーマパークの出来事を手掛かりに、外部から取得する資源と、組み合わせて構築する活動を区別することを、初心者にもわかるように整理します。</p><p>映画の物語と、そこから発展させた馬木まきの架空の運営演習を区別しながら、身近なITサービスにも置き換えて考えていきましょう。</p>
+<p><strong>今回のテーマは「AcquireとBuildの違いとは？調達と構築の進め方」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p><p>映画の物語と、そこから発展させた馬木まきの架空の運営演習を区別しながら、身近なITサービスにも置き換えて考えていきましょう。</p>
 <h2>物語で考えてみよう：馬木まきの恐竜パーク</h2>
-<p>研究施設と制御室を行き来すると、開園までに必要な仕事の多さが見えてきます。</p>
+<p>見学ツアーの運行システムを準備する会議で、まきは『外部から手に入れる機材』と『それらを組み合わせて作る仕組み』を混同していました。</p>
 <p>見学ツアーの様子は、ビジターセンターの制御室から監視されている。</p>
 <p>制御室では、チーフエンジニアのレイ・アーノルドやプログラマーのデニス・ネドリーらがシステムを扱う。車両の動きや施設の状態を確認しながら、ツアーの進行を支えている。ハモンドも、来訪者がどのような体験をしているのかを気にかけている。</p>
 <p>ここで重要なのは、設備が完成した後にも、仕事が続いているということだ。</p>
 <p>車両が走り始めても、それでコンピューターの役割が終わるわけではない。設備の状態を監視し、必要に応じて対応し、利用者がサービスを使える状態を保たなければならない。</p>
 <p>しかも、運用中に新しい問題が見つかることもある。車両が予定どおり走っていても恐竜が見えないことがあり、見学の途中で想定外の出来事が起こる。実際に使うことで初めて見えてくる課題もあるのだ。</p>
 <p>パークは、完成した建物や機械を置いておけば自動的に成功するものではない。運営の中で得られた情報を、次の改善へつなげていく必要がある。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">今回のテーマは「Acquire：必要な資源を取得する」ですね。どこから考えればいいのでしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">外部から取得する資源と、組み合わせて構築する活動を区別することが大切です。パークの状況を一つずつ整理してみましょう。</p></div></div></div>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">部品を注文すれば、もうシステムは完成ということですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">Acquireは必要な資源の取得、Buildは設計に基づく構築です。取得しただけでは使える製品になりません。</p></div></div>
+</div>
 <!-- 挿絵1：AcquireとBuildの違いとは？調達と構築の進め方を恐竜パークの場面で示すオリジナルイラスト。既存の探検家風の馬木まきを使用 -->
 <h2>ITIL 5の考え方を解説</h2>
-<p>外部から取得する資源と、組み合わせて構築する活動を区別することは、サービスを構築・運営するうえで重要な観点です。ここでは専門用語を、何を判断するためのものかに着目して説明します。</p>
+<p>特に大切なのは、<strong>「外部から取得する資源と、組み合わせて構築する活動を区別する」</strong>という視点です。記事のテーマに関係する概念を整理し、パークの状況で確かめていきましょう。</p>
 <h3>Acquire：必要な資源を取得する</h3>
 <p><strong>Acquire（取得）</strong>は、製品・サービスに必要な資源を効率的に確保・配分し、持続可能性と拡張可能性を支える活動である。</p>
 <p>取得というとソフトウェアや機械の購入を思い浮かべがちだが、必要な資源はそれだけではない。技術、設備、人材、専門知識、利用権、外部のサービスなども含めて考える。</p>
@@ -42,7 +45,7 @@ Bloggerタイトル: AcquireとBuildの違いとは？調達と構築の進め�
 <p>また、研究施設での<strong>ラプトルの孵化そのものを、ITILのデジタル製品のBuild活動だとみなすのは適切ではない</strong>。映画の孵化シーンは、異なる技術や設備が連携して結果を生み出すことを考える手がかりである。ITILのBuildに対応づけるなら、孵化設備や飼育を支援するデジタルシステムを開発・統合・テストする部分に着目する。</p>
 <!-- 挿絵2：AcquireとBuildの違いとは？調達と構築の進め方の概念・流れ・関係を示す図解。映画のロゴや公式図版を転載しない -->
 <h2>実際の仕事ではどう使う？</h2>
-<p>たとえば社内申請システムを新しく導入する場合も、必要性の確認、設計、調達、構築、切替、運用、提供、サポートがつながっています。作る担当と使う担当の情報を途切れさせないようにしましょう。</p>
+<p>クラウドサービスの調達後にも、設定、社内システムとの連携、テスト、運用手順の整備などの作業が必要です。</p>
 <p>この考え方を使うときは、最初に「誰が何を達成したいか」を確認し、観測できる事実と未確認の仮説を分けることが役立ちます。小さな改善でも、責任者、対応の順番、成果の確認方法を決めると継続しやすくなります。</p>
 <h3>馬木まきの運営演習：プロダクト仕様とプロトタイプを作る</h3>
 <p>まきは、監視システムの要件を簡単な仕様にまとめる。</p>
@@ -53,15 +56,17 @@ Bloggerタイトル: AcquireとBuildの違いとは？調達と構築の進め�
 <p>例えば、車両一覧の試作画面には、車両名・現在位置・最終更新時刻・通信状態・担当部門への連絡手段を並べる。実際の制御機器に接続せず、試験用のデータを使えば、画面の見やすさや操作の流れを検討できる。</p>
 <p>試作品を見た運用担当者から「情報が古くなった車両はもっと目立たせてほしい」という意見が出れば、設計を修正する。</p>
 <p>一方、<strong>試作画面が見やすかったからといって、本番環境で安全に動作することが証明されたわけではない</strong>。仕様の確認、機能・統合テスト、必要な安全評価、運用への引継ぎは別に行う必要がある。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">外部から取得する資源と、組み合わせて構築する活動を区別することを意識して、見学ツアーの運営を見直したいです！</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">よいですね。関係者に確認し、実際の結果から次の改善につなげましょう。</p></div></div></div>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">クラウドサービスの調達後にも、設定、社内システムとの連携、テスト、運用手順の整備などの作業が必要です。</p></div></div>
+</div>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>「Acquire：必要な資源を取得する」について、サービス運営で特に重視したい考え方はどれでしょうか。</p>
-<ol><li>画面に問題が表示されなければ、利用者への確認は不要である。</li><li>外部から取得する資源と、組み合わせて構築する活動を区別することを踏まえ、状況に合った判断をする。</li><li>担当者一人の経験だけで決定し、確認記録は残さない。</li></ol>
-<p><strong>正解：2。</strong>ITILの考え方は、利用者への価値、運営の条件、必要な関係者との連携を意識して適用します。安全に関する判断には別途、専門的な基準と適切な責任体制が必要です。</p>
-<h2>まとめ：AcquireとBuildの違いとは</h2>
-<ul><li>外部から取得する資源と、組み合わせて構築する活動を区別する。</li><li>Acquire：必要な資源を取得するについて、目的と対象、実務での使い方を確認する。</li>
-<li>Build：設計を動く製品へ変えるについて、目的と対象、実務での使い方を確認する。</li></ul>
-<p>馬木まきのパーク運営でも、システムが動いているという事実だけで判断は完結しません。関係者の期待、責任、影響を確認し、利用者へ届けたい価値と結びつけることが重要です。</p>
-<p>次回は<strong>「Transitionとは？安全に運用へ移行するための確認事項」</strong>を取り上げます。</p>
+<p><strong>問題：</strong>監視サーバーを購入した時点でBuildまで完了した？</p>
+<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>いいえ。必要な資源の取得と、機能する製品への構築・検証は別。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
+<p><strong>正解：2。</strong>Acquireは必要な資源の取得、Buildは設計に基づく構築です。取得しただけでは使える製品になりません。 いいえ。必要な資源の取得と、機能する製品への構築・検証は別。</p>
+<h2>まとめ</h2>
+<ul><li>いいえ。必要な資源の取得と、機能する製品への構築・検証は別。</li><li>Acquireは必要な資源の取得、Buildは設計に基づく構築です。取得しただけでは使える製品になりません。</li><li>クラウドサービスの調達後にも、設定、社内システムとの連携、テスト、運用手順の整備などの作業が必要です。</li></ul>
+<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
+<p>次回は<strong>「Transitionとは？安全に運用へ移行するための確認事項」</strong>を学びます。</p>
 <aside><h3>参考情報と注記</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式：ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』を題材にした非公式学習記事です。馬木まき・恐竜型AIとパーク運営の改善演習は独自の架空設定です。映画の権利者・PeopleCertの公認や監修を受けていません。</small></p></aside>
 </article>
