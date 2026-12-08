@@ -1,9 +1,9 @@
-<!-- 記事番号:44
-タイトル:ITIL変更実現とは？緊急変更と承認の考え方
-SEO説明文:緊急復旧であっても変更による新しいリスクを評価する。ITIL 5を恐竜パークの物語で解説。
+<!-- 記事番号: 044
+Bloggerタイトル: ITIL変更実現とは？緊急変更と承認の考え方
+検索向け説明文: 緊急復旧であっても変更による新しいリスクを評価する。ITIL 5を恐竜パークの物語で解説。
 ラベル:ITIL 5,ITIL入門,サービスマネジメント
 元原稿:manuscript/09.md
-状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
+状態: 第二次構成・文章レビュー／専門校閲・画像制作・Blogger表示確認前
 共通CSS:blog/css/blogger-dialogue.css
 画像:アイキャッチ1枚、本文挿絵2枚の制作・挿入を予定。未作成画像は埋め込まない。
 -->
@@ -62,16 +62,16 @@ SEO説明文:緊急復旧であっても変更による新しいリスクを評�
 <div class="table-scroll"><table><thead><tr><th>項目</th><th>確認内容</th></tr></thead><tbody><tr><td>変更の目的</td><td>何を回復させるための操作か</td></tr><tr><td>対象</td><td>どのシステム・設備に関係するか</td></tr><tr><td>現在の影響</td><td>どのサービスが利用できないか</td></tr><tr><td>新たな影響</td><td>操作によって停止・通電・切替が生じる範囲</td></tr><tr><td>必要な専門確認</td><td>電気・安全・運営などの判断が必要か</td></tr><tr><td>実施権限</td><td>誰が何を根拠に判断し、操作するか</td></tr><tr><td>関係者への連絡</td><td>誰が受信し、何を確認したか</td></tr><tr><td>成功条件</td><td>どの結果を確認できればよいか</td></tr><tr><td>失敗時の扱い</td><td>何を中止し、誰へ引き継ぐか</td></tr></tbody></table></div>
 <p>電気柵の操作や通電の安全手順そのものを示すものではない。実際の危険設備には、適切な専門家による安全設計と必要な承認が不可欠となる。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">本番の障害対応で設定を変える場合は、影響範囲と戻し方、実施後の確認を記録します。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">緊急時でも、変更による新しいリスクと必要な承認は考えなければなりません。 判断の根拠も記録しておきましょう。</p></div></div>
 </div>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>緊急復旧のための操作なら、影響を調べなくてもよい？</p>
-<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>いいえ。緊急変更の手続きに従い、リスクと権限を確認する。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
+<p><strong>問題：</strong>緊急変更で通常の承認を待てない場合の適切な考え方は？</p>
+<ol><li>緊急なら記録や影響確認は一律に不要とする</li><li>事前に定めた緊急時の権限と手順で、影響を評価する</li><li>原因の確定まで一切の必要な対応をしない</li></ol>
 <p><strong>正解：2。</strong>緊急時でも、変更による新しいリスクと必要な承認は考えなければなりません。</p>
 <h2>まとめ</h2>
-<ul><li>いいえ。緊急変更の手続きに従い、リスクと権限を確認する。</li><li>緊急時でも、変更による新しいリスクと必要な承認は考えなければなりません。</li><li>本番の障害対応で設定を変える場合は、影響範囲と戻し方、実施後の確認を記録します。</li></ul>
-<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
+<ul><li>緊急変更の手続きに従い、リスクと権限を確認する。</li><li>緊急時でも、変更による新しいリスクと必要な承認は考えなければなりません。</li><li>本番の障害対応で設定を変える場合は、影響範囲と戻し方、実施後の確認を記録します。</li></ul>
+<p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>
 <p>次回は<strong>「リリースとテストの違いとは？安全な変更の基本」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>
 </article>
