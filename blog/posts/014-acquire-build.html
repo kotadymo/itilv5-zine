@@ -4,7 +4,7 @@ Bloggerタイトル: AcquireとBuildの違いとは？調達と構築の進め�
 検索向け説明文: 外部から取得する資源と、組み合わせて構築する活動を区別する。ITIL 5を恐竜パークの物語と実務例でやさしく学びます。
 ラベル: ITIL 5, ITIL入門, サービスマネジメント
 元原稿: manuscript/03.md
-状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
+状態: 第二次構成・文章レビュー／専門校閲・画像制作・Blogger表示確認前
 共通CSS: blog/css/blogger-dialogue.css
 アイキャッチ制作案: 探検家の服装をした既存デザインの馬木まきが「AcquireとBuildの違いとは？調達と構築の進め方」を考える恐竜パークのオリジナルイラスト。
 本文挿絵: 物語シーン1枚、概念説明図1枚。画像本体は未作成。
@@ -57,16 +57,16 @@ Bloggerタイトル: AcquireとBuildの違いとは？調達と構築の進め�
 <p>試作品を見た運用担当者から「情報が古くなった車両はもっと目立たせてほしい」という意見が出れば、設計を修正する。</p>
 <p>一方、<strong>試作画面が見やすかったからといって、本番環境で安全に動作することが証明されたわけではない</strong>。仕様の確認、機能・統合テスト、必要な安全評価、運用への引継ぎは別に行う必要がある。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">クラウドサービスの調達後にも、設定、社内システムとの連携、テスト、運用手順の整備などの作業が必要です。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">Acquireは必要な資源の取得、Buildは設計に基づく構築です。取得しただけでは使える製品になりません。 判断の根拠も記録しておきましょう。</p></div></div>
 </div>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>監視サーバーを購入した時点でBuildまで完了した？</p>
-<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>いいえ。必要な資源の取得と、機能する製品への構築・検証は別。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
+<p><strong>問題：</strong>購入したサーバーを設定し、ソフトウェアを連携させて動作する製品にする活動は？</p>
+<ol><li>Acquireのみ</li><li>Build</li><li>Deliverのみ</li></ol>
 <p><strong>正解：2。</strong>Acquireは必要な資源の取得、Buildは設計に基づく構築です。取得しただけでは使える製品になりません。</p>
 <h2>まとめ</h2>
-<ul><li>いいえ。必要な資源の取得と、機能する製品への構築・検証は別。</li><li>Acquireは必要な資源の取得、Buildは設計に基づく構築です。取得しただけでは使える製品になりません。</li><li>クラウドサービスの調達後にも、設定、社内システムとの連携、テスト、運用手順の整備などの作業が必要です。</li></ul>
-<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
+<ul><li>必要な資源の取得と、機能する製品への構築・検証は別。</li><li>Acquireは必要な資源の取得、Buildは設計に基づく構築です。取得しただけでは使える製品になりません。</li><li>クラウドサービスの調達後にも、設定、社内システムとの連携、テスト、運用手順の整備などの作業が必要です。</li></ul>
+<p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>
 <p>次回は<strong>「Transitionとは？安全に運用へ移行するための確認事項」</strong>を学びます。</p>
 <aside><h3>参考情報と注記</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式：ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』を題材にした非公式学習記事です。馬木まき・恐竜型AIとパーク運営の改善演習は独自の架空設定です。映画の権利者・PeopleCertの公認や監修を受けていません。</small></p></aside>
 </article>
