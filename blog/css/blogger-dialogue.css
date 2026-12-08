@@ -1,6 +1,6 @@
 /* Blogger / 馬木まきの物語で学ぶラボ
    設置：テーマ → カスタマイズ → 高度な設定 → CSSを追加
-   原稿：blog/posts/001-itil5-introduction.html
+   対象：blog/posts/ 以下のITIL 5連載記事全70本
    デザインは同人誌 styles/book.css の会話表現に合わせる。
 */
 .itil5-series-article .dialogue {
@@ -73,4 +73,29 @@
   }
   .itil5-series-article .dialogue-line--maki .dialogue-bubble::before { left: -12px; }
   .itil5-series-article .dialogue-line--ai .dialogue-bubble::before { right: -12px; }
+}
+
+/* 記事内の比較表をスマートフォンで横スクロールできるようにする */
+.itil5-series-article .table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 1.25em 0;
+}
+.itil5-series-article .table-scroll table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 430px;
+  font-size: 0.95em;
+}
+.itil5-series-article .table-scroll th,
+.itil5-series-article .table-scroll td {
+  border: 1px solid #d7dee8;
+  padding: 0.65em 0.8em;
+  vertical-align: top;
+  text-align: left;
+}
+.itil5-series-article .table-scroll th {
+  background: #f3f5f7;
+  font-weight: 700;
 }
