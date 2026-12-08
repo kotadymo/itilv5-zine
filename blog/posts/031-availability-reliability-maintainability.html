@@ -1,0 +1,55 @@
+<!-- 記事番号:31
+タイトル:可用性・信頼性・保守性の違いとは？
+SEO説明文:今使えること、故障しにくいこと、修理しやすいことを区別する。ITIL 5を恐竜パークの物語で解説。
+ラベル:ITIL 5,ITIL入門,サービスマネジメント
+元原稿:manuscript/06.md
+状態:編集初稿・個別校閲前／Blogger未投稿
+共通CSS:blog/css/blogger-dialogue.css
+画像:アイキャッチ1枚、本文挿絵2枚の制作・挿入を予定。未作成画像は埋め込まない。
+-->
+<article class="itil5-series-article">
+<p><strong>可用性・信頼性・保守性の違いとは？</strong> ITIL 5（ITIL Version 5）の考え方を、映画『ジュラシック・パーク』と馬木まきの運営演習を通じて学びます。今回のポイントは、今使えること、故障しにくいこと、修理しやすいことを区別することです。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
+<h2>物語：恐竜パークで何が起こった？</h2><p>無人運転車両を制御室で監視する光景は便利に見えますが、装置だけでは解決できない状況が残ります。</p><p>暴風雨が近づく中、コンピューター担当のネドリーは作業を口実に保安・電気系統の一部を意図的に停止させる。見学車両まで動かなくなり、乗客は恐竜のいる区域で立ち往生した。妨害の詳しい経緯は第7章で扱う。</p>
+<p>普段は人手を減らせる自動運行も、制御や保護の仕組みが止まれば状況が変わる。<strong>自動化された機能が動くことと、停止時にも安全を維持できることは別の条件</strong>なのである。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">今回の「可用性・信頼性・保守性の違いとは？」について、どんな点を確認すればいいですか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">今使えること、故障しにくいこと、修理しやすいことを区別することを意識しましょう。状況と関係者の役割を確認するのが出発点です。</p></div></div></div>
+<!-- 本文挿絵1：可用性・信頼性・保守性の違いとは？の学習場面。探検家風の馬木まきを描く -->
+<h2>ITIL 5の考え方を解説</h2><p>今使えること、故障しにくいこと、修理しやすいことを区別するというポイントを踏まえ、言葉の定義と関連する概念を確認します。</p>
+<h3>信頼性：正常に動く「今」だけでは測れない</h3>
+<p>ITIL 5では、<strong>信頼性（Reliability）</strong>を、製品・サービス・構成アイテムが、定められた時間または回数にわたって意図した機能を果たす能力として扱う。</p>
+<p>ここで重要なのは、「ある瞬間に動いていること」と「必要な条件で機能し続けられること」は異なるという点である。</p>
+<p>車両が出発時に動いていたとしても、ツアー中の必要な時間にわたって動作を続けられるかは、別に確認しなければならない。</p>
+<h3>可用性・信頼性・保守性を区別する</h3>
+<p>似た用語と比較しておくと理解しやすい。</p>
+<div class="table-scroll"><table><thead><tr><th>概念</th><th>主に問うこと</th><th>例</th></tr></thead><tbody><tr><td>可用性（Availability）</td><td>必要なときに利用できるか</td><td>指定した時間帯に監視サービスを利用できるか</td></tr><tr><td>信頼性（Reliability）</td><td>定めた時間や回数にわたり機能を果たせるか</td><td>所定の連続運行で意図した機能を維持できるか</td></tr><tr><td>保守性（Maintainability）</td><td>修理・変更を容易に行えるか</td><td>故障時に担当者が適切に修復しやすいか</td></tr></tbody></table></div>
+<p>これらは関連するが、同じ意味ではない。</p>
+<p>たとえば故障してもすぐ復旧するシステムは、一定期間の可用性が高くなる可能性がある。しかし「途中で一度も止まらず機能を果たす」という信頼性の要求を同時に満たすとは限らない。</p>
+<p>逆に、ほとんど故障しなくても、ひとたび故障すると復旧に非常に長い時間がかかることもあり得る。</p>
+<p>見学ツアーのシステムを考えるなら、「年間の稼働率」だけでなく、「ツアー中の継続動作」「故障時に影響する範囲」「必要な復旧・連絡条件」など、目的に沿った指標を検討したい。</p>
+<p>ただし、<strong>ITサービスの信頼性指標は、恐竜や危険設備の物理的安全性の証明ではない</strong>。人命に関わる安全は、別途の専門的な評価と基準に従う必要がある。</p>
+<h3>依存先が増えれば、確認すべき条件も増える</h3>
+<p>無人見学ツアーを成立させるには、車両本体のほか、制御、通信、監視、案内、運営担当者による判断など、さまざまな要素が関係する。</p>
+<p>仮にそれぞれの機器が高い信頼性を持っていても、組み合わせたサービス全体が同じ水準になるとは限らない。</p>
+<p>ある機能が停止すると別の機能も利用できなくなるかもしれないし、複数の機器が同じ電源や通信経路に依存しているかもしれない。</p>
+<p><strong>部品の信頼性と、サービス全体の信頼性は、分けて考える必要がある。</strong></p>
+<h3>信頼性の指標を目的につなぐ</h3>
+<p>稼働時間や警告件数は、利用者の安全や状況把握を直接保証しない。まず運営上必要な状態を決め、情報の鮮度や通知の確認状況などを測る。指標の設計と継続的改善は第11章で深める。</p>
+<!-- 本文挿絵2：可用性・信頼性・保守性の違いとは？を図解したオリジナル画像を追加 -->
+<h2>実際の仕事ではどう使う？</h2><p>自社の監視ダッシュボードでは、数値が取得できない状態を正常とみなさないことが大切です。担当者が異常をどのように検知し、どんな操作を人間が承認するのかをあらかじめ明らかにします。</p>
+<p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
+<h3>【本書独自の演習】「何を監視するか」より前に「何のためか」を決める</h3><p>まきは監視システムの画面を見ながら、必要な情報を整理する。</p>
+<h3>監視・オブザーバビリティの設計例</h3>
+<div class="table-scroll"><table><thead><tr><th>監視したい内容</th><th>収集方法の例</th><th>注意したいこと</th></tr></thead><tbody><tr><td>車両情報の鮮度</td><td>最終更新時刻を記録</td><td>古い値を現在値として表示しない</td></tr><tr><td>通信状態</td><td>成功・失敗の記録を集計</td><td>通信不能と車両の故障を混同しない</td></tr><tr><td>通知の伝達</td><td>送信・受信結果を記録</td><td>送信成功だけで受信済みとしない</td></tr><tr><td>システムへの変更</td><td>承認・実施・変更履歴を確認</td><td>作業名だけで正当な変更と判断しない</td></tr><tr><td>連絡の完了</td><td>担当者の確認・対応記録</td><td>通知したことと対応が完了したことを分ける</td></tr></tbody></table></div>
+<p>設計の目的は、できるだけ多くのグラフを表示することではない。</p>
+<p>異常に気づき、状態を理解し、必要な判断へつなげられるようにすることだ。</p>
+<h3>アラート条件は、実測と影響を確認して決める</h3>
+<p>例えば、状態情報が一定時間更新されないときに警告を出すとしよう。</p>
+<p>そのとき、<strong>「何秒以上更新されなければ警告するか」は一律に決められない</strong>。機器の更新頻度や通信条件、運用上の要求、安全上の条件に応じた検討が必要である。</p>
+<p>短すぎる条件では不要な警告が増えるかもしれない。長すぎる条件では、必要な対応が遅れるかもしれない。</p>
+<p>適切な監視条件を決めるには、通常時の測定結果や、影響を受けるサービスの条件を調べ、試験を通して確認する必要がある。</p>
+<p>この演習では数値を作り込まず、<strong>どの証拠を使って条件を決めるのか</strong>を明確にする。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">今使えること、故障しにくいこと、修理しやすいことを区別することを、運用チェックに入れます。</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">はい。誰に影響するのかを確かめ、必要な情報を残して改善につなげてください。</p></div></div></div>
+<h3>理解度チェック</h3><p><strong>問題：</strong>可用性・信頼性・保守性の違いとは？について、正しい判断はどれでしょうか。</p><ol><li>担当者が経験豊富なら、影響の確認は不要である。</li><li>今使えること、故障しにくいこと、修理しやすいことを区別することを前提に、目的と影響を確認する。</li><li>異常があっても、記録を残さずに進める。</li></ol><p><strong>答え：2。</strong>ITILは状況と目標に沿った判断を支えるものです。人命や危険設備に関わる場面では専門的な安全基準と責任体制が別途必要です。</p>
+<h2>まとめ</h2><ul><li>今使えること、故障しにくいこと、修理しやすいことを区別する。</li><li>「信頼性：正常に動く「今」だけでは測れない」を、サービス運営の具体的な判断につなげる。</li><li>「信頼性の指標を目的につなぐ」を、サービス運営の具体的な判断につなげる。</li><li>利用者への影響と、情報の引継ぎを重視する。</li></ul>
+<p>馬木まきのパーク運営を通して見えてくるのは、技術の正しさだけでなく、どんな価値を誰に届けるのかという問いです。今日の学びを職場のシステムにも当てはめてみてください。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>
+</article>
