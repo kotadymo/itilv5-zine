@@ -3,18 +3,21 @@
 SEO説明文:状態変化としてのイベントとサービス影響のあるインシデントを区別する。ITIL 5を恐竜パークの物語で解説。
 ラベル:ITIL 5,ITIL入門,サービスマネジメント
 元原稿:manuscript/07.md
-状態:編集初稿・個別校閲前／Blogger未投稿
+状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
 共通CSS:blog/css/blogger-dialogue.css
 画像:アイキャッチ1枚、本文挿絵2枚の制作・挿入を予定。未作成画像は埋め込まない。
 -->
 <article class="itil5-series-article">
-<p><strong>イベントとインシデントの違いとは？ITILの障害対応入門</strong> ITIL 5（ITIL Version 5）の考え方を、映画『ジュラシック・パーク』と馬木まきの運営演習を通じて学びます。今回のポイントは、状態変化としてのイベントとサービス影響のあるインシデントを区別することです。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
-<h2>物語：恐竜パークで何が起こった？</h2><p>ネドリーによるシステム停止は、ひとつの操作がさまざまな設備の動作に影響することを考えさせます。</p><p>制御室のコンピューターシステムを担当するデニス・ネドリーは、重要な仕組みを扱うプログラマーだ。しかし彼は、競合企業の関係者から報酬を約束され、研究施設から恐竜の胚を盗み出そうとしていた。</p>
+<p><strong>今回のテーマは「イベントとインシデントの違いとは？ITILの障害対応入門」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
+<h2>物語：恐竜パークで何が起こった？</h2><p>見学車両が停止したという通知が届きました。まきは『状態変化』と『利用者への影響』を分けて記録します。</p><p>制御室のコンピューターシステムを担当するデニス・ネドリーは、重要な仕組みを扱うプログラマーだ。しかし彼は、競合企業の関係者から報酬を約束され、研究施設から恐竜の胚を盗み出そうとしていた。</p>
 <p>シェービングクリームの缶に見える特殊な容器を用意し、警備や扉の管理を通過するために、自分が扱えるシステムを利用しようとする。</p>
 <p><strong>本来はパークを支える権限を持つ人物が、それを別の目的へ悪用する。</strong> この点が、単なる機械の故障とは異なる事態を引き起こす。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">今回の「イベントとインシデントの違いとは？ITILの障害対応入門」について、どんな点を確認すればいいですか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">状態変化としてのイベントとサービス影響のあるインシデントを区別することを意識しましょう。状況と関係者の役割を確認するのが出発点です。</p></div></div></div>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">通知が一件来たら、全部インシデントになるんですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">イベントは管理上意味のある状態変化で、インシデントは計画外のサービス中断や品質低下です。</p></div></div>
+</div>
 <!-- 本文挿絵1：イベントとインシデントの違いとは？ITILの障害対応入門の学習場面。探検家風の馬木まきを描く -->
-<h2>ITIL 5の考え方を解説</h2><p>状態変化としてのイベントとサービス影響のあるインシデントを区別するというポイントを踏まえ、言葉の定義と関連する概念を確認します。</p>
+<h2>ITIL 5の考え方を解説</h2><p>特に大切なのは、<strong>「状態変化としてのイベントとサービス影響のあるインシデントを区別する」</strong>という視点です。記事のテーマに関係する概念を整理し、パークの状況で確かめていきましょう。</p>
 <h3>「何が起きたか」と「なぜ起きたか」を分ける</h3>
 <p>第6章では、システムの状態を把握するための監視やオブザーバビリティを学んだ。</p>
 <p>例えば監視画面に「車両Aの通信が途切れた」と表示されたとしよう。その情報は、監視対象の状態が変わったことを示している。</p>
@@ -48,15 +51,23 @@ SEO説明文:状態変化としてのイベントとサービス影響のある�
 <p>ただし、ジュラシック・パークのように人命や危険設備が関わる場合、サービスを早く再開することよりも、<strong>専門的な安全対応や緊急時の判断が先行する</strong>。</p>
 <p>ITILのインシデント管理が、恐竜の隔離設備や緊急避難の安全基準を置き換えるわけではない。</p>
 <!-- 本文挿絵2：イベントとインシデントの違いとは？ITILの障害対応入門を図解したオリジナル画像を追加 -->
-<h2>実際の仕事ではどう使う？</h2><p>社内のサービス障害では、影響が出ている事実と原因の推測を分けて記録します。一時対応で利用者を支えながら、関連部署と原因調査や再発防止策を進めます。</p>
+<h2>実際の仕事ではどう使う？</h2><p>監視通知の件数だけで障害数を評価せず、利用者に影響した事象を確認します。</p>
 <p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
 <h3>【本書独自の演習】馬木まき、まずは「確実にわかっていること」を書く</h3><p><strong>【本書独自の演習】</strong> ここからは、ネドリーの妨害を題材に、馬木まきが運営チームの記録と対応方法を改善する演習である。</p>
 <p>まきは、最初の報告に原因を決めつけて書かないことにした。</p>
 <p>「車両が停止した」「監視情報が取得できない」「一部の電気柵が通電していない」など、確認した事実を記載し、その影響や原因の仮説は別の欄で扱う。</p>
 <p>これなら、後から新しい情報が見つかっても、どの時点で何を知っていたかを確認しやすい。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">状態変化としてのイベントとサービス影響のあるインシデントを区別することを、運用チェックに入れます。</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">はい。誰に影響するのかを確かめ、必要な情報を残して改善につなげてください。</p></div></div></div>
-<h3>理解度チェック</h3><p><strong>問題：</strong>イベントとインシデントの違いとは？ITILの障害対応入門について、正しい判断はどれでしょうか。</p><ol><li>担当者が経験豊富なら、影響の確認は不要である。</li><li>状態変化としてのイベントとサービス影響のあるインシデントを区別することを前提に、目的と影響を確認する。</li><li>異常があっても、記録を残さずに進める。</li></ol><p><strong>答え：2。</strong>ITILは状況と目標に沿った判断を支えるものです。人命や危険設備に関わる場面では専門的な安全基準と責任体制が別途必要です。</p>
-<h2>まとめ</h2><ul><li>状態変化としてのイベントとサービス影響のあるインシデントを区別する。</li><li>「「何が起きたか」と「なぜ起きたか」を分ける」を、サービス運営の具体的な判断につなげる。</li><li>「イベント：管理上意味のある状態変化」を、サービス運営の具体的な判断につなげる。</li><li>「インシデント：サービスの計画外の中断や品質低下」を、サービス運営の具体的な判断につなげる。</li><li>利用者への影響と、情報の引継ぎを重視する。</li></ul>
-<p>馬木まきのパーク運営を通して見えてくるのは、技術の正しさだけでなく、どんな価値を誰に届けるのかという問いです。今日の学びを職場のシステムにも当てはめてみてください。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">監視通知の件数だけで障害数を評価せず、利用者に影響した事象を確認します。</p></div></div>
+</div>
+<h3>理解度チェック</h3>
+<p><strong>問題：</strong>正常な点検開始の通知も必ずインシデントとして扱う？</p>
+<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>いいえ。サービスへの計画外の影響があるかを区別する。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
+<p><strong>正解：2。</strong>イベントは管理上意味のある状態変化で、インシデントは計画外のサービス中断や品質低下です。 いいえ。サービスへの計画外の影響があるかを区別する。</p>
+<h2>まとめ</h2>
+<ul><li>いいえ。サービスへの計画外の影響があるかを区別する。</li><li>イベントは管理上意味のある状態変化で、インシデントは計画外のサービス中断や品質低下です。</li><li>監視通知の件数だけで障害数を評価せず、利用者に影響した事象を確認します。</li></ul>
+<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
+<p>次回は<strong>「問題管理とは？インシデント管理との違いを解説」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>
 </article>
