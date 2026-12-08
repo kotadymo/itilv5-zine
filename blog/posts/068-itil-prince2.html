@@ -1,0 +1,60 @@
+<!-- 記事番号:68
+Bloggerタイトル:ITILとPRINCE2の違いとは？再建プロジェクトから運用へ
+検索向け説明文:プロジェクトの完了とサービスの運用開始は同義ではない。ITIL 5を物語でわかりやすく解説。
+ラベル:ITIL 5,ITIL入門,サービスマネジメント
+元原稿:manuscript/12.md
+状態:編集初稿・個別校閲前／Blogger未投稿
+共通CSS:blog/css/blogger-dialogue.css
+アイキャッチ画像1枚と本文挿絵2枚は後から作成する。未作成画像へのリンクなし。
+-->
+<article class="itil5-series-article">
+<p><strong>ITILとPRINCE2の違いとは？再建プロジェクトから運用へ</strong> ITIL 5（ITIL Version 5）を、映画『ジュラシック・パーク』に着想を得た物語で学びます。今回のポイントは、プロジェクトの完了とサービスの運用開始は同義ではないことです。専門用語の意味だけでなく、実際の判断にどうつながるかを考えましょう。</p>
+<p>馬木まきの会話とパークの再建活動は本ブログ独自の架空設定です。映画の出来事と区別したうえで、身近なサービス運営の改善に応用します。</p>
+<h2>物語：馬木まきの恐竜パーク運営</h2><p>パークの再建という架空の演習で、AIや開発手法と運営をどう結びつけるかを考えます。</p><p>まきは最初、制御室の監視画面を全面的に新しくすることを考えた。</p>
+<p>もっと大きな画面を用意し、各設備の状態をわかりやすく並べれば、何が起きているかを早く把握できるかもしれない。</p>
+<p>しかし、画面だけを更新しても、ネドリーが起こしたような不正操作を防げるとは限らない。</p>
+<p>センサーを増やしたからといって、恐竜が安全に管理されるとも限らない。</p>
+<p>第1章で学んだ「恐竜がいるだけではサービスにならない！」という言葉が、まきの頭に浮かんだ。</p>
+<p>来園者が求めているのは恐竜の生体そのものではなく、安全に恐竜を観察し、学び、無事に帰るという体験だったはずだ。</p>
+<p>それなら、まず、その体験をどのような条件で提供するかを考えなければならない。</p>
+<p>誰が必要な情報を把握するのか。どの設備を誰が保守するのか。外部の事業者が作ったシステムに問題があったら、誰が連絡を受けるのか。担当者が不在でも、正当な権限を持つ人が必要な仕事を続けられるのか。</p>
+<p>要求を調べる仕事、設計する仕事、人材や製品を確保する仕事、構築する仕事、運用へ引き継ぐ仕事、日々運営する仕事、利用者へ価値を届ける仕事、困ったときに支える仕事。</p>
+<p>まきは、そうした仕事を全体として捉え直すことにした。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">「ITILとPRINCE2の違いとは？再建プロジェクトから運用へ」について、どんな考え方が必要でしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">プロジェクトの完了とサービスの運用開始は同義ではないことを押さえ、関係者と確認しながら進めましょう。</p></div></div></div>
+<!-- 本文挿絵1：「ITILとPRINCE2の違いとは？再建プロジェクトから運用へ」の物語場面。オリジナルキャラクター馬木まきを探検家風衣装で描く -->
+<h2>ITIL 5の考え方を解説</h2><p>プロジェクトの完了とサービスの運用開始は同義ではないことを理解するために、重要な概念を整理します。</p>
+<h3>ITILとPRINCE2の補完関係</h3><p>ITIL 5では、ITILにおけるプロジェクト管理の重要性と、PRINCE2との補完関係を扱う。</p>
+<p><strong>PRINCE2</strong>は、プロジェクトを管理するための体系的な方法論である。目的、事業上の正当性、責任、計画、品質、リスク、進捗などを管理する考え方を提供する。</p>
+<p>一方、ITILは、デジタル製品・サービスで価値を生み、その提供・運用・改善を続けるための枠組みである。</p>
+<div class="table-scroll"><table><thead><tr><th>観点</th><th>PRINCE2が役立つ問い</th><th>ITILが役立つ問い</th></tr></thead><tbody><tr><td>目的</td><td>なぜこのプロジェクトを行うのか</td><td>誰にどんな価値を届けるか</td></tr><tr><td>計画</td><td>何をいつまでに作るか</td><td>製品・サービスをどう管理するか</td></tr><tr><td>進捗</td><td>成果物や段階は完了したか</td><td>提供・運用の準備は整っているか</td></tr><tr><td>リスク</td><td>プロジェクトの目的に何が影響するか</td><td>運営と利用者へ何が影響するか</td></tr><tr><td>完了</td><td>計画した成果物を引き渡せるか</td><td>継続して価値を提供できるか</td></tr></tbody></table></div>
+<p>これは相互に排他的な役割を定める表ではない。実務では両者の管理対象が重なる場合もある。</p>
+<h3>プロジェクトが終わっても営業再開とは限らない</h3>
+<p>新しい監視システムが予定どおり完成したとしても、それを使う人の教育や、障害時の連絡、AIの品質監視などが整っていなければ、必要なサービスを提供できないかもしれない。</p>
+<p>さらに、パーク全体の営業再開には、デジタルサービス以外の専門的な安全評価と法的な条件も必要となる。</p>
+<p><strong>プロジェクトの完了、デジタルサービスの受入、施設全体の営業再開は別の判断</strong>だ。</p>
+<p>PRINCE2がプロジェクト管理を、ITILが価値と運営を、DevOpsが開発と運用の協働を支える。</p>
+<p>そのように組み合わせて考えられる。</p>
+<h3>ITIL・DevOps・PRINCE2・専門的安全管理を統合する</h3><p>まきは、新しい運営モデルを考えるとき、一つの枠組みですべてが解決すると考えないようにした。</p>
+<div class="table-scroll"><table><thead><tr><th>観点</th><th>中心となる仕事</th><th>関連する考え方</th></tr></thead><tbody><tr><td>デジタル製品・サービスの価値と運営</td><td>目的、品質、要求、障害、改善</td><td>ITIL</td></tr><tr><td>開発と運用の協働</td><td>短いフィードバック、CI、試験、運用からの学習</td><td>DevOps</td></tr><tr><td>再建プロジェクトの管理</td><td>期間、費用、責任、成果物、進捗</td><td>PRINCE2</td></tr><tr><td>AIの責任ある利用</td><td>品質、権限、データ、評価、監督</td><td>AIガバナンス</td></tr><tr><td>危険な設備・動物の安全</td><td>専門的要求、法令、規格、評価と承認</td><td>関係する専門分野</td></tr></tbody></table></div>
+<p>重要なのは、<strong>ITIL、DevOps、PRINCE2、AIをすべて使っても、施設のあらゆる安全条件が自動的に満たされるわけではない</strong>ことだ。</p>
+<p>ツールやフレームワークを導入しただけで目的を達成したと考えず、必要な人が判断し、その判断を支える情報と証拠を整えることが重要になる。</p>
+<h3>既習の知識を新しい技術へ適用する</h3><p>第1〜11章の学びは、AIやDevOps、PRINCE2に置き換わるものではない。技術の可能性と、利用者の価値・安全・責任を結びつけて評価することが最終章の目的である。</p>
+<!-- 本文挿絵2：「ITILとPRINCE2の違いとは？再建プロジェクトから運用へ」を示す独自の概念図 -->
+<h2>実際の仕事ではどう使う？</h2><p>AIによる自動応答や運営画面の改善でも、開発速度だけでなく、安全性、責任、変更の影響を考えます。AIの提案をそのまま危険設備の操作につなげてはいけません。</p>
+<p>実務で取り入れるときは、最初に達成したい成果を言葉にし、利用者と提供者の期待に違いがないかを確かめます。次に現状を記録して、小さく試し、結果を確認します。うまくいかなかった部分を隠さず、次の改善につなげることが重要です。</p>
+<h3>【本書独自の演習】開発完了・受入・営業再開を分ける</h3><p>まきは計画の最後に、三つの判断を別に記録する欄を設けた。</p>
+<div class="table-scroll"><table><thead><tr><th>判断</th><th>何を確認するか</th></tr></thead><tbody><tr><td>開発成果物の完了</td><td>定めた機能・成果物が作られ試験されたか</td></tr><tr><td>デジタルサービスの受入</td><td>必要な人、手順、情報、運用条件が整ったか</td></tr><tr><td>施設の営業再開</td><td>適用される安全・法的条件と組織の責任ある判断を満たすか</td></tr></tbody></table></div>
+<p>この三つはつながっているが、同じ意味ではない。</p>
+<p>例えば、デジタルサービスの受入が完了しても、危険動物の管理や設備の安全条件が未確認であれば、営業再開を見送ることが考えられる。</p>
+<p><strong>プロジェクトを予定どおり完了できたことは、営業再開してよいことの証明にはならない。</strong></p>
+<p>また、営業再開しないと決めたとしても、調査記録や運営能力の改善が無意味になるわけではない。</p>
+<p>判断の根拠と責任を残すことも、組織の重要な仕事である。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">プロジェクトの完了とサービスの運用開始は同義ではないことを意識すれば、改善の優先順位も考えやすくなりそうです！</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">はい。目指す成果と安全上の条件を分けて、判断の根拠を残しましょう。</p></div></div></div>
+<h3>理解度チェック</h3><p><strong>問題：</strong>「ITILとPRINCE2の違いとは？再建プロジェクトから運用へ」を実務に応用する際、もっとも適切な考え方はどれでしょうか。</p>
+<ol><li>新しい技術を導入したら、担当者による確認は不要になる。</li><li>プロジェクトの完了とサービスの運用開始は同義ではないことを踏まえ、実際の成果とリスクを確認する。</li><li>システムの稼働状況だけ見れば、利用者の体験は考えなくてよい。</li></ol>
+<p><strong>正解：2。</strong>ITILはデジタル製品・サービスのマネジメントを改善するための枠組みです。重要な判断では担当者と専門家の責任を明確にし、必要に応じて適切な安全基準や法令にも従います。</p>
+<h2>まとめ</h2><ul><li>プロジェクトの完了とサービスの運用開始は同義ではない。</li><li>「ITILとPRINCE2の補完関係」を、運営での判断に結びつける。</li><li>「ITIL・DevOps・PRINCE2・専門的安全管理を統合する」を、運営での判断に結びつける。</li><li>「既習の知識を新しい技術へ適用する」を、運営での判断に結びつける。</li><li>結果を確かめて、次の改善につなぐ。</li></ul>
+<p>馬木まきが学んだのは、技術の導入そのものを目的にしないことです。誰に何を届けたいのか、どんな責任と条件があるのかを考え続けることが、サービスを支えます。</p>
+<p>次回は<strong>「ITIL 5の重要ポイント総復習！恐竜パークから学ぶ7つの視点」</strong>を考えます。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>非公式の学習記事です。映画の権利者およびPeopleCertから公認・監修を受けていません。馬木まきと恐竜型AIの会話と再建演習は独自の架空設定です。</small></p></aside>
+</article>
