@@ -1,9 +1,9 @@
-<!-- 記事番号:59
-Bloggerタイトル:CSF・KPI・メトリクスの違いとは？成功の測り方
-検索向け説明文:成功の条件と測定値をつなぎ改善に役立つ指標を選ぶ。ITIL 5を物語でわかりやすく解説。
+<!-- 記事番号: 059
+Bloggerタイトル: CSF・KPI・メトリクスの違いとは？成功の測り方
+検索向け説明文: 成功の条件と測定値をつなぎ改善に役立つ指標を選ぶ。ITIL 5を物語でわかりやすく解説。
 ラベル:ITIL 5,ITIL入門,サービスマネジメント
 元原稿:manuscript/11.md
-状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
+状態: 第二次構成・文章レビュー／専門校閲・画像制作・Blogger表示確認前
 共通CSS:blog/css/blogger-dialogue.css
 アイキャッチ画像1枚と本文挿絵2枚は後から作成する。未作成画像へのリンクなし。
 -->
@@ -43,19 +43,19 @@ Bloggerタイトル:CSF・KPI・メトリクスの違いとは？成功の測り
 <p>「事故が起こる確率が低いから」というだけで、法令や専門的な安全基準を満たさない状態を放置してよいわけではない。</p>
 <p>必要な安全要件は、通常のIT改善の費用対効果とは別に扱う。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">サービスデスクでは対応件数だけでなく、一次解決率や利用者の業務再開を確かめます。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">CSFは成功に重要な条件、メトリクスは測定値、KPIは重要な達成状況を測る指標です。 判断の根拠も記録しておきましょう。</p></div></div>
 </div>
 <h3>指標を増やす前に、成功の条件を言葉にする</h3><p>例えば「見学ツアーを安全に運営する」という目標だけでは、何を確認すれば達成と判断できるかが曖昧です。重要成功要因（CSF）として、適切な点検が行われていること、異常を速やかに関係者へ伝えられることなどを考えます。それぞれに対して、点検実施状況や報告の遅延などの測定値を検討します。</p><p>測定値が集めやすいという理由だけで目標を決めると、本当に改善したい問題を見失います。KPIは重要な成果や進捗を確かめる指標として選び、測定の方法、対象期間、担当者、数値を解釈する際の注意点も決めておきましょう。</p>
 <p>指標は集めるだけでは改善に役立ちません。誰がいつ確認し、どの結果なら次の対策を検討するかを決めておきます。測定対象や集計方法を変更した場合は、以前の数字と単純比較できないことにも注意しましょう。</p>
 <h3>KPIを使うときの注意点</h3><p>測定期間や対象が変わると、以前の数値とは単純に比較できません。指標の定義と集計方法も記録しておきましょう。</p>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>計測できる数字をすべてKPIにすれば、評価は十分？</p>
-<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>いいえ。目的と成功条件から重要な測定指標を選ぶ。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
+<p><strong>問題：</strong>CSFとKPIの関係として適切なのは？</p>
+<ol><li>計測できる数値はすべてKPIとする</li><li>成功に重要な条件を定め、達成状況を測る重要な指標を選ぶ</li><li>KPIを増やすこと自体を成功条件にする</li></ol>
 <p><strong>正解：2。</strong>CSFは成功に重要な条件、メトリクスは測定値、KPIは重要な達成状況を測る指標です。</p>
 <h2>まとめ</h2>
-<ul><li>いいえ。目的と成功条件から重要な測定指標を選ぶ。</li><li>CSFは成功に重要な条件、メトリクスは測定値、KPIは重要な達成状況を測る指標です。</li><li>サービスデスクでは対応件数だけでなく、一次解決率や利用者の業務再開を確かめます。</li></ul>
-<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
+<ul><li>目的と成功条件から重要な測定指標を選ぶ。</li><li>CSFは成功に重要な条件、メトリクスは測定値、KPIは重要な達成状況を測る指標です。</li><li>サービスデスクでは対応件数だけでなく、一次解決率や利用者の業務再開を確かめます。</li></ul>
+<p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>
 <p>次回は<strong>「先行指標と結果指標の違いとは？改善を続ける測定の基本」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>非公式の学習記事です。映画の権利者およびPeopleCertから公認・監修を受けていません。馬木まきと恐竜型AIの会話と再建演習は独自の架空設定です。</small></p></aside>
 </article>
