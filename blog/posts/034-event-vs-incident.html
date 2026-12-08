@@ -1,9 +1,9 @@
-<!-- 記事番号:34
-タイトル:イベントとインシデントの違いとは？ITILの障害対応入門
-SEO説明文:状態変化としてのイベントとサービス影響のあるインシデントを区別する。ITIL 5を恐竜パークの物語で解説。
+<!-- 記事番号: 034
+Bloggerタイトル: イベントとインシデントの違いとは？ITILの障害対応入門
+検索向け説明文: 状態変化としてのイベントとサービス影響のあるインシデントを区別する。ITIL 5を恐竜パークの物語で解説。
 ラベル:ITIL 5,ITIL入門,サービスマネジメント
 元原稿:manuscript/07.md
-状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
+状態: 第二次構成・文章レビュー／専門校閲・画像制作・Blogger表示確認前
 共通CSS:blog/css/blogger-dialogue.css
 画像:アイキャッチ1枚、本文挿絵2枚の制作・挿入を予定。未作成画像は埋め込まない。
 -->
@@ -58,16 +58,16 @@ SEO説明文:状態変化としてのイベントとサービス影響のある�
 <p>「車両が停止した」「監視情報が取得できない」「一部の電気柵が通電していない」など、確認した事実を記載し、その影響や原因の仮説は別の欄で扱う。</p>
 <p>これなら、後から新しい情報が見つかっても、どの時点で何を知っていたかを確認しやすい。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">監視通知の件数だけで障害数を評価せず、利用者に影響した事象を確認します。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">イベントは管理上意味のある状態変化で、インシデントは計画外のサービス中断や品質低下です。 判断の根拠も記録しておきましょう。</p></div></div>
 </div>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>正常な点検開始の通知も必ずインシデントとして扱う？</p>
-<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>いいえ。サービスへの計画外の影響があるかを区別する。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
-<p><strong>正解：2。</strong>イベントは管理上意味のある状態変化で、インシデントは計画外のサービス中断や品質低下です。</p>
+<p><strong>問題：</strong>予定どおり開始した点検の通知は、それだけで必ずインシデントになる？</p>
+<ol><li>いいえ。管理上意味のあるイベントでも、計画外の中断とは限らない</li><li>はい。すべてのイベントはインシデントである</li><li>はい。通知があればサービスは必ず停止している</li></ol>
+<p><strong>正解：1。</strong>イベントは管理上意味のある状態変化で、インシデントは計画外のサービス中断や品質低下です。</p>
 <h2>まとめ</h2>
-<ul><li>いいえ。サービスへの計画外の影響があるかを区別する。</li><li>イベントは管理上意味のある状態変化で、インシデントは計画外のサービス中断や品質低下です。</li><li>監視通知の件数だけで障害数を評価せず、利用者に影響した事象を確認します。</li></ul>
-<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
+<ul><li>サービスへの計画外の影響があるかを区別する。</li><li>イベントは管理上意味のある状態変化で、インシデントは計画外のサービス中断や品質低下です。</li><li>監視通知の件数だけで障害数を評価せず、利用者に影響した事象を確認します。</li></ul>
+<p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>
 <p>次回は<strong>「問題管理とは？インシデント管理との違いを解説」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>
 </article>
