@@ -1,0 +1,56 @@
+<!-- 記事番号:072
+Bloggerタイトル:サービス要求とインシデントの違いとは？ITIL 5で学ぶ受付と対応
+検索向け説明文:ITIL 5のサービス要求とインシデントの違いを、社内ヘルプデスクや恐竜パークの受付例で解説。通常の依頼と計画外の中断、緊急対応の分類方法を紹介します。
+ラベル:ITIL 5,ITIL入門,サービス要求管理,インシデント管理
+元原稿:manuscript/02.md 後半6節・07.md
+状態:新規初稿・技術校閲および画像制作前
+共通CSS:blog/css/blogger-dialogue.css
+アイキャッチ案:探検家姿の馬木まきがパークの受付で通常の依頼と緊急連絡を仕分けするオリジナルイラスト
+本文挿絵案:通常依頼と障害連絡の二つの受付経路を示す図と、受付状況を確認する場面
+-->
+<article class="itil5-series-article">
+<p><strong>「アカウントを発行してください」と「ログインできなくなりました」は、同じ問い合わせ窓口に届いても対応の目的が異なります。</strong> ITILでは、通常のサービス提供に含まれる依頼を扱うサービス要求と、計画外のサービス中断や品質低下を扱うインシデントを区別します。</p>
+<p>今回は、恐竜パークの受付に届いた三つの連絡を題材に、何をどう分類し、どんな流れで対応すればよいかを考えます。分類の目的は、受付票に正しい名前を付けるだけではありません。必要な相手へ速やかに情報を届けることです。</p>
+<h2>物語：受付に三つの連絡が届きました！</h2>
+<p>視察ツアーの開始を控え、馬木まきは来園者向けの問い合わせ窓口を試験運用していました。机の上には三枚の連絡票が置かれています。</p>
+<p>一枚目には「詳しい案内資料を追加で受け取りたい」。二枚目には「見学車両が動きません」。三枚目には「見学区域で危険な状況を見つけました」。まきは三枚とも同じ「サービス要求」の箱へ入れようとしました。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">全部お客様からのお願いですから、サービス要求として受け付ければいいですよね？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">通常の依頼と、予定外の中断や危険の報告は分ける必要があります。二枚目と三枚目では、優先すべき対応が異なります。</p></div></div><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">確かに、車両が動かない人に『資料を用意します』と言っても解決しません！</p></div></div></div>
+<p>まきは連絡票を見直しました。追加資料の希望は、標準メニューにあるなら通常の依頼として処理できます。しかし車両停止は、サービスが予定どおり利用できない事象です。危険の報告に至っては、受付票をきれいに整理する前に人命の保護や専門担当への連絡が必要かもしれません。</p>
+<p>なお、これらの受付票と運営手順は学習のための架空の設定です。映画のパークにITILのサービス要求管理が導入されていたという意味ではありません。</p>
+<!-- 本文挿絵1：3枚の受付票を分類する馬木まき -->
+<h2>ITILのサービス要求とは？</h2>
+<p><strong>サービス要求（Service Request）</strong>は、ユーザーまたは権限を持つ代理人が行う、通常のサービス提供の一部として事前に合意されたサービス活動を開始するための要求です。想定している提供内容と受付条件が明確なことが大切です。</p>
+<p>例えば社内ITなら、新しい社員向けのアカウント発行、標準ソフトウェアの利用申請、所定の資料の提供などがあります。サービス要求として提供するなら、申請できる人、承認が必要な条件、処理の担当、必要な情報を整理しておくと利用者が迷いにくくなります。</p>
+<p>パークでは「案内資料の追加提供」を通常メニューとして決めている場合、それを申し込むことはサービス要求として考えられます。一方、個別の危険な設備操作を依頼された場合、事前に合意された通常の提供内容でなければ、単なるサービス要求として処理すべきではありません。</p>
+<h2>ITILのインシデントとは？</h2>
+<p><strong>インシデント（Incident）</strong>は、サービスの計画外の中断または品質の低下などを指します。目的は、利用者への影響を把握し、できるだけ速やかに正常なサービス提供を回復することです。</p>
+<p>例えば「昨日まで使えていた社内ポータルにログインできない」「利用者の一部で通信が切断される」といった報告はインシデントの候補になります。現象が発生しているか、対象となるサービスは何か、誰がどの程度困っているかを確認します。</p>
+<p>原因が確定していなくても、影響の確認と必要な初動は進められます。根本原因を調べる活動は問題管理とも連携しますが、原因がわかるまで利用者の復旧を待つという意味ではありません。</p>
+<h2>表で比較：サービス要求・インシデント・緊急報告</h2>
+<div class="table-scroll"><table><thead><tr><th>利用者からの連絡</th><th>想定する扱い</th><th>対応の中心</th></tr></thead><tbody>
+<tr><td>標準の案内資料を追加してほしい</td><td>サービス要求</td><td>事前に定めた提供内容を実施</td></tr>
+<tr><td>通常の利用申請をしたい</td><td>サービス要求</td><td>必要な承認と情報を確認</td></tr>
+<tr><td>見学車両が突然停止した</td><td>インシデントの候補</td><td>影響把握とサービス回復</td></tr>
+<tr><td>通信が切れ、監視情報が更新されない</td><td>インシデントの候補</td><td>状態確認と必要な連絡</td></tr>
+<tr><td>見学区域で重大な危険を発見した</td><td>安全上の緊急報告</td><td>保護・避難・専門家への連絡を優先</td></tr>
+</tbody></table></div>
+<p>最後の行はITILの受付分類だけで完結しません。人命や危険設備に関わる場合には、専門的な安全管理や緊急時の手順を優先します。「サービス要求ではない」ことと「窓口が対応しなくてよい」ことは別です。</p>
+<!-- 本文挿絵2：通常の依頼と障害、緊急時の経路を示す図解 -->
+<h2>サービス要求とインシデントを混同するとどうなる？</h2>
+<p>通常のアカウント申請と、全社員がログインできない重大障害を同じ処理待ちの列に入れると、影響が大きい事象への対応が遅れるおそれがあります。逆に、よくある申請をすべてインシデントとして扱えば、運用記録から本当に起きた計画外の中断を把握しづらくなります。</p>
+<p>受付の時点では詳細がわからないこともあります。その場合は「何を望んでいるのか」「どのサービスが使えないのか」「いつから発生したか」「ほかの利用者にも影響しているか」を質問し、必要に応じて分類を見直せるようにします。</p>
+<p>分類の誤りを恐れて受付を止めるのではなく、不明な点を記録し、担当者が判断できるようにすることが重要です。受付後の連絡先や、対応状況を利用者へ知らせる方法も決めておきましょう。</p>
+<h2>実務例：社内ヘルプデスクの二つの受付</h2>
+<p>新入社員が「業務に必要なアプリを使いたい」と問い合わせたなら、標準の利用申請に案内できるか確認します。利用の権限、承認、提供条件を満たしていれば、サービス要求として処理を進めます。</p>
+<p>同じ人が「昨日使えていたアプリが突然動かなくなった」と連絡したら、計画外の中断が疑われます。利用者が一人だけなのか、部署全体なのか、ほかのサービスにも影響しているかを確認してインシデント対応につなぎます。</p>
+<p>受付内容は、別の担当チームへ引き継ぐこともあります。前の担当が何を調べたかを記録しておけば、利用者に何度も同じ説明を求めなくて済みます。よくある申請は提供の手順を改善し、繰り返す障害は問題管理へ情報を戻すことで、サービス全体を改善できます。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">窓口がひとつでも、相談の内容によって対応の流れを変えればいいんですね。</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">そのとおりです。大切なのは、必要な活動を正しい人へつなぎ、利用者が困っている状態を解消することです。</p></div></div></div>
+<h3>理解度チェック</h3>
+<p><strong>問題：</strong>社内チャットシステムを利用中の社員が「突然ログインできなくなった」と連絡してきました。まず考えるべきことはどれでしょうか。</p>
+<ol><li>通常の新規アカウント発行申請として処理する。</li><li>サービスへの計画外の影響を確認し、インシデント対応が必要か判断する。</li><li>原因を確定するまで受付記録を作らない。</li></ol>
+<p><strong>正解：2。</strong>利用できていたサービスが突然使えなくなったため、サービス中断の可能性を調べます。原因が未確定でも必要な初動は行えます。</p>
+<h2>まとめ：利用者の言葉だけで分類を決めない</h2>
+<ul><li>サービス要求は、通常の提供内容として事前に合意した活動を求めるもの。</li><li>インシデントは、サービスの計画外の中断や品質低下を扱うもの。</li><li>緊急の安全上の報告は、必要な専門的対応を優先する。</li><li>分類のためではなく、適切な対応を必要な人へ届けるために受付を設計する。</li></ul>
+<p>次回は、パーク再建の成果をまとめて確認する最終演習です。AIや自動化、変更、役割分担を一緒に考えます。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/help-and-support/faq-itil" target="_blank" rel="noopener noreferrer">PeopleCert：ITIL（Version 5）と管理プラクティスの説明</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話・パークの受付設計は架空です。映画の権利者・PeopleCertの公認・監修は受けていません。</small></p></aside>
+</article>
