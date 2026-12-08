@@ -1,0 +1,63 @@
+<!-- 記事番号:018
+Bloggerタイトル:ITIL 5の4つの側面とは？サービスを全体で捉える
+SEO説明文:組織と人材、パートナーとサプライヤー、情報とテクノロジー、バリューストリームとプロセスを一緒に見る。映画の物語で学ぶITIL 5入門。
+ラベル:ITIL 5,ITIL入門,サービスマネジメント
+元原稿:manuscript/04.md
+状態:編集用初稿・個別校閲前／Blogger未投稿
+共通CSS:blog/css/blogger-dialogue.css
+アイキャッチ:探検家風の馬木まきを使った「ITIL 5の4つの側面とは？サービスを全体で捉える」のオリジナルイラスト
+挿絵:物語1枚・概念図1枚を後から追加。未作成画像のURLは入れない。
+-->
+<article class="itil5-series-article">
+<p><strong>ITIL 5の4つの側面とは？サービスを全体で捉える</strong> ITIL 5（ITIL Version 5）を理解するには、用語を暗記するだけでなく、何のためにその考え方を使うのかを知ることが大切です。この記事では、恐竜パークの出来事と日常のIT運用を結びつけながら、組織と人材、パートナーとサプライヤー、情報とテクノロジー、バリューストリームとプロセスを一緒に見ることを考えます。</p>
+<p>映画の出来事と、馬木まきが運営担当として行う架空の改善演習を分けて紹介します。前回の記事を読んでいなくても大丈夫です。</p>
+<h2>物語：恐竜パークの運営を考えてみよう</h2>
+<p>制御室と飼育区域、さらに島の外の協力組織まで視野を広げます。</p>
+<p>ジュラシック・パークのビジターセンターには、見学ツアーの進行と施設の状態を把握する制御室がある。</p>
+<p>島を訪れた専門家たちが恐竜を見学している間、制御室のモニターには車両の位置や設備の情報が映し出されている。そこには、パークの創設者ジョン・ハモンド、チーフエンジニアのレイ・アーノルド、コンピューターシステムを担当するデニス・ネドリーらがいる。</p>
+<p>三人が同じ部屋にいるからといって、同じ仕事をしているわけではない。</p>
+<p>ハモンドは、自分が作り上げたパークを人々に体験してもらいたいと考えている。視察が順調に進むか、恐竜を見た参加者がどう反応するかに強い関心を持つ。</p>
+<p>アーノルドは、制御室から設備やツアーを見守る技術者だ。目の前の状況を確かめ、システムを実際に運用する役割がある。</p>
+<p>ネドリーは、パークのコンピューターシステムに関わるプログラマーである。設備を動かす仕組みを理解し、ソフトウェアを扱う立場にいる。</p>
+<p>創設者が「こうしたい」と考えていても、技術者がすぐに実現できるとは限らない。画面が正常に見えても、それだけで来園者の安全が十分に確保されているとも限らない。さらに、プログラムを変更できる人がいても、すべての施設の運営判断まで一人で行えるとは限らない。</p>
+<p>制御室にはさまざまな情報が集まっている。しかし、<strong>情報を集めることと、それを使って関係者が適切に判断・行動できることは別</strong>なのである。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">「ITIL 5の4つの側面とは？サービスを全体で捉える」というテーマ、どう考えればいいでしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">組織と人材、パートナーとサプライヤー、情報とテクノロジー、バリューストリームとプロセスを一緒に見ることが大切です。今の状況を整理しましょう。</p></div></div></div>
+<!-- 本文挿絵1：ITIL 5の4つの側面とは？サービスを全体で捉えるに関するオリジナルの恐竜パーク場面 -->
+<h2>ITIL 5の考え方を解説</h2>
+<p>組織と人材、パートナーとサプライヤー、情報とテクノロジー、バリューストリームとプロセスを一緒に見ることは、利用者に価値を届けるための判断につながります。まず対象となる活動と責任を確認し、関連する概念を整理します。</p>
+<h3>ITIL 5が示す「4つの側面」とは</h3><p>第3章では、サービスを作り、運用し、提供し、サポートするまでの八つのライフサイクル活動を学んだ。</p>
+<p>しかし、活動の流れを整理するだけでは十分ではない。</p>
+<p>たとえば、見学車両を監視するシステムを導入するとき、必要なソフトウェアが完成していても、運用担当者が操作できなければ使えない。監視機器が動いていても、異常時の連絡先が決まっていなければ対応が遅れる。外部の通信事業者に依存していても、その影響や契約条件を考えていなければ問題が起こり得る。</p>
+<p>このような見落としを防ぐため、ITIL 5では<strong>プロダクトおよびサービスマネジメントの4つの側面（Four Dimensions of Product and Service Management）</strong>を用いる。</p>
+<p>4つの側面は、次のとおりである。</p>
+<div class="table-scroll"><table><thead><tr><th>側面</th><th>英語</th><th>主な関心事</th></tr></thead><tbody><tr><td>組織と人材</td><td>Organizations and People</td><td>役割、組織構造、スキル、文化、協働</td></tr><tr><td>パートナーとサプライヤー</td><td>Partners and Suppliers</td><td>外部組織との関係、契約、調達、依存</td></tr><tr><td>情報とテクノロジー</td><td>Information and Technology</td><td>データ、情報、ソフトウェア、機器、技術</td></tr><tr><td>バリューストリームとプロセス</td><td>Value Streams and Processes</td><td>価値を生む仕事の流れ、手順、連携</td></tr></tbody></table></div>
+<p>この四つは、独立した部署の名前ではない。<strong>一つのサービスを異なる方向から見直すための視点</strong>である。</p>
+<p>例えば「見学車両を安全に運行する」という課題なら、誰が判断するかは組織と人材、通信事業者との関係はパートナーとサプライヤー、監視システムは情報とテクノロジー、異常を検知してから対応するまでの流れはバリューストリームとプロセスに関係する。</p>
+<p>重要なのは、どれか一つだけを整えるのではなく、四つをつなげることだ。</p>
+<h3>全体的な視点（Holistic Approach）が必要な理由</h3>
+<p>ITIL 5が重視する<strong>全体的な視点</strong>とは、一部分の最適化だけで満足せず、製品・サービスを取り巻く要素や相互の影響を考えることである。</p>
+<p>例えば、監視画面に警告機能を追加すれば技術面は改善するかもしれない。しかし、その警告を読む担当者の教育がなく、対応する部署がわからず、手順も存在しなければ、期待した効果は得られない。</p>
+<p>反対に、優秀な担当者がそろっていても、必要なデータが取得できなければ適切な判断は難しい。</p>
+<p>4つの側面は「一つを完成させれば次へ進む」という順序ではなく、<strong>設計時・運用時・改善時のいずれにも同時に関わる</strong>。</p>
+<h3>四つの側面を一緒に見る</h3><p>通信障害一つでも、技術の故障だけでなく、担当者の技能、外部事業者との連絡、復旧までの業務の流れが関わる。<strong>四つの側面のどれか一つを直せば十分とは限らない。</strong></p>
+<!-- 本文挿絵2：ITIL 5の4つの側面とは？サービスを全体で捉えるの要点を示すオリジナル図解 -->
+<h2>実際の仕事ではどう使う？</h2>
+<p>社内VPNのトラブル一つを取っても、専門家の役割、外部委託、情報の質、問い合わせの流れが関係します。設備だけ直しても利用者の困りごとが残ることがあります。</p>
+<p>目標が不明確なら、最初に利用者が何を実現したいかを尋ねます。問題が発生しているなら、確認できた事実、影響を受ける範囲、担当者、必要な対応を区別します。改善後にどんな変化が起きたかを測れるようにしておくと、次の活動に学びをつなげられます。</p>
+<h3>馬木まきの実践演習：馬木まき、運営会議の議題を変える</h3><p><strong>【本書独自の演習】</strong> ここからは、馬木まきがパークの開園準備を見直す。</p>
+<p>ある日、まきは「見学ツアーの安全な運営」をテーマに、制御室、現場、設備、安全、来園者対応の担当者が参加する会議を計画した。</p>
+<p>最初は、制御室にいる担当者だけで話し合えば十分だと思っていた。しかし、AIに相談するうちに、システムだけを見ていても、動物の危険性や来園者の行動、悪天候の影響まで把握できないと気づいた。</p>
+<p>そこで、会議で確認する項目を4つの側面に分けた。</p>
+<div class="table-scroll"><table><thead><tr><th>側面</th><th>まきが確認すること</th><th>参加を求める役割</th></tr></thead><tbody><tr><td>組織と人材</td><td>判断権限、教育、交代・引継ぎ</td><td>運営責任者、現場・安全担当</td></tr><tr><td>パートナーとサプライヤー</td><td>保守契約、外部連絡、代替支援</td><td>調達担当、外部連絡担当</td></tr><tr><td>情報とテクノロジー</td><td>監視画面、データの鮮度、通信の代替</td><td>システム・設備担当</td></tr><tr><td>バリューストリームとプロセス</td><td>中止から帰還・連絡までの流れ</td><td>すべての関係部門</td></tr></tbody></table></div>
+<p>四つの欄を埋めるだけでも、議論が「コンピューターに問題はないか」から「利用者に必要な価値と安全をどう確保するか」へ広がる。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">組織と人材、パートナーとサプライヤー、情報とテクノロジー、バリューストリームとプロセスを一緒に見ることを意識して、運営を見直してみます！</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">いいですね。状況に応じて関係者と確認し、より安全で役立つサービスにつなげましょう。</p></div></div></div>
+<h3>理解度チェック</h3>
+<p><strong>問題：</strong>「ITIL 5の4つの側面とは？サービスを全体で捉える」を実際のサービス運営に生かすとき、最も適切な考え方はどれでしょうか。</p>
+<ol><li>設備が動いていれば、利用者への影響を確認する必要はない。</li><li>組織と人材、パートナーとサプライヤー、情報とテクノロジー、バリューストリームとプロセスを一緒に見ることを踏まえて、関係者と状況を確認する。</li><li>決めた手順は状況に関係なく絶対に変えない。</li></ol>
+<p><strong>答え：2。</strong>ITILの考え方は、目的と現状に合わせて適用するものです。重大な安全上の問題がある場合は、別途、専門的な基準や責任体制に従う必要があります。</p>
+<h2>まとめ</h2>
+<ul><li>組織と人材、パートナーとサプライヤー、情報とテクノロジー、バリューストリームとプロセスを一緒に見る。</li><li>「ITIL 5が示す「4つの側面」とは」の意味を、具体的な判断に結びつける。</li><li>「四つの側面を一緒に見る」の意味を、具体的な判断に結びつける。</li><li>利用者の成果と運営の条件を合わせて確認する。</li></ul>
+<p>馬木まきの経験からわかるように、設備の動作だけではサービスの成功を判断できません。現場の情報を集め、各活動の関係と責任を明らかにして改善へつなげましょう。</p>
+<p>次回は「組織と人材の側面とは？役割・責任・文化を考える」を扱います。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』を学習題材とした非公式記事です。馬木まきとAIの会話・改善演習は架空です。権利者・PeopleCertによる公認や監修は受けていません。</small></p></aside>
+</article>
