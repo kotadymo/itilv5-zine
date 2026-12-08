@@ -1,0 +1,63 @@
+<!-- 記事番号:28
+Bloggerタイトル:シンプルにする・最適化する・自動化するとは？ITILの原則
+検索向け説明文:手順を整え目的を確認してから最適化し、適切な部分を自動化する。恐竜パークの物語でITIL 5を解説。
+ラベル:ITIL 5,ITIL入門,サービスマネジメント
+元原稿:manuscript/05.md
+状態:初稿・個別校閲前／Blogger未投稿
+共通CSS:blog/css/blogger-dialogue.css
+画像:探検家風の馬木まきのアイキャッチ1枚と挿絵2枚を後から制作。未作成画像のURLなし。
+-->
+<article class="itil5-series-article">
+<p><strong>シンプルにする・最適化する・自動化するとは？ITILの原則</strong> ITIL 5（ITIL Version 5）を、恐竜パークの物語を通して学びましょう。このテーマで重要なのは、手順を整え目的を確認してから最適化し、適切な部分を自動化することです。仕組みが動くことだけでなく、利用者にどのような価値を届けるかという視点から考えます。</p>
+<p>映画の出来事と、馬木まきが運営担当として行う架空の改善演習を区別し、実際の職場にも使える知識として整理します。</p>
+<h2>物語：馬木まきがパークの運営を見直す</h2><p>安全だという説明だけでは、開園してよいと判断できません。</p><p>物語の冒頭、ジュラシック・パークでは一頭のヴェロキラプトルを搬入する作業が行われている。</p>
+<p>頑丈な輸送用の檻が運び込まれ、作業員たちが慎重に持ち場につく。周囲を警戒しているのは、恐竜の管理や警備に関わるロバート・マルドゥーンだ。</p>
+<p>作業は決して穏やかなものではない。檻の中にいるラプトルは危険な動物であり、人が近づくこと自体が大きなリスクを伴う。</p>
+<p>そして、搬入の途中で事故が起こる。</p>
+<p>檻に関わる作業をしていた一人の作業員が、ラプトルに襲われるのだ。マルドゥーンらは必死に対応するが、作業員は命を落とす。</p>
+<p>この事故は、パークが一般の来園者を迎える前に起こった。</p>
+<p>島にあるのは、恐竜を展示するための壮大な施設だ。しかし、そこで働く人を守ることさえ難しい状況が、すでに生じていたのである。</p>
+<p>事故の知らせを受け、計画への出資者側は安全性を懸念する。投資家の代理人である弁護士ドナルド・ジェナーロは、専門家たちによる現地視察を進めることになる。</p>
+<p>ここで考えたいのは、事故を起こした誰か一人の能力だけではない。</p>
+<p>事故を知った後、パークを運営する組織は何を調べ、何を判断する必要があったのだろうか。事故の直接の原因だけでなく、類似する作業の危険や、施設全体の運営に及ぼす影響も確認しなければならないはずだ。</p>
+<p>作業員の事故は、決して単なる「システムのエラー」ではない。人命に関わる重大な安全上の出来事である。</p>
+<p>それでも、パークの運営を続けてよいかという問いは、施設を作り、サービスを提供しようとする組織全体に向けられている。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">「シンプルにする・最適化する・自動化するとは？ITILの原則」について考えたいです。パークでは何を確認すべきでしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">手順を整え目的を確認してから最適化し、適切な部分を自動化することを基本に、現状とリスクを整理しましょう。</p></div></div></div>
+<!-- 挿絵1：シンプルにする・最適化する・自動化するとは？ITILの原則をパーク運営の場面で説明するオリジナルイラスト -->
+<h2>ITIL 5の考え方を解説</h2><p>手順を整え目的を確認してから最適化し、適切な部分を自動化するという考え方を、元の書籍で扱った概念と結びつけて説明します。</p><h3>シンプルにし、実践的にする：長い書類より、使える判断基準</h3><p><strong>「シンプルにし、実践的にする」（Keep it simple and practical）</strong>は、価値につながらない複雑さを減らし、必要なことをわかりやすく実行できるようにする原則である。</p>
+<p>ガバナンスを整えようとして、承認者を増やし、何十枚もの確認表を作ることもできる。しかし、緊急時に現場が必要な情報を見つけられなければ、その仕組みは機能しない。</p>
+<p>例えば、開園可否を判断する際に、必要な根拠を整理した一覧を用意し、重大な未解決事項が一目でわかるようにすることは有効だろう。</p>
+<p>ただし、<strong>シンプルにすることは、安全に必要な検証や承認を省くことではない</strong>。むしろ、重要な条件が埋もれないように、判断と記録の仕組みを整理することを意味する。</p>
+<p>「誰が判断するかわからない」という問題に、さらに別の確認書類を追加するだけでは解決しない。必要なのは、判断者と条件を明確にし、現場で実際に使える形にすることである。</p>
+<h3>最適化し、自動化する：自動なら安心、とは限らない</h3><p><strong>「最適化し、自動化する」（Optimize and automate）</strong>は、現在の活動を見直して改善し、そのうえで適切な技術を使って自動化する原則である。</p>
+<p>ここで重要なのは、<strong>「自動化する前に、何を最適化すべきか確認する」</strong>という順序だ。</p>
+<p>たとえば、間違った警告条件を持つ監視システムを、そのまま自動実行するようにしても、誤った警告が大量に出るだけかもしれない。</p>
+<p>状況に応じた判断が必要な作業を、単純なルールだけで自動化すれば、例外が起きたときに危険な判断をするおそれもある。</p>
+<p>見学ツアーの運営で自動化を検討するなら、次の点を確認したい。</p>
+<ul><li>自動化する業務の目的は何か。</li><li>元の作業や判断手順は適切か。</li><li>自動化の対象と、人が判断すべき対象は分けられているか。</li><li>異常時に誰が状況を確認し、必要な対応を取るか。</li><li>誤った動作や通信停止に対して、どのような検証・対策が必要か。</li></ul>
+<p>ITILは、自動化すれば事故が起きなくなると約束する枠組みではない。特に危険を伴う設備制御では、専門的な安全設計・試験・承認が必要である。</p>
+<p>映画のパークには自動運転の見学車両や制御システムが登場する。それらは、技術による効率化の可能性と、技術だけに判断を委ねることの難しさを考える題材になる。</p>
+<p>自動化そのものの運用設計は、次の第6章で詳しく扱う。</p>
+<!-- 挿絵2：シンプルにする・最適化する・自動化するとは？ITILの原則の概念を表す独自の図解 -->
+<h2>実際の仕事ではどう使う？</h2><p>新しい社内システムを正式稼働させる際も、責任者の自信だけで決めず、試験結果、リスク、利用者への影響を確認します。中止すべき条件と判断経路をあらかじめ決めておくことも重要です。</p>
+<p>実際に適用する際は、まず目的と利用者の期待を言葉にします。次に、現時点で確認できた事実とまだ確認できていない事項を分け、誰が対応し、何をもって完了とするかを決めます。さらに、改善後に同じ問題が起きていないかを測ることも忘れないでください。</p>
+<h3>【本書独自の演習】馬木まき、開園判断に必要な条件を整理する</h3><p><strong>【本書独自の演習】</strong> ここからは、馬木まきがパークの開園準備を見直す演習である。</p>
+<p>映画の冒頭で起こったラプトル搬入時の事故を、運営組織がどう受け止めるべきだったかという問いから始める。</p>
+<p>まず、まきは「開園を認めてよいか」を判断するための<strong>Go／No-Go判断表</strong>を作ることにした。</p>
+<p><strong>Go</strong>は所定の条件を満たして次の段階へ進める判断、<strong>No-Go</strong>は条件を満たさないため進めない判断である。</p>
+<p>この表は運営判断の設計例であり、法令に基づく開園審査や専門的な安全評価の代わりにはならない。</p>
+<h3>開園判定の確認表（学習用）</h3>
+<div class="table-scroll"><table><thead><tr><th>確認項目</th><th>必要な根拠・確認</th><th>条件を満たさない場合</th></tr></thead><tbody><tr><td>重大事故への対応</td><td>原因調査、是正、再評価、必要な承認</td><td>No-Go</td></tr><tr><td>危険区域・設備の安全</td><td>専門基準に基づく評価と検証記録</td><td>No-Go</td></tr><tr><td>緊急連絡・避難</td><td>実施できる手順と訓練・確認結果</td><td>No-Go</td></tr><tr><td>監視・運用体制</td><td>担当、交代、引継ぎ、代替手段の確認</td><td>未確認なら判定保留</td></tr><tr><td>来園者への提供内容</td><td>範囲、案内、中止条件などの確認</td><td>改善・再判定</td></tr><tr><td>未解決事項の管理</td><td>影響、責任者、期限、再評価条件の記録</td><td>重大事項ならNo-Go</td></tr></tbody></table></div>
+<p>この表で最も大切なのは、重大な安全上の未解決事項を、売上や来園者の期待と相殺しないことである。</p>
+<p>また、「不明」は「合格」と同じではない。重大な事項について必要な証拠がない場合は、進めてよいと判断するのではなく、確認を行ってから再評価する必要がある。</p>
+<h3>実際に映画の時点へ当てはめるなら</h3>
+<p>ラプトル搬入時の死亡事故が発生したという事実がある以上、少なくとも作業の危険性と再発防止策を確認する必要がある。</p>
+<p>ただし、映画の情報だけで、安全に関する全ての是正や審査がどこまで実施されていたかを確定することはできない。</p>
+<p>そのため、「この表に照らすと映画の開園審査は正式に不合格だった」と断定はできない。<strong>本書の演習では、重大事故の評価が未了なら、進行を認めず再確認する</strong>という判断基準を設ける。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">手順を整え目的を確認してから最適化し、適切な部分を自動化することを運営チェックに加えます！</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">重要な確認事項を共有し、必要に応じて担当者や手順を見直しましょう。</p></div></div></div>
+<h3>理解度チェック</h3><p><strong>問題：</strong>「シンプルにする・最適化する・自動化するとは？ITILの原則」について、適切な判断はどれですか。</p>
+<ol><li>新しい仕組みを導入すれば、リスクを確認する必要はない。</li><li>手順を整え目的を確認してから最適化し、適切な部分を自動化することを意識して判断する。</li><li>都合の悪い情報は報告せず、よい数値だけを集める。</li></ol><p><strong>正解：2。</strong>ITILの考え方は、目的、現状、責任、価値を結びつけて運営を改善するために利用します。安全上の義務は専門的な基準に従う必要があります。</p>
+<h2>まとめ</h2><ul><li>手順を整え目的を確認してから最適化し、適切な部分を自動化する。</li><li>シンプルにし、実践的にする：長い書類より、使える判断基準の意味と、判断へのつなげ方を整理する。</li><li>最適化し、自動化する：自動なら安心、とは限らないの意味と、判断へのつなげ方を整理する。</li><li>関係者の責任や利用者への影響を確認する。</li></ul>
+<p>馬木まきの学びは、すべての現場に同じ手順を押し付けることではありません。サービスの特徴に合わせて考え、必要な関係者と確認し続けることが、継続的な改善につながります。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>『ジュラシック・パーク』を題材とした非公式の学習記事です。馬木まきとAI、改善演習は架空の設定であり、公認・監修は受けていません。</small></p></aside>
+</article>
