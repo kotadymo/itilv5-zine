@@ -1,0 +1,67 @@
+<!-- 記事番号:019
+Bloggerタイトル:組織と人材の側面とは？役割・責任・文化を考える
+SEO説明文:専門性と意思決定、職場の文化を含めて運営を設計する。映画の物語で学ぶITIL 5入門。
+ラベル:ITIL 5,ITIL入門,サービスマネジメント
+元原稿:manuscript/04.md
+状態:編集用初稿・個別校閲前／Blogger未投稿
+共通CSS:blog/css/blogger-dialogue.css
+アイキャッチ:探検家風の馬木まきを使った「組織と人材の側面とは？役割・責任・文化を考える」のオリジナルイラスト
+挿絵:物語1枚・概念図1枚を後から追加。未作成画像のURLは入れない。
+-->
+<article class="itil5-series-article">
+<p><strong>組織と人材の側面とは？役割・責任・文化を考える</strong> ITIL 5（ITIL Version 5）を理解するには、用語を暗記するだけでなく、何のためにその考え方を使うのかを知ることが大切です。この記事では、恐竜パークの出来事と日常のIT運用を結びつけながら、専門性と意思決定、職場の文化を含めて運営を設計することを考えます。</p>
+<p>映画の出来事と、馬木まきが運営担当として行う架空の改善演習を分けて紹介します。前回の記事を読んでいなくても大丈夫です。</p>
+<h2>物語：恐竜パークの運営を考えてみよう</h2>
+<p>制御室と飼育区域、さらに島の外の協力組織まで視野を広げます。</p>
+<p>パークを安全に運営するうえで、見落としてはいけない人物がいる。ロバート・マルドゥーンだ。</p>
+<p>マルドゥーンは恐竜の管理や警備に関わり、とりわけヴェロキラプトルの危険性を理解している。パークの人々が恐竜を見せることに夢中になる一方、マルドゥーンは彼らがどれほど危険な存在になり得るかを強く警戒している。</p>
+<p>恐竜がどんな行動を取るか、どのような危険が生まれるかは、コンピューターの画面だけで判断できない。</p>
+<p>たとえば、電気柵の状態が表示されていても、それが恐竜の行動を踏まえて十分な防護になっているかは、別の専門知識を必要とする。システムを開発した担当者が、動物の生態や警備のすべてを知っているとは限らないからだ。</p>
+<p>逆に、マルドゥーンが恐竜の危険性を詳しく知っていても、制御室のソフトウェアや通信の構成を一人ですべて管理できるわけではない。</p>
+<p>互いに異なる知識を持つ人たちが、必要な情報を伝え合い、判断をつなぐことが求められる。</p>
+<p>問題は、誰が優秀かどうかだけではない。<strong>大切な知識が、必要なときに必要な相手へ届く仕組みがあるかどうか</strong>である。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">「組織と人材の側面とは？役割・責任・文化を考える」というテーマ、どう考えればいいでしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">専門性と意思決定、職場の文化を含めて運営を設計することが大切です。今の状況を整理しましょう。</p></div></div></div>
+<!-- 本文挿絵1：組織と人材の側面とは？役割・責任・文化を考えるに関するオリジナルの恐竜パーク場面 -->
+<h2>ITIL 5の考え方を解説</h2>
+<p>専門性と意思決定、職場の文化を含めて運営を設計することは、利用者に価値を届けるための判断につながります。まず対象となる活動と責任を確認し、関連する概念を整理します。</p>
+<h3>組織と人材：仕事を知る人と、判断する人は同じとは限らない</h3><p><strong>組織と人材（Organizations and People）</strong>の側面では、組織構造、役割、責任、権限、スキル、働き方、組織文化などを考える。</p>
+<p>優秀な技術者がいることは大切だが、個人の能力にすべて依存する状態は危うい。担当者が不在のときに何もできない、情報を共有できない、異なる部署の意見が意思決定に反映されない、といった問題が生まれるためである。</p>
+<h3>ハモンド、アーノルド、ネドリー、マルドゥーンをどう見るか</h3>
+<p>映画の人物を、役割を考える手がかりとして整理しよう。</p>
+<div class="table-scroll"><table><thead><tr><th>人物</th><th>映画で確認できる立場</th><th>運営を考えるときの論点</th></tr></thead><tbody><tr><td>ハモンド</td><td>パークの創設者</td><td>経営上の判断と現場の情報をどうつなぐか</td></tr><tr><td>アーノルド</td><td>チーフエンジニア</td><td>運行・システム状態をどう監視するか</td></tr><tr><td>ネドリー</td><td>コンピューターシステムの担当者</td><td>開発・保守の知識をどう組織に残すか</td></tr><tr><td>マルドゥーン</td><td>恐竜の管理・警備の担当者</td><td>動物の危険性を運用判断へどう反映するか</td></tr></tbody></table></div>
+<p>この表は、各人物の役割を理解するためのものである。「ハモンドがすべての安全判断を正式に承認する」「アーノルドだけがすべてのシステムの運用責任を負う」といった詳細な責任規程が映画で確認できるわけではない。</p>
+<p>ここから考えたいのは、<strong>責任・権限・専門知識は一致するとは限らない</strong>という点だ。</p>
+<p>恐竜の危険性を知っている人、機器の状態を理解している人、サービスの中止を判断する権限を持つ人、利用者へ説明する人は、別の立場かもしれない。それなら、誰の情報を集めて、誰が最終判断をするのかを、事前に明確にする必要がある。</p>
+<h3>人を増やすだけでは解決しない</h3>
+<p>組織と人材の側面には、単に担当者の人数を数える以上の意味がある。</p>
+<ul><li>それぞれの役割が明確になっているか。</li><li>担当者が自分の権限と限界を理解しているか。</li><li>引継ぎや教育を通して、知識を共有できているか。</li><li>懸念を伝えた人が、立場にかかわらず適切に扱われるか。</li><li>不在や交代があっても仕事を継続できるか。</li><li>部門を越えた調整や意思決定が行えるか。</li></ul>
+<p>例えば「システムのことは特定の一人にしかわからない」という状態では、その人が出勤している間は効率的に見えるかもしれない。しかし、不在時や緊急時には大きな弱点となる。</p>
+<p>それを改善するには、文書化、教育、権限の適切な設計、引継ぎ、複数人による確認など、<strong>人と組織の両面での対策</strong>を考える必要がある。</p>
+<h3>職場の文化も重要である</h3>
+<p>危険があると感じた担当者が、経営側へ意見を言いづらい組織だったらどうなるだろうか。</p>
+<p>専門家の懸念が十分に共有されず、問題が小さいうちに対処する機会を逃すかもしれない。形式上の会議があっても、参加者が率直に情報を伝えられなければ意味がない。</p>
+<p>ITILの組織と人材は、指揮命令系統だけでなく、信頼関係、協働、学習、知識共有といった側面も含めて考える必要がある。</p>
+<p>パークでは、技術担当者だけで安全な運営を実現できるわけではない。動物の専門家、現場スタッフ、運営責任者が情報を持ち寄ることが不可欠なのだ。</p>
+<!-- 本文挿絵2：組織と人材の側面とは？役割・責任・文化を考えるの要点を示すオリジナル図解 -->
+<h2>実際の仕事ではどう使う？</h2>
+<p>社内VPNのトラブル一つを取っても、専門家の役割、外部委託、情報の質、問い合わせの流れが関係します。設備だけ直しても利用者の困りごとが残ることがあります。</p>
+<p>目標が不明確なら、最初に利用者が何を実現したいかを尋ねます。問題が発生しているなら、確認できた事実、影響を受ける範囲、担当者、必要な対応を区別します。改善後にどんな変化が起きたかを測れるようにしておくと、次の活動に学びをつなげられます。</p>
+<h3>馬木まきの実践演習：【発展学習】RACIで役割分担を見えるようにする</h3><p>まきは、誰にどの仕事を依頼すればよいか迷わないよう、RACI表を試作した。</p>
+<p><strong>RACI</strong>は、業務への関与の仕方を四つに整理する方法である。</p>
+<ul><li><strong>R（Responsible）：</strong> 実際に作業を行う担当者。</li><li><strong>A（Accountable）：</strong> 最終的な結果・判断に対して説明責任を負う責任者。</li><li><strong>C（Consulted）：</strong> 判断や実施にあたり相談を受ける人。</li><li><strong>I（Informed）：</strong> 決定や対応の情報を共有される人。</li></ul>
+<p>RACIは<strong>ITIL 5の4つの側面そのものではなく、役割分担を具体化するための実務的な手法</strong>である。表では、各行の最終責任を一つの役割に明確化する例とした。</p>
+<h3>悪天候時の見学ツアー対応（設計例）</h3>
+<div class="table-scroll"><table><thead><tr><th>活動</th><th>運営責任者</th><th>制御室担当</th><th>現場・安全担当</th><th>案内担当</th></tr></thead><tbody><tr><td>気象・運行情報を集める</td><td>I</td><td>R/A</td><td>C</td><td>I</td></tr><tr><td>専門的な安全評価を行う</td><td>I</td><td>C</td><td>R/A</td><td>I</td></tr><tr><td>ツアーの中止を判断する</td><td>A</td><td>C</td><td>R</td><td>I</td></tr><tr><td>参加者へ決定を伝える</td><td>A</td><td>C</td><td>C</td><td>R</td></tr><tr><td>帰還・移動の状況を確認する</td><td>A</td><td>C</td><td>R</td><td>R</td></tr><tr><td>対応を振り返り改善する</td><td>A</td><td>R</td><td>C</td><td>C</td></tr></tbody></table></div>
+<p>また、複数人が作業を担う場合でも、どの時点で誰が最終責任を負うのかを明確にする必要がある。上表はあくまで議論の出発点で、実際の安全上の権限は法令・専門基準・組織規程に従って設計しなければならない。</p>
+<p><strong>特に緊急時には、必要な安全措置を取るための現場権限を不当に遅らせないこと</strong>が重要である。通常の承認手順と緊急停止・避難の権限の関係を事前に定める必要がある。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">専門性と意思決定、職場の文化を含めて運営を設計することを意識して、運営を見直してみます！</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">いいですね。状況に応じて関係者と確認し、より安全で役立つサービスにつなげましょう。</p></div></div></div>
+<h3>理解度チェック</h3>
+<p><strong>問題：</strong>「組織と人材の側面とは？役割・責任・文化を考える」を実際のサービス運営に生かすとき、最も適切な考え方はどれでしょうか。</p>
+<ol><li>設備が動いていれば、利用者への影響を確認する必要はない。</li><li>専門性と意思決定、職場の文化を含めて運営を設計することを踏まえて、関係者と状況を確認する。</li><li>決めた手順は状況に関係なく絶対に変えない。</li></ol>
+<p><strong>答え：2。</strong>ITILの考え方は、目的と現状に合わせて適用するものです。重大な安全上の問題がある場合は、別途、専門的な基準や責任体制に従う必要があります。</p>
+<h2>まとめ</h2>
+<ul><li>専門性と意思決定、職場の文化を含めて運営を設計する。</li><li>「組織と人材：仕事を知る人と、判断する人は同じとは限らない」の意味を、具体的な判断に結びつける。</li><li>利用者の成果と運営の条件を合わせて確認する。</li></ul>
+<p>馬木まきの経験からわかるように、設備の動作だけではサービスの成功を判断できません。現場の情報を集め、各活動の関係と責任を明らかにして改善へつなげましょう。</p>
+<p>次回は「パートナーとサプライヤーの違いとは？ITILの外部連携」を扱います。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』を学習題材とした非公式記事です。馬木まきとAIの会話・改善演習は架空です。権利者・PeopleCertによる公認や監修は受けていません。</small></p></aside>
+</article>
