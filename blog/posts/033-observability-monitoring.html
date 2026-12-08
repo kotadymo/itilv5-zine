@@ -1,9 +1,9 @@
-<!-- 記事番号:33
-タイトル:オブザーバビリティとは？監視・ログ・メトリクスの違い
-SEO説明文:外部から観測できる情報を使い内部の状態を理解する。ITIL 5を恐竜パークの物語で解説。
+<!-- 記事番号: 033
+Bloggerタイトル: オブザーバビリティとは？監視・ログ・メトリクスの違い
+検索向け説明文: 外部から観測できる情報を使い内部の状態を理解する。ITIL 5を恐竜パークの物語で解説。
 ラベル:ITIL 5,ITIL入門,サービスマネジメント
 元原稿:manuscript/06.md
-状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
+状態: 第二次構成・文章レビュー／専門校閲・画像制作・Blogger表示確認前
 共通CSS:blog/css/blogger-dialogue.css
 画像:アイキャッチ1枚、本文挿絵2枚の制作・挿入を予定。未作成画像は埋め込まない。
 -->
@@ -48,17 +48,17 @@ SEO説明文:外部から観測できる情報を使い内部の状態を理解�
 <p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
 <h3>【本書独自の演習】馬木まき、画面の緑色だけでは安心しない</h3>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">API障害ではエラー率のメトリクス、ログ、リクエストの経路を使って原因を調べます。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">メトリクス・ログ・トレースなどを組み合わせて、内部の状態を理解します。 判断の根拠も記録しておきましょう。</p></div></div>
 </div>
 <h3>監視とオブザーバビリティを使い分ける例</h3><p>通常の監視は、あらかじめ決めた状態や条件を確認することが中心です。例えば、車両が停止した、電源が落ちた、通信が途切れたといった事象を検知します。一方、オブザーバビリティでは、観測できる情報を手掛かりに、内部で何が起きているのかを理解しようとします。障害の原因が事前に想定したとおりとは限らないためです。</p><p>実務でよく使われる情報には、時間とともに変化する数値を表すメトリクス、発生した処理や出来事の記録であるログ、処理が複数の機能を通る経路を追うトレースがあります。それぞれを単独で集めるより、どの利用者影響を調べたいのかを明確にして組み合わせると役立ちます。</p><p>データの欠損にも注意が必要です。通信が途切れたために新しい数値が届かないのに、画面には最後の正常値だけが残っている場合があります。「異常が報告されていない」ことと「異常が存在しない」ことを区別しましょう。</p>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>直近のデータがないとき、異常が存在しないと判断してよい？</p>
-<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>いいえ。データ欠損の可能性を確認し、観測情報を組み合わせて調べる。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
-<p><strong>正解：2。</strong>メトリクス・ログ・トレースなどを組み合わせて、内部の状態を理解します。</p>
+<p><strong>問題：</strong>予期しない障害の内部状態を調べるために役立つ情報の組合せは？</p>
+<ol><li>利用者数と契約金額だけ</li><li>最後の正常表示だけ</li><li>メトリクス、ログ、トレース</li></ol>
+<p><strong>正解：3。</strong>メトリクス・ログ・トレースなどを組み合わせて、内部の状態を理解します。</p>
 <h2>まとめ</h2>
-<ul><li>いいえ。データ欠損の可能性を確認し、観測情報を組み合わせて調べる。</li><li>メトリクス・ログ・トレースなどを組み合わせて、内部の状態を理解します。</li><li>API障害ではエラー率のメトリクス、ログ、リクエストの経路を使って原因を調べます。</li></ul>
-<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
+<ul><li>データ欠損の可能性を確認し、観測情報を組み合わせて調べる。</li><li>メトリクス・ログ・トレースなどを組み合わせて、内部の状態を理解します。</li><li>API障害ではエラー率のメトリクス、ログ、リクエストの経路を使って原因を調べます。</li></ul>
+<p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>
 <p>次回は<strong>「イベントとインシデントの違いとは？ITILの障害対応入門」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>
 </article>
