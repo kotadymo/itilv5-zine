@@ -1,0 +1,60 @@
+<!-- 記事番号:071
+Bloggerタイトル:ITIL 5のサービス関係とは？基本・協力・協働の3つの違いを解説
+検索向け説明文:ITIL 5のサービス関係を基本関係・協力関係・協働関係の3種類で比較。恐竜パークと社内システムの具体例を使って、提供者と利用者の関わり方を解説します。
+ラベル:ITIL 5,ITIL入門,サービス関係,価値共創
+元原稿:manuscript/02.md 後半4節
+状態:新規初稿・技術校閲および画像制作前
+共通CSS:blog/css/blogger-dialogue.css
+アイキャッチ制作案:既存デザインの探検家風の馬木まきがパークのサービス受付で3種類の関係を案内するオリジナルイラスト
+本文挿絵案:基本・協力・協働の関わり方を表す概念図と、まきが視察計画を相談する場面
+-->
+<article class="itil5-series-article">
+<p><strong>ITIL 5では、サービスを提供する側と利用する側の関係を、基本関係・協力関係・協働関係という3種類で考えます。</strong> どれも価値を届けるための関係ですが、情報の共有や共同作業の深さが異なります。</p>
+<p>「どの関係が優れているか」を選ぶことが目的ではありません。標準化されたサービスを効率よく使いたいのか、一緒に改善したいのか、それとも共通目標の実現へ深く関わるのか。利用者と提供者の目的に合わせて判断することが大切です。</p>
+<h2>物語：同じ見学ツアーなのに、話し合う内容が違う？</h2>
+<p>開園前の視察に向け、運営担当の馬木まきは三つの案内依頼を受け取りました。ひとつは一般の来園者が利用する標準ツアーについて。もうひとつは専門家向けの見学内容を調整する相談。最後は、将来のパーク運営のあり方を共同で検討したいという提案でした。</p>
+<p>すべて「恐竜を見学するためのサービス」に関する相談ですが、必要な説明や打ち合わせの回数は同じではありません。まきは、全員に同じ案内書を送ろうとして手を止めました。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">どれもツアーを使う人ですよね。標準の説明を渡して終わりにしちゃいけませんか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">標準のツアーなら、それで十分な場合もあります。でも特別な目的がある視察や、共同で改善を進める相手とは、必要な関係が異なります。</p></div></div><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">たしかに、共同で安全な運営方法を考えるなら、案内だけでは足りませんね。</p></div></div></div>
+<p>まきは三つのカードを机に並べました。「標準ツアー」「個別調整する視察」「継続的な共同検討」。ただし、これらはサービス関係を学ぶための架空の例です。映画にITILに沿った三種類の契約が明示されているわけではありません。</p>
+<!-- 本文挿絵1：3種類のサービス関係を整理する馬木まき -->
+<h2>サービス関係（Service Relationship）とは？</h2>
+<p>サービス関係とは、サービス提供者とサービス消費者の間で成立する関係です。提供者がサービスを届け、消費者が利用するだけでなく、期待の確認、情報のやり取り、関係の管理なども含めて考えます。</p>
+<p>ITIL 5では、関係の深さや共有するものの違いを考えるために、<strong>基本関係（Basic）・協力関係（Cooperative）・協働関係（Collaborative／Partnership）</strong>を区別します。これは組織の規模で決まるものではなく、相手と何を実現したいかによって変わります。</p>
+<h3>1. 基本関係：標準化されたサービスを利用する</h3>
+<p>基本関係では、提供者が用意した標準的なサービスを、消費者が合意した条件で利用することが中心です。パークの例なら、決まったコースと時刻の見学ツアーを申し込む関係が近いでしょう。乗車条件や問い合わせ方法を確認する必要はありますが、サービスの設計を毎回共同で行うわけではありません。</p>
+<p>身近なITの例には、標準の機能やサポートをそのまま利用するサービスがあります。基本関係は「質が低い関係」ではありません。要望が共通で、あらかじめ決まった提供内容が目的を十分満たすなら、過剰な会議や調整を増やさないことが合理的です。</p>
+<h3>2. 協力関係：情報を交換し、成果へ向けて調整する</h3>
+<p>協力関係では、提供者と消費者が情報をやり取りし、必要に応じて提供内容や使い方を調整します。例えば専門家の視察で観察目的を共有し、案内の方法や質問の窓口を調整する場面です。</p>
+<p>ITでは、企業が利用するシステムを業務に合わせて設定する場合などが考えられます。提供者だけで必要な条件を決められないため、利用側も業務上の要求や現状を伝えます。合意した変更は運用へ反映し、結果を確かめます。</p>
+<p>ただし、双方が協力したからといって、安全上の責任や契約上の義務が自動的に移るわけではありません。担当範囲と承認権限を別途明確にする必要があります。</p>
+<h3>3. 協働関係：共通目標を持ち、継続的に価値を作る</h3>
+<p>協働関係（パートナーシップ）では、共通の目標に向けて関係者がより密接に連携します。単発の問い合わせに答えるだけでなく、新しい体験や運営方法を共同で考え、継続的に改善する関係です。</p>
+<p>恐竜パークの学習用例では、運営組織と外部の専門家が、見学サービスのあり方やデジタル監視の改善を長期的に検討する関係が考えられます。実際の映画で、そのような正式なパートナーシップが成立したと断定するものではありません。</p>
+<p>協働は成果につながる可能性がある一方、情報の共有範囲や意思決定の手続きも重要になります。すべてのサービスでこの形を選べばよいわけではありません。</p>
+<h2>表で比較：基本・協力・協働の違い</h2>
+<div class="table-scroll"><table><thead><tr><th scope="col">関係</th><th scope="col">主な特徴</th><th scope="col">パークの例（架空）</th></tr></thead><tbody>
+<tr><td>基本関係</td><td>標準的なサービスを定められた条件で利用</td><td>通常の見学ツアー</td></tr>
+<tr><td>協力関係</td><td>情報交換と提供内容の調整</td><td>目的に応じた専門家向け視察</td></tr>
+<tr><td>協働関係</td><td>共通目標へ向けた継続的な共同活動</td><td>運営改善の共同検討</td></tr>
+</tbody></table></div>
+<p>重要なのは、基本→協力→協働と必ず順番に進む必要はないという点です。標準サービスを安定して提供することにも価値があります。関係を深めることが目的化していないか、費用や手間に見合う成果があるかも確かめましょう。</p>
+<!-- 本文挿絵2：基本・協力・協働の関係図 -->
+<h2>実務例：社内システムと外部ベンダー</h2>
+<p>会社の社内チャットサービスを考えます。標準契約で必要な機能を使うだけなら、基本関係で足りる場合があります。一方、認証方式やデータの保管条件を相談して設定を変える場合には、利用部門と提供事業者の協力が必要です。</p>
+<p>さらに、組織全体のコミュニケーション改革を共同で計画し、新しい仕組みを継続的に設計する場合には、協働に近い関係が考えられます。それぞれの関係で、どの情報を共有するか、誰が最終判断をするかを確認します。</p>
+<p>例えばログイン障害が起きた場合、基本関係でも適切な問い合わせと障害対応は必要です。協働関係だからといって、すべての変更を自動的に許可してよいわけでもありません。関係の種類と、個別の安全・セキュリティ上のルールは分けて考えます。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">お客様と話す機会が多ければ、それだけよい関係なんだと思っていました。</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">回数より、必要な成果が得られる関わり方かどうかが大切です。サービスの目的に合わせて選びましょう。</p></div></div></div>
+<h3>理解度チェック</h3>
+<p><strong>問題：</strong>あらかじめ用意された標準的な見学サービスを、その条件に従って利用します。この関係を説明するものとして最も適切なのはどれでしょうか。</p>
+<ol><li>基本関係</li><li>協働関係でなければサービスは利用できない</li><li>サービス関係は存在しない</li></ol>
+<p><strong>正解：1。</strong>標準化されたサービスを利用する関係は基本関係の例です。関係の種類に優劣を付けるのではなく、目的に適した形を選びます。</p>
+<h2>まとめ：どの程度、一緒に取り組むべきか</h2>
+<ul>
+<li>基本関係は、標準的なサービスを効率よく利用する形。</li>
+<li>協力関係は、必要な情報を交換しながら運営上の調整を行う形。</li>
+<li>協働関係は、共通目標へ向けて継続的に価値を作る形。</li>
+<li>関係の深さそのものより、期待する成果と責任分担が重要。</li>
+</ul>
+<p>次回は、利用者から届く連絡をどのように分類するかを考えます。<strong>サービス要求とインシデントの違い</strong>を学びましょう。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154/" target="_blank" rel="noopener noreferrer">PeopleCert：ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。映画の権利者・PeopleCertによる公認・監修はありません。馬木まきとAIの会話、サービス関係の具体例は学習用の架空設定です。</small></p></aside>
+</article>
