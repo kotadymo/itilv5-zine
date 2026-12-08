@@ -1,0 +1,55 @@
+<!-- 記事番号:39
+タイトル:重大インシデントとは？初動対応と優先順位の決め方
+SEO説明文:大きなサービス影響が生じたときは原因確定より先に保護と連絡を進める。ITIL 5を恐竜パークの物語で解説。
+ラベル:ITIL 5,ITIL入門,サービスマネジメント
+元原稿:manuscript/08.md
+状態:編集初稿・個別校閲前／Blogger未投稿
+共通CSS:blog/css/blogger-dialogue.css
+画像:アイキャッチ1枚、本文挿絵2枚の制作・挿入を予定。未作成画像は埋め込まない。
+-->
+<article class="itil5-series-article">
+<p><strong>重大インシデントとは？初動対応と優先順位の決め方</strong> ITIL 5（ITIL Version 5）の考え方を、映画『ジュラシック・パーク』と馬木まきの運営演習を通じて学びます。今回のポイントは、大きなサービス影響が生じたときは原因確定より先に保護と連絡を進めることです。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
+<h2>物語：恐竜パークで何が起こった？</h2><p>暴風雨と施設の停止が重なる島では、来園者の安否と運営システムの復旧を切り分けて考える必要があります。</p><p>暴風雨の近づく島で、ネドリーの妨害により保安・電気設備の一部と見学車両が停止した。制御室ではアーノルドが復旧を試みるが、乗客には原因も復旧の見通しも伝わっていない。</p>
+<p>グラント、マルコム、レックス、ティムたちを乗せた車両は、ティラノサウルスの区域近くで立ち往生する。雨の向こうに見える電気柵は、すでに通電していない。<strong>乗り物の停止が、人の安全を脅かす事態へ変わろうとしていた。</strong></p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">今回の「重大インシデントとは？初動対応と優先順位の決め方」について、どんな点を確認すればいいですか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">大きなサービス影響が生じたときは原因確定より先に保護と連絡を進めることを意識しましょう。状況と関係者の役割を確認するのが出発点です。</p></div></div></div>
+<!-- 本文挿絵1：重大インシデントとは？初動対応と優先順位の決め方の学習場面。探検家風の馬木まきを描く -->
+<h2>ITIL 5の考え方を解説</h2><p>大きなサービス影響が生じたときは原因確定より先に保護と連絡を進めるというポイントを踏まえ、言葉の定義と関連する概念を確認します。</p>
+<h3>インシデントから重大インシデントへ</h3>
+<p>第7章では、イベント、インシデント、問題、エラー、既知のエラーの違いを学んだ。</p>
+<p><strong>インシデント（Incident）</strong>とは、サービスの計画外の中断、またはサービス品質の低下である。</p>
+<p>パークで無人見学車両が突然停止すれば、見学ツアーの運行サービスが中断したことになる。</p>
+<p>しかし、ティラノサウルスが脱走し、負傷者や行方のわからない人がいる状況では、普通のサービス中断と同じ扱いでは不十分だ。</p>
+<p>そこで、<strong>重大インシデント（Major Incident）</strong>という概念が役立つ。</p>
+<p>ITIL 5では、重大インシデントを、<strong>事業への重大な影響があり、直ちに調整された解決が必要なインシデント</strong>として説明している。</p>
+<p>通常のインシデントと違い、重大インシデントでは、複数のチームや責任者による緊急の連携が必要になることがある。</p>
+<div class="table-scroll"><table><thead><tr><th>観点</th><th>一般のインシデント</th><th>重大インシデント</th></tr></thead><tbody><tr><td>主な意味</td><td>計画外の中断・品質低下</td><td>事業に重大な影響があり、即時の調整が必要なインシデント</td></tr><tr><td>影響範囲</td><td>事象により異なる</td><td>重大な業務影響を伴う</td></tr><tr><td>対応の仕方</td><td>定めた手順で対応</td><td>関係者を緊急に連携させる必要がある</td></tr><tr><td>パークでの例</td><td>一部の案内機能の停止</td><td>複数設備の停止が危険な状態と重なる</td></tr></tbody></table></div>
+<p>「重大」という文字があるからといって、単に利用者の人数が多い事象だけを指すわけではない。</p>
+<p>事業への影響、緊急性、必要な連携などを踏まえる必要がある。</p>
+<p>映画では車両・電気柵が停止し、ティラノサウルスの脱走によって人命に深刻な影響が生じている。そのため、<strong>重大なインシデントを考える題材には適している</strong>。</p>
+<p>ただし、映画の運営組織にITILの重大インシデント管理が正式に存在したと判断できるわけではない。</p>
+<h3>重大インシデントの判断は「原因の確定」を待つのか</h3>
+<p>重大な影響がすでに出ている場合、根本原因を完全に解明するまで、必要な連絡や緊急対応を止めてはいけない。</p>
+<p>例えば、乗客が危険な場所に取り残されていることが確認できれば、誰が安全を評価し、どの緊急対応を行うかを速やかに判断する必要がある。</p>
+<p>原因調査は重要だが、<strong>現に起きている危険への対応と、原因分析は並行して進める</strong>ことができる。</p>
+<p>特に人命の保護や危険設備の扱いは、ITサービスの復旧目標ではなく、適用される安全基準と専門的な緊急手順を優先する。</p>
+<h3>人命を先に守る</h3>
+<p>第1章の「価値」や第5章のガバナンスを緊急時に当てはめるなら、技術的な復旧を急ぐ前に、来園者とスタッフの安全を確保する必要がある。安全上の判断を単一の数値で代替してはならない。</p>
+<h3>救助と復旧の情報をつなぐ</h3>
+<p>第5章で学んだ協働と可視性は、緊急時には情報の受け渡しとして表れる。制御室が把握する設備の状態と、現場が把握する人の位置・安否を区別し、必要な担当者へ確実に伝える。送信しただけで確認済みとはしない。</p>
+<h3>緊急時の意思決定</h3>
+<p>第5章で扱ったガバナンスは、緊急時にも必要だ。誰が避難・中止を判断し、どの情報が届かなければ代替手順に切り替えるかを、平常時に定めておく。実際の救助や危険設備の操作は、専門的な判断と適用される規則に従う。</p>
+<!-- 本文挿絵2：重大インシデントとは？初動対応と優先順位の決め方を図解したオリジナル画像を追加 -->
+<h2>実際の仕事ではどう使う？</h2><p>災害対応では、復旧速度だけでなく、従業員と利用者の安全を優先します。限られた人員と通信手段の中で重要なサービスを守る計画が必要です。</p>
+<p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
+<h3>【本書独自の演習】馬木まき、最初の報告を整理する</h3><p><strong>【本書独自の演習】</strong> ここからは、馬木まきが緊急時の運営の仕組みを設計するとした場合の演習である。</p>
+<p>まきは、見学車両の停止と電気柵の異常について報告を受けたと想定する。</p>
+<p>最初から詳しい原因がわかっているわけではない。まず、確認済みの情報と未確認のことを整理する。</p>
+<div class="table-scroll"><table><thead><tr><th>項目</th><th>初期記録の例</th></tr></thead><tbody><tr><td>事象</td><td>見学車両が停止、一部の電気柵も停止</td></tr><tr><td>確認した影響</td><td>ツアーが中断している</td></tr><tr><td>重大な懸念</td><td>人が危険な区域の近くにいる可能性</td></tr><tr><td>未確認事項</td><td>乗客の所在・状態、設備の影響範囲</td></tr><tr><td>技術上の状態</td><td>システムの一部が復旧できていない</td></tr><tr><td>必要な連携</td><td>現場、安全、運営、システム担当</td></tr><tr><td>判断の扱い</td><td>人命の危険を優先して専門的な緊急対応へつなぐ</td></tr></tbody></table></div>
+<p>この時点で「設備を再起動すれば解決」と断定することはできない。</p>
+<p>そもそも、乗客の安否が確認できていないなら、技術面の復旧だけで十分とは言えない。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">大きなサービス影響が生じたときは原因確定より先に保護と連絡を進めることを、運用チェックに入れます。</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">はい。誰に影響するのかを確かめ、必要な情報を残して改善につなげてください。</p></div></div></div>
+<h3>理解度チェック</h3><p><strong>問題：</strong>重大インシデントとは？初動対応と優先順位の決め方について、正しい判断はどれでしょうか。</p><ol><li>担当者が経験豊富なら、影響の確認は不要である。</li><li>大きなサービス影響が生じたときは原因確定より先に保護と連絡を進めることを前提に、目的と影響を確認する。</li><li>異常があっても、記録を残さずに進める。</li></ol><p><strong>答え：2。</strong>ITILは状況と目標に沿った判断を支えるものです。人命や危険設備に関わる場面では専門的な安全基準と責任体制が別途必要です。</p>
+<h2>まとめ</h2><ul><li>大きなサービス影響が生じたときは原因確定より先に保護と連絡を進める。</li><li>「インシデントから重大インシデントへ」を、サービス運営の具体的な判断につなげる。</li><li>「人命を先に守る」を、サービス運営の具体的な判断につなげる。</li><li>「救助と復旧の情報をつなぐ」を、サービス運営の具体的な判断につなげる。</li><li>「緊急時の意思決定」を、サービス運営の具体的な判断につなげる。</li><li>利用者への影響と、情報の引継ぎを重視する。</li></ul>
+<p>馬木まきのパーク運営を通して見えてくるのは、技術の正しさだけでなく、どんな価値を誰に届けるのかという問いです。今日の学びを職場のシステムにも当てはめてみてください。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>
+</article>
