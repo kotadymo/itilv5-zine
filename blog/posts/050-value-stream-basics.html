@@ -3,19 +3,22 @@ Bloggerタイトル:バリューストリームとは？仕事を端から端ま
 検索向け説明文:作業の集合ではなく利用者への価値につながる全体の流れを捉える。ITIL 5を恐竜パークの物語でわかりやすく学べます。
 ラベル:ITIL 5,ITIL入門,サービスマネジメント
 元原稿:manuscript/10.md
-状態:編集初稿・個別校閲前／Blogger未投稿
+状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
 共通CSS:blog/css/blogger-dialogue.css
 アイキャッチ1枚と本文挿絵2枚は後から制作。未作成画像URLは使わない。
 -->
 <article class="itil5-series-article">
-<p><strong>バリューストリームとは？仕事を端から端まで見るITIL入門</strong> ITIL 5（ITIL Version 5）の基本を、恐竜テーマパークの出来事から学びます。今回のテーマでは、作業の集合ではなく利用者への価値につながる全体の流れを捉えることが重要です。技術だけでなくサービス利用者や運営の条件も考えましょう。</p>
+<p><strong>今回のテーマは「バリューストリームとは？仕事を端から端まで見るITIL入門」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p>
 <p>馬木まきと恐竜型AIによる会話は、映画を題材にした架空の演習です。実際の業務でも応用できる考え方を、物語から段階的に整理します。</p>
-<h2>物語：恐竜パークで考えてみよう</h2><p>別々に動く人々が、情報をどのように共有しているかを見ていきます。</p><p>ネドリーによる設備停止、アーノルドの再起動、エリーの復電を経ても、島の危険は終わっていない。グラントは子どもたちを守ってビジターセンターへ向かい、ハモンドたちは連絡と救援の手段を探している。</p>
+<h2>物語：恐竜パークで考えてみよう</h2><p>制御室からの連絡が現場へ届くまでに何度も担当者が変わり、情報が欠けていました。まきは仕事全体の流れを描きます。</p><p>ネドリーによる設備停止、アーノルドの再起動、エリーの復電を経ても、島の危険は終わっていない。グラントは子どもたちを守ってビジターセンターへ向かい、ハモンドたちは連絡と救援の手段を探している。</p>
 <p>アーノルドが戻らない理由、現場の人々の所在、どの機能が使えるかは、誰にも一度に把握できない。<strong>電力の復帰、扉や電話の機能回復、救援の要請は、別々の担当者が担う仕事</strong>である。</p>
 <p>誰から誰へ情報が渡れば、次の行動が可能になるのか。第10章では、離れた場所にいる人々の仕事を、救援という成果へつながる一つの流れとして見る。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">「バリューストリームとは？仕事を端から端まで見るITIL入門」を考えると、どこまで確認すればよいのでしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">作業の集合ではなく利用者への価値につながる全体の流れを捉えることが判断の鍵になります。まず関係する人と活動を確かめましょう。</p></div></div></div>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">みんな仕事をしているのに、どうして対応が遅れるんですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">バリューストリームでは一人ひとりの作業ではなく、利用者に価値が届くまでの流れを見ます。</p></div></div>
+</div>
 <!-- 本文挿絵1：バリューストリームとは？仕事を端から端まで見るITIL入門と馬木まきのオリジナル場面 -->
-<h2>ITIL 5の考え方を解説</h2><p>作業の集合ではなく利用者への価値につながる全体の流れを捉えることを理解するため、関連する専門用語と具体的な活動を見ていきます。</p>
+<h2>ITIL 5の考え方を解説</h2><p>特に大切なのは、<strong>「作業の集合ではなく利用者への価値につながる全体の流れを捉える」</strong>という視点です。記事のテーマに関係する概念を整理し、パークの状況で確かめていきましょう。</p>
 <h3>バリューストリームとは何か</h3><p>第3章では、製品・サービスのライフサイクルを八つの活動で考えた。</p>
 <p>Discover、Design、Acquire、Build、Transition、Operate、Deliver、Supportである。</p>
 <p>第4章では、人、パートナー、情報・技術、仕事の流れを全体として考えた。</p>
@@ -34,7 +37,7 @@ Bloggerタイトル:バリューストリームとは？仕事を端から端ま
 <p><strong>「担当者が働いている」ことと「仕事が価値へ流れている」ことは、同じではない。</strong></p>
 <h3>ライフサイクルとバリューストリームの関係</h3><p>第3章のライフサイクルは製品・サービスを管理する活動の全体像、第5章のバリューチェーンは価値を生み出す活動の枠組みを示す。<strong>バリューストリーム</strong>は、その活動を特定の需要から成果までどう組み合わせるかを示す仕事の流れである。</p>
 <!-- 本文挿絵2：バリューストリームとは？仕事を端から端まで見るITIL入門の概念図 -->
-<h2>実際の仕事ではどう使う？</h2><p>ヘルプデスクで依頼がたらい回しになる場合、部署ごとの作業だけでなく、依頼受付から解決までの流れを見ます。手戻りや待ち時間を減らすには、担当者間の情報の受け渡しが重要です。</p>
+<h2>実際の仕事ではどう使う？</h2><p>PCの貸出では申請、承認、在庫、設定、利用者への引渡しまでをつないで測定します。</p>
 <p>改善する場合は、まず必要な成果を確認し、誰が次の作業をするのかを整理します。対応が完了したときの確認項目を先に決めておけば、途中で誤解が生まれにくくなります。状況が変わったときに見直せるよう、判断の根拠と引継ぎ事項も記録します。</p>
 <h3>【本書独自の演習】馬木まき、緊急時のバリューストリームを描く</h3><p><strong>【本書独自の演習】</strong> ここからは、馬木まきがパークの運営担当として、緊急時の連絡・救援手配の流れを改善する演習である。</p>
 <p>レックスによる端末操作と、グラントの救援要請を題材にする。</p>
@@ -44,12 +47,18 @@ Bloggerタイトル:バリューストリームとは？仕事を端から端ま
 <p>まきは、改善の対象を「電話を修理すること」にはしなかった。</p>
 <p>目指すのは、<strong>助けが必要な人の状況を把握し、適切な相手へ支援の要請を届け、対応へつなげること</strong>である。</p>
 <p>そのために必要な技術的な機能として、通信、情報の記録、担当者への通知、連絡先の確認などが考えられる。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">作業の集合ではなく利用者への価値につながる全体の流れを捉えることをパークの手順にも取り入れてみます。</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">そうですね。必要な関係者の意見を集め、現実の運用条件を満たせるか確かめましょう。</p></div></div></div>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">PCの貸出では申請、承認、在庫、設定、利用者への引渡しまでをつないで測定します。</p></div></div>
+</div>
 <h3>部署ではなく利用者の依頼を起点に見る</h3><p>バリューストリームを考えるときは、一つひとつの作業の忙しさよりも、依頼が始まってから利用者に成果が届くまでの経路を見ることが役立ちます。担当が変わるところで必要な情報が失われたり、同じ確認が何度も行われたりしていないかを確かめましょう。</p><p>たとえば新入社員がPCを使い始めるまでには、申請、承認、機器の準備、アカウント発行、利用者への案内などがつながっています。どの工程も予定どおりでも、その間に長い待ち時間があれば全体としては遅くなります。作業の流れをつないで見ることが改善の第一歩です。</p>
-<h3>理解度チェック</h3><p><strong>問題：</strong>「バリューストリームとは？仕事を端から端まで見るITIL入門」を職場で活用するとき、もっとも適切なのはどれですか。</p>
-<ol><li>作業を完了した担当者の判断だけで、利用者に影響がないと決める。</li><li>作業の集合ではなく利用者への価値につながる全体の流れを捉えることを踏まえて、必要な確認や連携を行う。</li><li>不明な事項は記録せず、改善後も結果を調べない。</li></ol><p><strong>正解：2。</strong>ITILは目的に沿ってサービス全体を捉えるための考え方です。安全性に関わる判断には、専門的な安全基準や責任体制が必要です。</p>
-<h2>まとめ</h2><ul><li>作業の集合ではなく利用者への価値につながる全体の流れを捉える。</li><li>「バリューストリームとは何か」の意味を、具体的な運営判断と結びつける。</li><li>「ライフサイクルとバリューストリームの関係」の意味を、具体的な運営判断と結びつける。</li><li>利用者の価値と現場の制約を両方確かめる。</li></ul>
-<p>馬木まきの演習を通して、どの活動が利用者の成果につながるのかを考えられます。仕事の全体像を見ながら、改善後の結果も確認していきましょう。</p>
-<p>次回は<strong>「コアとイネーブリングのバリューストリームとは？」</strong>です。</p>
+<h3>理解度チェック</h3>
+<p><strong>問題：</strong>担当部署ごとの作業時間が短ければ、全体の処理も必ず速い？</p>
+<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>いいえ。待ち時間や引継ぎを含む全体の流れで判断する。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
+<p><strong>正解：2。</strong>バリューストリームでは一人ひとりの作業ではなく、利用者に価値が届くまでの流れを見ます。 いいえ。待ち時間や引継ぎを含む全体の流れで判断する。</p>
+<h2>まとめ</h2>
+<ul><li>いいえ。待ち時間や引継ぎを含む全体の流れで判断する。</li><li>バリューストリームでは一人ひとりの作業ではなく、利用者に価値が届くまでの流れを見ます。</li><li>PCの貸出では申請、承認、在庫、設定、利用者への引渡しまでをつないで測定します。</li></ul>
+<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
+<p>次回は<strong>「コアとイネーブリングのバリューストリームとは？」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>『ジュラシック・パーク』を題材とした非公式の学習記事です。馬木まきとAIによる会話および演習は架空設定です。権利者やPeopleCertによる公認・監修は受けていません。</small></p></aside>
 </article>
