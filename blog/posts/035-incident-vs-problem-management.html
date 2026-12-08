@@ -1,0 +1,51 @@
+<!-- 記事番号:35
+タイトル:問題管理とは？インシデント管理との違いを解説
+SEO説明文:サービス復旧と原因・潜在原因の管理は目的が異なる。ITIL 5を恐竜パークの物語で解説。
+ラベル:ITIL 5,ITIL入門,サービスマネジメント
+元原稿:manuscript/07.md
+状態:編集初稿・個別校閲前／Blogger未投稿
+共通CSS:blog/css/blogger-dialogue.css
+画像:アイキャッチ1枚、本文挿絵2枚の制作・挿入を予定。未作成画像は埋め込まない。
+-->
+<article class="itil5-series-article">
+<p><strong>問題管理とは？インシデント管理との違いを解説</strong> ITIL 5（ITIL Version 5）の考え方を、映画『ジュラシック・パーク』と馬木まきの運営演習を通じて学びます。今回のポイントは、サービス復旧と原因・潜在原因の管理は目的が異なることです。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
+<h2>物語：恐竜パークで何が起こった？</h2><p>ネドリーによるシステム停止は、ひとつの操作がさまざまな設備の動作に影響することを考えさせます。</p><p>見学ツアーが進むころ、島には熱帯性の暴風雨が近づいていた。</p>
+<p>制御室では、ツアーの進行と天候の変化に気を配っている。そんな中、ネドリーはハモンドとアーノルドに、プログラムのコンパイル作業を行うため、しばらく一部のシステムが不安定になる可能性があると説明する。</p>
+<p>技術者が予定した作業のようにも聞こえる話だ。しかし、映画を見ている観客は、それが彼の本当の目的ではないと知っている。</p>
+<p>ネドリーは、一部の警備機能や電気系統を意図的に停止させる。そして、胚が保管された場所へ向かい、用意していた缶に胚を入れて盗み出す。</p>
+<p>ここで注意したいことがある。</p>
+<p><strong>ネドリーの最初の操作によって、島のあらゆる設備が一度に停止したわけではない。</strong></p>
+<p>警備機能や電気柵などの一部は影響を受けるが、ラプトル収容施設の柵については、当初まだ通電していることが制御室で確認される。</p>
+<p>その後、システム全体の停止や再起動が検討されるのは、別の段階の出来事である。最初の妨害と、のちの全面的な停止を同じ一回の操作として描いてしまうと、事故の経緯がわからなくなる。</p>
+<p>また、ネドリーの「コンパイル」という説明を、正規の変更承認やメンテナンスの通知と同一視してはいけない。映画では、不正な行動を隠すための口実として使われている。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">今回の「問題管理とは？インシデント管理との違いを解説」について、どんな点を確認すればいいですか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">サービス復旧と原因・潜在原因の管理は目的が異なることを意識しましょう。状況と関係者の役割を確認するのが出発点です。</p></div></div></div>
+<!-- 本文挿絵1：問題管理とは？インシデント管理との違いを解説の学習場面。探検家風の馬木まきを描く -->
+<h2>ITIL 5の考え方を解説</h2><p>サービス復旧と原因・潜在原因の管理は目的が異なるというポイントを踏まえ、言葉の定義と関連する概念を確認します。</p>
+<h3>問題：原因または潜在的原因を考える</h3>
+<p><strong>問題（Problem）</strong>は、一つまたは複数のインシデントの<strong>原因、または潜在的原因</strong>を指す。</p>
+<p>「車両が止まった」という現象は、サービスへの影響を示すものだ。しかし、なぜ車両が止まったのか、同様のことが再び起こり得るのかは、別に調べる必要がある。</p>
+<p>例えば、ある監視システムが停止し、その復旧に特定の担当者しか知らない設定情報が必要だったとしよう。</p>
+<p>目の前のシステム停止に加えて、「重要な復旧情報が一人の担当者に集中している」という構造的な原因があるかもしれない。</p>
+<p>問題は、最初から完全な根本原因がわかっている状態だけを指すわけではない。</p>
+<p>ITILでは<strong>潜在的原因</strong>も問題に含まれるため、まだ実際のインシデントが起きていなくても、将来の原因となり得るものを管理することができる。</p>
+<h3>問題管理の目的</h3>
+<p><strong>問題管理プラクティス</strong>は、インシデントの実際の原因・潜在的原因を見つけ、回避策や既知のエラーを管理することによって、インシデントの発生可能性と影響を減らすことを目指す。</p>
+<p>インシデント管理が利用者への影響や復旧を重視するのに対し、問題管理では原因の分析と、再発・影響を減らすための改善を考える。</p>
+<p>この二つの仕事は対立するものではない。</p>
+<p>緊急時にサービスの影響を減らす活動を進めながら、別の担当者が原因について調査することもある。</p>
+<p>しかし、原因の仮説を「確定した事実」のように記録すると、誤った改善策へつながる。<strong>観測された事実、原因の仮説、確認できた原因を区別すること</strong>が大切である。</p>
+<!-- 本文挿絵2：問題管理とは？インシデント管理との違いを解説を図解したオリジナル画像を追加 -->
+<h2>実際の仕事ではどう使う？</h2><p>社内のサービス障害では、影響が出ている事実と原因の推測を分けて記録します。一時対応で利用者を支えながら、関連部署と原因調査や再発防止策を進めます。</p>
+<p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
+<h3>【本書独自の演習】インシデント票を作成する</h3><h3>見学ツアー停止のインシデント票（設計例）</h3>
+<div class="table-scroll"><table><thead><tr><th>項目</th><th>記載内容</th></tr></thead><tbody><tr><td>受付番号</td><td>INC-0007</td></tr><tr><td>対象サービス</td><td>見学ツアーの運行</td></tr><tr><td>確認した現象</td><td>車両が予定外に停止</td></tr><tr><td>利用者への影響</td><td>乗客が移動できない</td></tr><tr><td>関連する異常</td><td>一部の警備・電気設備が停止</td></tr><tr><td>安全上の対応</td><td>別途、専門的な緊急対応へ連絡</td></tr><tr><td>原因の状況</td><td>調査中</td></tr><tr><td>関係者</td><td>運営・システム・安全の担当</td></tr><tr><td>未確認事項</td><td>影響範囲、現場の状況、連絡の結果</td></tr><tr><td>更新記録</td><td>新しく確認された事実と判断を記載</td></tr></tbody></table></div>
+<p>映画を最後まで観た読者なら、ネドリーが不正に操作していたことを知っている。</p>
+<p>しかし、このチケットは、<strong>発生時点の運営側がわかっていることを記録する</strong>という想定である。</p>
+<p>したがって、原因が調査中なら、そのように記載する。後から判明した情報を最初から知っていたかのように書かない。</p>
+<p>また、危険区域や人身の安全を扱う場合は、このITチケットの優先順位だけで対応を決めず、専門の安全・緊急対応へつなげる。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">サービス復旧と原因・潜在原因の管理は目的が異なることを、運用チェックに入れます。</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">はい。誰に影響するのかを確かめ、必要な情報を残して改善につなげてください。</p></div></div></div>
+<h3>理解度チェック</h3><p><strong>問題：</strong>問題管理とは？インシデント管理との違いを解説について、正しい判断はどれでしょうか。</p><ol><li>担当者が経験豊富なら、影響の確認は不要である。</li><li>サービス復旧と原因・潜在原因の管理は目的が異なることを前提に、目的と影響を確認する。</li><li>異常があっても、記録を残さずに進める。</li></ol><p><strong>答え：2。</strong>ITILは状況と目標に沿った判断を支えるものです。人命や危険設備に関わる場面では専門的な安全基準と責任体制が別途必要です。</p>
+<h2>まとめ</h2><ul><li>サービス復旧と原因・潜在原因の管理は目的が異なる。</li><li>「問題：原因または潜在的原因を考える」を、サービス運営の具体的な判断につなげる。</li><li>利用者への影響と、情報の引継ぎを重視する。</li></ul>
+<p>馬木まきのパーク運営を通して見えてくるのは、技術の正しさだけでなく、どんな価値を誰に届けるのかという問いです。今日の学びを職場のシステムにも当てはめてみてください。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>
+</article>
