@@ -1,135 +1,71 @@
-<!-- 記事番号:70
+<!-- 記事番号:070
 Bloggerタイトル:ITIL 5を実務で使うには？馬木まきの改善チェックリスト
-検索向け説明文:小さな改善を実行し担当者が安心して運用できる状態を作る。ITIL 5を物語でわかりやすく解説。
-ラベル:ITIL 5,ITIL入門,サービスマネジメント
-元原稿:manuscript/99-epilogue.md
-状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
+検索向け説明文:ITIL 5を職場で活用するための10項目のチェックリスト。サービス価値、役割、現状、リスク、引継ぎ、改善指標を恐竜パークの物語と社内ITの例で解説。
+ラベル:ITIL 5,ITIL入門,実務,継続的改善
+元原稿:manuscript/11.md・12.mdの実践編を再編集
+状態:連載再編のため改稿、Blogger未投稿
 共通CSS:blog/css/blogger-dialogue.css
-アイキャッチ画像1枚と本文挿絵2枚は後から作成する。未作成画像へのリンクなし。
+アイキャッチ案:探検家風の馬木まきが運営改善チェックリストを持つオリジナルイラスト
+本文挿絵案:サービス改善の「現状→判断→実行→評価」の図
+画像本体は未制作
 -->
 <article class="itil5-series-article">
-<p><strong>今回のテーマは「ITIL 5を実務で使うには？馬木まきの改善チェックリスト」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p>
-<p>馬木まきの会話とパークの再建活動は本ブログ独自の架空設定です。映画の出来事と区別したうえで、身近なサービス運営の改善に応用します。</p>
-<h2>物語：馬木まきは定時に帰れる？</h2><p>定時の五分前、まきの画面に小さな通知が届きました。彼女は慌てて操作する代わりに、影響と担当者を確認します。</p><p>時計を見ると、退勤まであと五分だった。</p>
-<p>まきは今日の記録を整理し始めた。</p>
-<p>再建計画の目的は明確にした。AIに任せることと、人が判断することも分けた。テストを終えたソフトウェアを、いつ、誰が、どんな条件で利用できるようにするかも考えた。</p>
-<p>まだ完了していない事項は、担当と次の確認予定を記録してある。</p>
-<p>今日は、ここまで。</p>
-<p>そう思って椅子から立とうとした瞬間、新しい通知音が鳴った。</p>
-<p>「試験環境の監視データ取得に失敗しました」</p>
-<p>まきの肩が跳ねた。</p>
-<p>なんというタイミングだろう。</p>
-<p>ようやく仕事を終えられそうだったのに、またシステム障害が起きてしまった。</p>
-<p>まきは通知を詳しく調べた。</p>
-<p>対象は試験用のデータ取得機能。最新の情報が取得できなくなっている。</p>
-<p>今すぐ利用者の安全を脅かす本番サービスではない。しかし、更新されていないデータを使って試験を続ければ、評価を誤る可能性がある。</p>
-<p>まきは「正常」とは入力しなかった。</p>
-<p>代わりに、試験の状態を<strong>「未完了」</strong>と記録した。</p>
-<p>どのデータが、いつから更新されていないのか。</p>
-<p>何を確認できていて、何が未確認なのか。</p>
-<p>試験を再開するには、何を確かめなければならないのか。</p>
-<p>必要な事項を整理し、試験環境を担当するチームへ渡した。担当者からは、内容を受け取ったという返事が届いた。</p>
-<p>重要な判断が必要なときの連絡先や、緊急対応を始める条件も、組織の運営ルールとして整えてある。</p>
-<p>まきが一人で夜通し監視を続けることを前提にはしていない。</p>
-<p>それでも、まきは少し気になった。</p>
-<p>「私が帰った後に、何か起きたらどうしよう？」</p>
-<p>青い恐竜のアイコンが、画面の隅で首をかしげた。</p>
-<p>もちろん、定時に帰ること自体がITILの公式な目標というわけではない。</p>
-<p>重大なインシデントへの対応や、緊急の判断が必要になる日もある。</p>
-<p>しかし、毎日誰かが無理をしなければ仕事が回らないなら、やり方を見直す必要があるのかもしれない。</p>
-<p>一人の担当者の善意や残業だけで、複雑なサービスの信頼性を支えてはいけない。</p>
-<p>情報を残し、責任と権限を明確にし、必要な仕事を次へ渡せるようにする。</p>
-<p>それも、サービスを運営するために大切な仕事だ。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">今度こそ、落ち着いて定時に帰れますか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">利用者の価値、責任、判断基準、運営の引継ぎが整っていれば、一人で抱え込まずに対応できます。</p></div></div>
-</div>
-<!-- 本文挿絵1：「ITIL 5を実務で使うには？馬木まきの改善チェックリスト」の物語場面。オリジナルキャラクター馬木まきを探検家風衣装で描く -->
-<h2>ITIL 5の考え方を解説</h2><p>特に大切なのは、<strong>「小さな改善を実行し担当者が安心して運用できる状態を作る」</strong>という視点です。記事のテーマに関係する概念を整理し、パークの状況で確かめていきましょう。</p>
-<h3>定時の五分前に、また通知が！</h3><p>時計を見ると、退勤まであと五分だった。</p>
-<p>まきは今日の記録を整理し始めた。</p>
-<p>再建計画の目的は明確にした。AIに任せることと、人が判断することも分けた。テストを終えたソフトウェアを、いつ、誰が、どんな条件で利用できるようにするかも考えた。</p>
-<p>まだ完了していない事項は、担当と次の確認予定を記録してある。</p>
-<p>今日は、ここまで。</p>
-<p>そう思って椅子から立とうとした瞬間、新しい通知音が鳴った。</p>
-<p>「試験環境の監視データ取得に失敗しました」</p>
-<p>まきの肩が跳ねた。</p>
-<p>なんというタイミングだろう。</p>
-<p>ようやく仕事を終えられそうだったのに、またシステム障害が起きてしまった。</p>
-<p>まきは通知を詳しく調べた。</p>
-<p>対象は試験用のデータ取得機能。最新の情報が取得できなくなっている。</p>
-<p>今すぐ利用者の安全を脅かす本番サービスではない。しかし、更新されていないデータを使って試験を続ければ、評価を誤る可能性がある。</p>
-<p>まきは「正常」とは入力しなかった。</p>
-<p>代わりに、試験の状態を<strong>「未完了」</strong>と記録した。</p>
-<p>どのデータが、いつから更新されていないのか。</p>
-<p>何を確認できていて、何が未確認なのか。</p>
-<p>試験を再開するには、何を確かめなければならないのか。</p>
-<p>必要な事項を整理し、試験環境を担当するチームへ渡した。担当者からは、内容を受け取ったという返事が届いた。</p>
-<p>重要な判断が必要なときの連絡先や、緊急対応を始める条件も、組織の運営ルールとして整えてある。</p>
-<p>まきが一人で夜通し監視を続けることを前提にはしていない。</p>
-<p>それでも、まきは少し気になった。</p>
-<p>「私が帰った後に、何か起きたらどうしよう？」</p>
-<p>青い恐竜のアイコンが、画面の隅で首をかしげた。</p>
-<p>もちろん、定時に帰ること自体がITILの公式な目標というわけではない。</p>
-<p>重大なインシデントへの対応や、緊急の判断が必要になる日もある。</p>
-<p>しかし、毎日誰かが無理をしなければ仕事が回らないなら、やり方を見直す必要があるのかもしれない。</p>
-<p>一人の担当者の善意や残業だけで、複雑なサービスの信頼性を支えてはいけない。</p>
-<p>情報を残し、責任と権限を明確にし、必要な仕事を次へ渡せるようにする。</p>
-<p>それも、サービスを運営するために大切な仕事だ。</p>
-<h3>パークが開く日は、まだ決まっていない</h3><p>再建計画は、まだ完成していない。</p>
-<p>専門家による評価が必要な項目も、追加の検証が必要な項目も残っている。</p>
-<p>パークを再開してよいかどうかは、IT担当者が監視画面の色だけで決めることではない。危険な動物や設備を扱うための専門的な安全基準、法令、必要な評価、責任ある判断が関係する。</p>
-<p>まきは、それをただ残念なことだとは思わなくなった。</p>
-<p>以前なら、予定どおり完成しないことを失敗だと感じたかもしれない。</p>
-<p>けれど、重要な条件が満たされていないときに、<strong>まだ再開しないと判断できること</strong>も、組織に必要な能力だ。</p>
-<p>未確認の事項を隠さない。</p>
-<p>必要な人へ情報を届ける。</p>
-<p>誰が何を判断するかを明確にする。</p>
-<p>できていないことを、できたことにしない。</p>
-<p>それは決して、消極的な仕事ではない。</p>
-<p>必要な価値を守るための、大切な仕事なのだ。</p>
-<p>明日になれば、新しい問題が見つかるかもしれない。</p>
-<p>そのときはまた、何を目指すのかを考え、現状を確かめ、必要な改善を行えばよい。</p>
-<p>一度ですべてを完成させなくても、次の一歩を確かに進められる。</p>
-<h3>今度こそ、定時で帰ります！</h3><p>窓の外は、すっかり夕暮れになっていた。</p>
-<p>まきは時計を見た。</p>
-<p>……あと一分。</p>
-<p>試験の状態は「未完了」と正しく記録した。引継ぎ先が受け取ったことも確認した。急いで直ったふりをする必要も、明日の仕事を今日すべて終える必要もない。</p>
-<p>まきはパソコンを閉じ、スタッフ証を外した。</p>
-<p>「それでは、お先に失礼します！」</p>
-<p>まきは扉を開けて、夕暮れの廊下へ出た。</p>
-<p>その背中を見送るように、画面の中の青い恐竜が、小さく手を振る。</p>
-<p>最初の日、まきは祈っていた。</p>
-<p>「どうか今日は、何事も起こりませんように……」</p>
-<p>今は、ほんの少し違う。</p>
-<p>何事も起こらないように祈るだけではなく、<strong>何かが起きたときに、人が協力して必要な判断と対応を行える仕組みを作る</strong>。</p>
-<p>それが、馬木まきの考える運営担当の仕事だった。</p>
-<p>恐竜がいるだけでは、サービスにならない。</p>
-<p>システムが動いているだけでも、サービスにならない。</p>
-<p>そして、一人の担当者がずっと残業していることが、よい運営の証拠になるわけでもない。</p>
-<p>必要な価値を届けるために、人と技術と仕事をつなぎ、変化に合わせて改善し続ける。</p>
-<p><strong>ITIL 5で挑むジュラシック・パーク。</strong></p>
-<p>その物語はここで一区切り。</p>
-<p>けれど、サービスをよくする仕事は、明日も続いていく。</p>
-<p><strong>おしまい。</strong></p>
-<p><!-- 執筆・校閲メモ：</p>
-<ul><li>エピローグは第12章の再建検討を受けた馬木まきとジュラシックパークAIのオリジナルの出来事。</li><li>1993年の映画に再建や開園、現在のAI監視運用が描かれたとはしない。</li><li>再建と開園は未決定。試験環境と本番の危険設備を明確に区別する。</li><li>冒頭の緑色の画面、プロローグ末尾の願い、はじめにの「定時で帰りたい」を回収する。</li><li>七つの学習の観点は本書の編集上の整理であり、ITIL Foundationの公式な七分類ではない。</li><li>定時退勤はITILの公式目標であるとは主張しない。</li><li>A5判PDFで吹き出しの改ページ、表組み、余白を確認する。</li></ul>
-<p>--></p>
-<!-- 本文挿絵2：「ITIL 5を実務で使うには？馬木まきの改善チェックリスト」を示す独自の概念図 -->
-<h2>実際の仕事ではどう使う？</h2><p>社内ポータルの古い手順を一つ改善し、問い合わせが減ったかを確かめることから始めます。</p>
-<p>実務で取り入れるときは、最初に達成したい成果を言葉にし、利用者と提供者の期待に違いがないかを確かめます。次に現状を記録して、小さく試し、結果を確認します。うまくいかなかった部分を隠さず、次の改善につなげることが重要です。</p>
-
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">社内ポータルの古い手順を一つ改善し、問い合わせが減ったかを確かめることから始めます。</p></div></div>
-</div>
+<p><strong>ITIL 5を実務で活用したいけれど、何から手を付ければよいかわからない。</strong> そんな場合は、大規模な仕組みを一度に作ろうとするより、身近なサービスを一つ選ぶことから始めてみましょう。</p>
+<p>ここでは、馬木まきの恐竜パーク再建演習を使い、ITILの学びを実務で確かめるための10項目を紹介します。これは本ブログ独自の実践用チェックリストであり、ITIL公式の必須チェックリストではありません。</p>
+<h2>物語：馬木まきの改善計画が長すぎる！</h2>
+<p>運営会議の前日。まきは一枚の改善計画を作るつもりでしたが、机の上には何十ページもの資料が積み上がっていました。監視装置の更新、教育計画、業者との契約、ツアーの案内、緊急対応。どれも大切に見えて、どこから始めるべきか決められません。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">やるべきことが多すぎます！　全部を同時に直さないと、ITILを使ったことになりませんか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">そんなことはありません。サービスの目的と現状を確かめ、優先度の高い改善から進めましょう。</p></div></div></div>
+<p>まきは一つの題材に絞りました。「視察ツアーの案内がわかりにくい」という問題です。参加者が集合場所を見つけられず、スタッフへの問い合わせが増える。これは大きな設備改修をしなくても改善できるかもしれません。</p>
+<p>彼女は資料を裏返し、10個の質問を書き始めました。改善案を作るための質問であると同時に、運用を続けるための確認事項でもあります。</p>
+<!-- 本文挿絵1：馬木まきと運営改善チェックリスト -->
+<h2>実務で使える10項目のチェックリスト</h2>
+<ol>
+<li><strong>利用者は誰か：</strong>サービスを使う人と費用を承認する人、期待する成果を決める人を区別できていますか。</li>
+<li><strong>実現したい成果は何か：</strong>機器の正常稼働ではなく、利用者が何を達成できれば成功か説明できますか。</li>
+<li><strong>現状を把握しているか：</strong>問い合わせ、処理時間、利用者の意見などの事実を確認していますか。</li>
+<li><strong>必要な関係者が参加しているか：</strong>運用、開発、利用部門、外部提供者の責任と連絡方法は明確ですか。</li>
+<li><strong>情報は信頼できるか：</strong>手順、監視値、設定、担当者の情報が最新かを確認できますか。</li>
+<li><strong>作業の流れに無駄はないか：</strong>待ち時間、同じ確認の繰り返し、引継ぎ漏れが起きていませんか。</li>
+<li><strong>変更の影響を評価したか：</strong>どのサービス・利用者に影響するか、戻し方があるかを考えましたか。</li>
+<li><strong>安全やリスクの基準は明確か：</strong>必要な専門的評価、承認、停止条件を守れていますか。</li>
+<li><strong>改善後の測定方法はあるか：</strong>実施件数だけでなく、業務の完了率や困りごとの減少を確かめられますか。</li>
+<li><strong>改善を引き継げるか：</strong>担当者が交代しても、必要な情報と次の対応がわかりますか。</li>
+</ol>
+<p>項目は独立していません。例えば案内の更新は情報の質を改善すると同時に、問い合わせ対応の負担や利用者の体験を変える可能性があります。どの成果を重視するかを考え、関連する項目をまとめて確認します。</p>
+<h2>最初の一週間で実施するなら</h2>
+<h3>1日目：困りごとを一つ選ぶ</h3>
+<p>大きな障害でなくても構いません。「社内ポータルの手順が古い」「同じ問い合わせが繰り返される」「承認に時間がかかる」など、具体的な場面を選びます。誰が困っているのか、どんな業務に影響しているのかを確認しましょう。</p>
+<h3>2日目：事実を集め、仮説と分ける</h3>
+<p>問い合わせの内容、利用者の操作、更新履歴などを確認します。例えば「説明が古いのではないか」という考えは仮説です。実際の画面や手順と比較し、どこが異なるのかを確かめます。現状から始めることが重要です。</p>
+<h3>3日目：関係者と目標を合わせる</h3>
+<p>情報の責任部署、更新担当、利用部門、承認者を確認し、「どの状態になれば困りごとが減るか」を合意します。利用者の声を聞かずに、担当者だけで改善案を確定しないことが大切です。</p>
+<h3>4日目：小さな変更を設計する</h3>
+<p>必要な承認を確認し、対象範囲を決めます。いきなりシステム全体を改修する代わりに、一つの手順ページを更新して反応を見る方法もあります。どの変更にも同じ大掛かりな手続きが必要とは限りませんが、重要な統制は省きません。</p>
+<h3>5日目：改善後の成果を確認する</h3>
+<p>説明文を修正しただけで満足せず、利用者が新しい手順で目的を達成できたかを確かめます。関連する問い合わせが減ったか、誤操作が減ったかを確認し、別の問題が見つかれば記録します。</p>
+<h3>翌週以降：学びを次へ戻す</h3>
+<p>一週間で成果が測れない場合は、適切な評価期間を決めます。問題が複雑であれば短い試行を繰り返し、得られた情報を設計や運用へ戻しましょう。改善は一度のプロジェクト完了で終わりではありません。</p>
+<h2>サービス改善メモの記入例</h2>
+<div class="table-scroll"><table><thead><tr><th>項目</th><th>社内ポータルの例</th></tr></thead><tbody>
+<tr><td>対象</td><td>VPN接続の説明ページ</td></tr>
+<tr><td>現状</td><td>ログイン方法が古く、問い合わせが続いている</td></tr>
+<tr><td>利用者が望む成果</td><td>手順を読んで自力で安全に接続できる</td></tr>
+<tr><td>改善案</td><td>現行方式を確認し、説明と更新日を修正する</td></tr>
+<tr><td>関係者</td><td>情報システム部門、情報の管理責任者、利用者</td></tr>
+<tr><td>確認方法</td><td>実際の接続テスト、問い合わせと再問い合わせの傾向</td></tr>
+<tr><td>次の見直し</td><td>認証方式やOS更新時に内容を再確認する</td></tr>
+</tbody></table></div>
+<p>この例では、VPNの技術基盤を作り直さずに改善できる可能性があります。ただし認証やネットワークに関わる手順は、情報セキュリティの責任者が適切に確認する必要があります。手間を減らすために認証の統制を省くという意味ではありません。</p>
+<h2>確認のための3つの判断</h2>
+<p>チェックリストを埋めたら、次の質問をしてみましょう。第一に「この改善は誰の価値を高めるか」。第二に「失敗した場合に何が起こり得るか」。第三に「結果を誰が確認し、次の改善を決めるか」です。</p>
+<p>作業を完了したという事実だけでは、成功したかどうかわかりません。成果、コスト、リスクを合わせて考え、必要であれば計画を変えます。できていないことを隠さずに共有することも運営上の重要な能力です。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">全部直してから報告するより、一つ改善して結果を確かめるほうが進めやすそうです！</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">そのとおりです。ただし安全に関わる条件は別です。必要な専門的判断を行いながら、小さな改善を積み重ねましょう。</p></div></div></div>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>ITILを仕事に取り入れる最初の一歩として適切なのは？</p>
-<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>身近な困りごとを一つ選び、現状と成果を確認して小さく改善する。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
-<p><strong>正解：2。</strong>利用者の価値、責任、判断基準、運営の引継ぎが整っていれば、一人で抱え込まずに対応できます。</p>
+<p><strong>問題：</strong>社内の手順書が古いとわかった場合、ITILの考え方に沿った最初の行動はどれでしょうか。</p>
+<ol><li>確認せずに手順書を全削除する。</li><li>利用者への影響と現状を確認し、責任者と改善方法を決める。</li><li>改善したことにして更新日だけを変更する。</li></ol>
+<p><strong>正解：2。</strong>利用者が必要とする成果を確認し、実際の状況と責任分担を確かめたうえで改善することが重要です。</p>
 <h2>まとめ</h2>
-<ul><li>身近な困りごとを一つ選び、現状と成果を確認して小さく改善する。</li><li>利用者の価値、責任、判断基準、運営の引継ぎが整っていれば、一人で抱え込まずに対応できます。</li><li>社内ポータルの古い手順を一つ改善し、問い合わせが減ったかを確かめることから始めます。</li></ul>
-<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
-<p>ここまでの学びを身近な改善へつなげましょう。</p>
-<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>非公式の学習記事です。映画の権利者およびPeopleCertから公認・監修を受けていません。馬木まきと恐竜型AIの会話と再建演習は独自の架空設定です。</small></p></aside>
+<p>ITILの実践は、すべての用語を導入することではありません。利用者の課題から出発し、現状と責任を明確にし、効果を確かめながら改善を続けることが大切です。</p>
+<p>次回からは、これまでの学習を補う<strong>実践的な補講記事</strong>に入ります。まずはサービス関係の三つの形を詳しく見ていきましょう。</p>
+<aside><h3>参考情報と注記</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/ITIL-1/itil-5-foundation-version-50-4154/" target="_blank" rel="noopener noreferrer">PeopleCert：ITIL Foundation（Version 5）</a></p><p><small>本記事は映画『ジュラシック・パーク』に着想を得た非公式学習記事です。映画の権利者・PeopleCertの公認・監修を受けていません。馬木まきとAIの会話、および演習は独自の架空設定です。</small></p></aside>
 </article>
