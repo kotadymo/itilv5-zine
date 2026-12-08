@@ -1,0 +1,76 @@
+/* Blogger / 馬木まきの物語で学ぶラボ
+   設置：テーマ → カスタマイズ → 高度な設定 → CSSを追加
+   原稿：blog/posts/001-itil5-introduction.html
+   デザインは同人誌 styles/book.css の会話表現に合わせる。
+*/
+.itil5-series-article .dialogue {
+  margin: 1.5em 0;
+}
+.itil5-series-article .dialogue-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 0 0 14px;
+}
+.itil5-series-article .dialogue-line--ai {
+  flex-direction: row-reverse;
+}
+.itil5-series-article .dialogue-avatar {
+  display: block;
+  width: 66px;
+  height: 66px;
+  flex: 0 0 66px;
+  border-radius: 50%;
+  object-fit: contain;
+  background: transparent;
+}
+.itil5-series-article .dialogue-bubble {
+  position: relative;
+  min-width: 0;
+  flex: 1 1 auto;
+  padding: 12px 16px;
+  border: 1px solid #bc8583;
+  border-radius: 12px;
+  background: #fff7f1;
+  box-sizing: border-box;
+}
+.itil5-series-article .dialogue-line--ai .dialogue-bubble {
+  background: #edf8ff;
+  border-color: #69a6cc;
+}
+.itil5-series-article .dialogue-bubble::before {
+  content: "";
+  position: absolute;
+  top: 18px;
+  width: 0;
+  height: 0;
+  border: 8px solid transparent;
+}
+.itil5-series-article .dialogue-line--maki .dialogue-bubble::before {
+  left: -16px;
+  border-right-color: #bc8583;
+}
+.itil5-series-article .dialogue-line--ai .dialogue-bubble::before {
+  right: -16px;
+  border-left-color: #69a6cc;
+}
+.itil5-series-article .dialogue-bubble .dialogue-message {
+  margin: 0;
+  line-height: 1.75;
+  font-size: 0.97em;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 600px) {
+  .itil5-series-article .dialogue-line { gap: 8px; margin-bottom: 12px; }
+  .itil5-series-article .dialogue-avatar {
+    width: 48px; height: 48px; flex-basis: 48px;
+  }
+  .itil5-series-article .dialogue-bubble {
+    padding: 10px 12px; border-radius: 10px;
+  }
+  .itil5-series-article .dialogue-bubble::before {
+    top: 13px; border-width: 6px;
+  }
+  .itil5-series-article .dialogue-line--maki .dialogue-bubble::before { left: -12px; }
+  .itil5-series-article .dialogue-line--ai .dialogue-bubble::before { right: -12px; }
+}
