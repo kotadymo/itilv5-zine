@@ -1,0 +1,52 @@
+<!-- 記事番号:33
+タイトル:オブザーバビリティとは？監視・ログ・メトリクスの違い
+SEO説明文:外部から観測できる情報を使い内部の状態を理解する。ITIL 5を恐竜パークの物語で解説。
+ラベル:ITIL 5,ITIL入門,サービスマネジメント
+元原稿:manuscript/06.md
+状態:編集初稿・個別校閲前／Blogger未投稿
+共通CSS:blog/css/blogger-dialogue.css
+画像:アイキャッチ1枚、本文挿絵2枚の制作・挿入を予定。未作成画像は埋め込まない。
+-->
+<article class="itil5-series-article">
+<p><strong>オブザーバビリティとは？監視・ログ・メトリクスの違い</strong> ITIL 5（ITIL Version 5）の考え方を、映画『ジュラシック・パーク』と馬木まきの運営演習を通じて学びます。今回のポイントは、外部から観測できる情報を使い内部の状態を理解することです。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
+<h2>物語：恐竜パークで何が起こった？</h2><p>無人運転車両を制御室で監視する光景は便利に見えますが、装置だけでは解決できない状況が残ります。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">今回の「オブザーバビリティとは？監視・ログ・メトリクスの違い」について、どんな点を確認すればいいですか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">外部から観測できる情報を使い内部の状態を理解することを意識しましょう。状況と関係者の役割を確認するのが出発点です。</p></div></div></div>
+<!-- 本文挿絵1：オブザーバビリティとは？監視・ログ・メトリクスの違いの学習場面。探検家風の馬木まきを描く -->
+<h2>ITIL 5の考え方を解説</h2><p>外部から観測できる情報を使い内部の状態を理解するというポイントを踏まえ、言葉の定義と関連する概念を確認します。</p>
+<h3>オブザーバビリティ：外から見える情報で内部の状態を理解する</h3>
+<p><strong>オブザーバビリティ（Observability、可観測性）</strong>は、メトリクス、ログ、トレースなどの外部出力を分析することで、複雑なシステムの内部状態を理解できる能力を指す。</p>
+<p>この説明には、「監視しているかどうか」よりも大切な意味がある。</p>
+<p>例えば、制御室の画面に「正常」と表示されていても、それだけでは何を根拠に正常と判定したのか、表示がいつ更新されたのか、情報の取得に失敗していないかがわからない場合がある。</p>
+<p>必要なのは、画面に表示された結果だけでなく、<strong>その結果を生み出すシステムの状態を、外部から得られる情報を使って理解できること</strong>だ。</p>
+<h3>メトリクス・ログ・トレースの違い</h3>
+<div class="table-scroll"><table><thead><tr><th>種類</th><th>どのような情報か</th><th>監視システムでの例</th></tr></thead><tbody><tr><td>メトリクス（Metrics）</td><td>数値化され、継続的に測定・集計される情報</td><td>車両の状態更新間隔、通信の失敗率</td></tr><tr><td>ログ（Logs）</td><td>起きた出来事を記録した情報</td><td>接続失敗、設定変更、再接続の記録</td></tr><tr><td>トレース（Traces）</td><td>一連の処理がシステムの各部分を通過する流れ</td><td>車両から送った情報が収集・表示まで届く経路</td></tr></tbody></table></div>
+<p>トレースは、単に画面上に描かれた車両の走行ルートとは異なる。複数のソフトウェア処理をまたぐ情報の流れなどを追跡し、どこで遅延や失敗が起きたかを考えるためのものだ。</p>
+<p>例えば、車両から状態情報が届かない場合を考える。</p>
+<p>メトリクスでは状態更新が遅れていることがわかるかもしれない。ログから通信エラーが発生したことがわかるかもしれない。トレースをたどれば、どの処理まで情報が届いたかを調べられるかもしれない。</p>
+<p>ただし、これらは<strong>システムをそのように設計していた場合の例</strong>である。映画のパークにメトリクス収集、ログの相関分析、分散トレーシングが整備されていたことを示すものではない。</p>
+<h3>監視（Monitoring）とオブザーバビリティの違い</h3>
+<p>両者は関連するが、同じ言葉ではない。</p>
+<p><strong>監視</strong>は、システムを繰り返し観察し、状態や変化を把握する活動である。例えば、通信が使えるか、車両の状態が更新されているか、定めた警告条件を満たしたかを見る。</p>
+<p>一方、<strong>オブザーバビリティ</strong>は、収集された出力から、複雑なシステムの内側がどのような状態かを理解できる能力に注目する。</p>
+<div class="table-scroll"><table><thead><tr><th>観点</th><th>監視</th><th>オブザーバビリティ</th></tr></thead><tbody><tr><td>中心となる問い</td><td>定めた異常や状態変化が起きたか</td><td>内部で何が起きているのか</td></tr><tr><td>主な手がかり</td><td>定めた指標や警告条件</td><td>メトリクス、ログ、トレースの分析</td></tr><tr><td>期待する効果</td><td>異常や状態変化を把握し、対応を始める</td><td>原因の探索や未知の状況の理解を助ける</td></tr></tbody></table></div>
+<p>例えば「車両Aの更新が止まった」という警告だけでは、通信の問題なのか、情報を収集するサーバーの問題なのか、表示システムの問題なのか、すぐにはわからない。</p>
+<p>オブザーバビリティを高めれば、それらを調べるための情報を得やすくなる。</p>
+<p>ただし、<strong>オブザーバビリティがあっても、計測されていない物理現象を必ず把握できるわけではない</strong>。センサーや測定方法そのものの限界は残る。</p>
+<h3>「データなし」は「正常」ではない</h3>
+<p>監視の設計で重要なのは、情報が取得できない状態をどう扱うかという点だ。</p>
+<p>例えば、通信が途切れた車両の最後の状態が「正常」だったとしても、その後ずっと正常だとは限らない。</p>
+<p>監視画面で最後の値をそのまま緑色に表示し続ければ、担当者は現在も正常だと誤解するかもしれない。</p>
+<p>情報が更新されていない場合は、「取得できていない」「時刻が古い」「確認できていない」といった状態を明確に示す必要がある。</p>
+<p>これは、画面を鮮やかにするためではない。<strong>観測できた事実と、観測できていない部分を区別するため</strong>である。</p>
+<h3>イベントとインシデントの違いを先取りする</h3>
+<p>正常な出発時刻の記録はイベントになり得るが、予定外の車両停止はサービスに影響するインシデントになり得る。通知を受けたら意味と影響を確認する必要がある。両者の定義と原因の分析は第7章で扱う。</p>
+<!-- 本文挿絵2：オブザーバビリティとは？監視・ログ・メトリクスの違いを図解したオリジナル画像を追加 -->
+<h2>実際の仕事ではどう使う？</h2><p>自社の監視ダッシュボードでは、数値が取得できない状態を正常とみなさないことが大切です。担当者が異常をどのように検知し、どんな操作を人間が承認するのかをあらかじめ明らかにします。</p>
+<p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
+<h3>【本書独自の演習】馬木まき、画面の緑色だけでは安心しない</h3>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">外部から観測できる情報を使い内部の状態を理解することを、運用チェックに入れます。</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">はい。誰に影響するのかを確かめ、必要な情報を残して改善につなげてください。</p></div></div></div>
+<h3>理解度チェック</h3><p><strong>問題：</strong>オブザーバビリティとは？監視・ログ・メトリクスの違いについて、正しい判断はどれでしょうか。</p><ol><li>担当者が経験豊富なら、影響の確認は不要である。</li><li>外部から観測できる情報を使い内部の状態を理解することを前提に、目的と影響を確認する。</li><li>異常があっても、記録を残さずに進める。</li></ol><p><strong>答え：2。</strong>ITILは状況と目標に沿った判断を支えるものです。人命や危険設備に関わる場面では専門的な安全基準と責任体制が別途必要です。</p>
+<h2>まとめ</h2><ul><li>外部から観測できる情報を使い内部の状態を理解する。</li><li>「オブザーバビリティ：外から見える情報で内部の状態を理解する」を、サービス運営の具体的な判断につなげる。</li><li>「イベントとインシデントの違いを先取りする」を、サービス運営の具体的な判断につなげる。</li><li>利用者への影響と、情報の引継ぎを重視する。</li></ul>
+<p>馬木まきのパーク運営を通して見えてくるのは、技術の正しさだけでなく、どんな価値を誰に届けるのかという問いです。今日の学びを職場のシステムにも当てはめてみてください。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>
+</article>
