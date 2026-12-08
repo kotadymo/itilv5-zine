@@ -1,0 +1,66 @@
+<!-- 記事番号:44
+タイトル:ITIL変更実現とは？緊急変更と承認の考え方
+SEO説明文:緊急復旧であっても変更による新しいリスクを評価する。ITIL 5を恐竜パークの物語で解説。
+ラベル:ITIL 5,ITIL入門,サービスマネジメント
+元原稿:manuscript/09.md
+状態:編集初稿・個別校閲前／Blogger未投稿
+共通CSS:blog/css/blogger-dialogue.css
+画像:アイキャッチ1枚、本文挿絵2枚の制作・挿入を予定。未作成画像は埋め込まない。
+-->
+<article class="itil5-series-article">
+<p><strong>ITIL変更実現とは？緊急変更と承認の考え方</strong> ITIL 5（ITIL Version 5）の考え方を、映画『ジュラシック・パーク』と馬木まきの運営演習を通じて学びます。今回のポイントは、緊急復旧であっても変更による新しいリスクを評価することです。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
+<h2>物語：恐竜パークで何が起こった？</h2><p>電源と設備を回復させる操作には、現場の人と複数の設備にまたがる影響があり得ます。</p><p>ティラノサウルスの襲撃後、グラントと子どもたちは島内を移動し、制御室では停止した機能の復旧が課題となっていた。ネドリーが仕掛けた妨害は秘密のパスワードに阻まれ、通常の操作では取り除けない。</p>
+<p>そこで、ハモンド、アーノルド、エリー、マルコムらは、システム全体をいったん停止し、再起動する方法を検討する。しかし、広い施設で何が停止し、どのような副作用が生じるのかは不確かだった。</p>
+<p><strong>これは一人の技術者が独断で全停止した場面ではない。</strong> 複数の人が復旧策を話し合ったうえでアーノルドが操作する。元の問題を解決するための判断でも、予想外の影響を生む可能性があった。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">今回の「ITIL変更実現とは？緊急変更と承認の考え方」について、どんな点を確認すればいいですか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">緊急復旧であっても変更による新しいリスクを評価することを意識しましょう。状況と関係者の役割を確認するのが出発点です。</p></div></div></div>
+<!-- 本文挿絵1：ITIL変更実現とは？緊急変更と承認の考え方の学習場面。探検家風の馬木まきを描く -->
+<h2>ITIL 5の考え方を解説</h2><p>緊急復旧であっても変更による新しいリスクを評価するというポイントを踏まえ、言葉の定義と関連する概念を確認します。</p>
+<h3>変更とは何か：「元へ戻す」ことも影響を生む</h3>
+<p>第7章では、インシデントと問題、エラー、リスクの違いを学んだ。</p>
+<p>第8章では、重大な事態では人命と安全に関わる専門対応を優先し、必要なサービスをどう継続するかを考えた。</p>
+<p>今回は、<strong>復旧するための操作そのものが、別の変化を生む</strong>という点に注目する。</p>
+<p>ITIL 5では、<strong>変更（Change）</strong>を、製品やサービスへ直接または間接的に影響する可能性があるものを、追加・変更・削除することと定義している。</p>
+<p>これは、新しいソフトウェアをインストールすることだけではない。</p>
+<p>システム構成の変更、重要な設定の修正、関連する機器の切替なども、製品やサービスへ影響し得る。</p>
+<h3>「復旧」なら変更ではないのか</h3>
+<p>例えば、サービスの停止を解決するために、サーバーを再起動するとしよう。</p>
+<p>新しい機能を追加していないので、「何も変更していない」と言いたくなるかもしれない。しかし、動作状態が切り替わり、利用中のサービスやほかの機能に影響する可能性がある。</p>
+<p>そのため、復旧操作についても、<strong>変更のリスクという観点から評価することが重要になる</strong>。</p>
+<p>ただし、ここで注意したいのは、<strong>「再起動という操作がすべてITILの正式な変更要求の提出を必要とする」わけではない</strong>という点である。</p>
+<p>どの行為をどの手順で管理するかは、組織の方針、リスク、あらかじめ承認された手順などに応じて異なる。</p>
+<p>一方、パーク全体の機能や人命に関わる設備へ影響する操作なら、単に「故障を直すためだから」と扱うだけでは不十分だ。</p>
+<p>操作の目的、範囲、依存関係、影響、責任、必要な承認や安全確認を検討する必要がある。</p>
+<h3>変更実現：変更のリスクを適切に扱う</h3>
+<p>ITILの<strong>変更実現プラクティス（Change Enablement Practice）</strong>は、変更のリスクを適切に評価し、変更を進めるための承認を行い、変更の予定を管理することで、成功する変更を増やすことを目指す。</p>
+<p>変更の仕事は、「承認印を押すこと」だけではない。</p>
+<p>なぜ変更するのか、どのサービスへ影響するのか、どんなリスクがあるか、どの担当者が関わるか、実行後にどう結果を確認するかを考える必要がある。</p>
+<h3>通常の計画と、緊急時では何が違うのか</h3>
+<p>平常時の変更は、十分な準備時間を取り、影響を調べてから実施できることが多い。</p>
+<p>しかし、重大なインシデントの最中には、迅速に対応しなければならない場合がある。そこで、緊急時にどのような承認や影響評価を行うかを、事前に決めておくことが大切になる。</p>
+<div class="table-scroll"><table><thead><tr><th>観点</th><th>計画的な変更</th><th>緊急時の変更を考える場合</th></tr></thead><tbody><tr><td>目的</td><td>機能の追加、改善、保守など</td><td>重大な影響を減らす、必要な機能を回復する</td></tr><tr><td>時間的制約</td><td>事前の調査・試験を組み込みやすい</td><td>判断までの時間が限られることがある</td></tr><tr><td>リスクの評価</td><td>予定に沿って詳細に検討できる</td><td>必要事項を優先し、短時間でも評価する</td></tr><tr><td>判断と承認</td><td>所定の変更権限者が判断する</td><td>緊急時の権限と連絡をあらかじめ決める</td></tr><tr><td>結果の確認</td><td>受入条件に従って検証する</td><td>実施後も影響と新たな危険を確かめる</td></tr></tbody></table></div>
+<p><strong>緊急時だから、すべての確認を省略してよいわけではない。</strong></p>
+<p>むしろ、時間が限られているからこそ、誰が何を確認して判断するかを簡潔に整理することが重要になる。</p>
+<p>ただし、危険設備に関する操作は、ITILだけで安全性を決定するものではない。適用される法令、安全基準、専門的な確認と承認が最優先となる。</p>
+<h3>変更権限者と変更モデル</h3>
+<p>ITIL 5では、<strong>変更権限者（Change Authority）</strong>を、変更を承認する責任を持つ人またはグループとして定義している。</p>
+<p>また、<strong>変更モデル（Change Model）</strong>は、特定の種類の変更を管理するために繰り返し使えるアプローチである。</p>
+<p>例えば、通常の監視画面の表示修正と、複数の重要設備へ影響し得る電源系統の切替を、同じ手順・同じ承認で扱うべきとは限らない。</p>
+<p>状況とリスクに応じて、適切な管理方法を設計する必要がある。</p>
+<p>映画でアーノルドたちは全停止・再起動を検討する。しかし、この場面を「ITILの変更権限者によって正式に承認された緊急変更」と断定することはできない。</p>
+<p><strong>映画の事実は復旧策を話し合い、操作したこと。ITILを使った変更統制は、本書の改善案である。</strong></p>
+<!-- 本文挿絵2：ITIL変更実現とは？緊急変更と承認の考え方を図解したオリジナル画像を追加 -->
+<h2>実際の仕事ではどう使う？</h2><p>システム復旧時には、サーバー起動の確認だけでなく、接続する外部サービスや業務データまで含めて使える状態かを検証します。実際の利用再開には別の承認が必要なこともあります。</p>
+<p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
+<h3>【本書独自の演習】馬木まき、緊急変更を見直す</h3><p><strong>【本書独自の演習】</strong> ここからは、馬木まきがパークの運営担当として、<strong>復旧に伴う変更と安全確認の連携</strong>を設計する演習である。</p>
+<p>映画で話し合われた全停止・再起動を題材に、復旧時の判断を考える。</p>
+<p>まきは、同じような事態が起きたとき、単に「再起動してよいか」と聞くだけでは足りないと考えた。</p>
+<p>まず、復旧作業が影響する範囲と、事前に確認が必要な事項を整理する。</p>
+<h3>変更の影響確認表（設計例）</h3>
+<div class="table-scroll"><table><thead><tr><th>項目</th><th>確認内容</th></tr></thead><tbody><tr><td>変更の目的</td><td>何を回復させるための操作か</td></tr><tr><td>対象</td><td>どのシステム・設備に関係するか</td></tr><tr><td>現在の影響</td><td>どのサービスが利用できないか</td></tr><tr><td>新たな影響</td><td>操作によって停止・通電・切替が生じる範囲</td></tr><tr><td>必要な専門確認</td><td>電気・安全・運営などの判断が必要か</td></tr><tr><td>実施権限</td><td>誰が何を根拠に判断し、操作するか</td></tr><tr><td>関係者への連絡</td><td>誰が受信し、何を確認したか</td></tr><tr><td>成功条件</td><td>どの結果を確認できればよいか</td></tr><tr><td>失敗時の扱い</td><td>何を中止し、誰へ引き継ぐか</td></tr></tbody></table></div>
+<p>電気柵の操作や通電の安全手順そのものを示すものではない。実際の危険設備には、適切な専門家による安全設計と必要な承認が不可欠となる。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">緊急復旧であっても変更による新しいリスクを評価することを、運用チェックに入れます。</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">はい。誰に影響するのかを確かめ、必要な情報を残して改善につなげてください。</p></div></div></div>
+<h3>理解度チェック</h3><p><strong>問題：</strong>ITIL変更実現とは？緊急変更と承認の考え方について、正しい判断はどれでしょうか。</p><ol><li>担当者が経験豊富なら、影響の確認は不要である。</li><li>緊急復旧であっても変更による新しいリスクを評価することを前提に、目的と影響を確認する。</li><li>異常があっても、記録を残さずに進める。</li></ol><p><strong>答え：2。</strong>ITILは状況と目標に沿った判断を支えるものです。人命や危険設備に関わる場面では専門的な安全基準と責任体制が別途必要です。</p>
+<h2>まとめ</h2><ul><li>緊急復旧であっても変更による新しいリスクを評価する。</li><li>「変更とは何か：「元へ戻す」ことも影響を生む」を、サービス運営の具体的な判断につなげる。</li><li>「変更実現：変更のリスクを適切に扱う」を、サービス運営の具体的な判断につなげる。</li><li>利用者への影響と、情報の引継ぎを重視する。</li></ul>
+<p>馬木まきのパーク運営を通して見えてくるのは、技術の正しさだけでなく、どんな価値を誰に届けるのかという問いです。今日の学びを職場のシステムにも当てはめてみてください。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>
+</article>
