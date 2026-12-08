@@ -3,17 +3,20 @@ Bloggerタイトル:先行指標と結果指標の違いとは？改善を続け
 検索向け説明文:事故が起きなかった結果だけでなく予防行動も測る。ITIL 5を物語でわかりやすく解説。
 ラベル:ITIL 5,ITIL入門,サービスマネジメント
 元原稿:manuscript/11.md
-状態:編集初稿・個別校閲前／Blogger未投稿
+状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
 共通CSS:blog/css/blogger-dialogue.css
 アイキャッチ画像1枚と本文挿絵2枚は後から作成する。未作成画像へのリンクなし。
 -->
 <article class="itil5-series-article">
-<p><strong>先行指標と結果指標の違いとは？改善を続ける測定の基本</strong> ITIL 5（ITIL Version 5）を、映画『ジュラシック・パーク』に着想を得た物語で学びます。今回のポイントは、事故が起きなかった結果だけでなく予防行動も測ることです。専門用語の意味だけでなく、実際の判断にどうつながるかを考えましょう。</p>
+<p><strong>今回のテーマは「先行指標と結果指標の違いとは？改善を続ける測定の基本」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p>
 <p>馬木まきの会話とパークの再建活動は本ブログ独自の架空設定です。映画の出来事と区別したうえで、身近なサービス運営の改善に応用します。</p>
-<h2>物語：馬木まきの恐竜パーク運営</h2><p>崩壊の経験から、改善につながるデータと組織の学びを整理します。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">「先行指標と結果指標の違いとは？改善を続ける測定の基本」について、どんな考え方が必要でしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">事故が起きなかった結果だけでなく予防行動も測ることを押さえ、関係者と確認しながら進めましょう。</p></div></div></div>
+<h2>物語：馬木まきの恐竜パーク運営</h2><p>運営報告では『今月の重大事故はゼロ』でした。しかし点検の遅れも増えています。まきは結果だけでは安心できないと気づきました。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">事故が起きなければ、運営は十分うまくいっているんですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">結果指標と先行指標を組み合わせ、予防活動の状況も確認します。</p></div></div>
+</div>
 <!-- 本文挿絵1：「先行指標と結果指標の違いとは？改善を続ける測定の基本」の物語場面。オリジナルキャラクター馬木まきを探検家風衣装で描く -->
-<h2>ITIL 5の考え方を解説</h2><p>事故が起きなかった結果だけでなく予防行動も測ることを理解するために、重要な概念を整理します。</p>
+<h2>ITIL 5の考え方を解説</h2><p>特に大切なのは、<strong>「事故が起きなかった結果だけでなく予防行動も測る」</strong>という視点です。記事のテーマに関係する概念を整理し、パークの状況で確かめていきましょう。</p>
 <h3>先行指標と結果指標：事故が少なければ十分か</h3><p>改善を考えるとき、「事故が何件あったか」だけを指標にするのは不十分な場合がある。</p>
 <p>重大事故がたまたま発生していなかったとしても、未確認の設定変更や、故障した監視設備が放置されていれば、必要な条件が満たされていないかもしれない。</p>
 <p>実務上、指標を考えるためには<strong>先行指標</strong>と<strong>結果指標</strong>という区別が役立つ。</p>
@@ -35,7 +38,7 @@ Bloggerタイトル:先行指標と結果指標の違いとは？改善を続け
 <p>また、ITILの継続的改善を適用すれば、恐竜による事故を完全に防止できると保証することもできない。</p>
 <p>組織ができるのは、必要な専門家の評価を含む証拠に基づいて、実際のリスクに対応し、結果を確認し続けることだ。</p>
 <!-- 本文挿絵2：「先行指標と結果指標の違いとは？改善を続ける測定の基本」を示す独自の概念図 -->
-<h2>実際の仕事ではどう使う？</h2><p>社内ポータルの古い手順を更新したときは、単にページを修正して終わりにせず、問い合わせ件数や自己解決状況を確認すると改善の成果がわかります。</p>
+<h2>実際の仕事ではどう使う？</h2><p>障害件数だけでなく、更新されていない手順や未解決の脆弱性も把握して改善します。</p>
 <p>実務で取り入れるときは、最初に達成したい成果を言葉にし、利用者と提供者の期待に違いがないかを確かめます。次に現状を記録して、小さく試し、結果を確認します。うまくいかなかった部分を隠さず、次の改善につなげることが重要です。</p>
 <h3>【本書独自の演習】改善の前と後を比較する</h3><p>改善を実施したら、結果を評価する必要がある。</p>
 <p>まきは、次のような評価表を用意した。</p>
@@ -45,13 +48,18 @@ Bloggerタイトル:先行指標と結果指標の違いとは？改善を続け
 <p>実際のベースラインを測り、適切な目標を設定する必要がある。</p>
 <p>また、<strong>安全上の要求の適合は、ほかの指標が良いことで代わりになるものではない</strong>。</p>
 <p>目標に達しなかった場合は、何が足りなかったかを分析し、継続的改善モデルの前のステップへ戻る。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">事故が起きなかった結果だけでなく予防行動も測ることを意識すれば、改善の優先順位も考えやすくなりそうです！</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">はい。目指す成果と安全上の条件を分けて、判断の根拠を残しましょう。</p></div></div></div>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">障害件数だけでなく、更新されていない手順や未解決の脆弱性も把握して改善します。</p></div></div>
+</div>
 <h3>結果指標がよい数字でも、予防が十分とは限らない</h3><p>「今月は事故が起こらなかった」という事実は重要ですが、次の月も安全であることを保証しません。設備の点検が予定どおり実施されたか、訓練で連絡経路が使えたか、未対応の異常が残っていないか、といった予防活動も確認する必要があります。</p><p>先行指標は将来の成果に関わる活動の状況を把握する手掛かり、結果指標は実際に起きた結果を確かめる手掛かりとして利用できます。どちらも単独で万能ではないため、数値の背景にある現場の状況と照らし合わせて判断します。</p>
-<h3>理解度チェック</h3><p><strong>問題：</strong>「先行指標と結果指標の違いとは？改善を続ける測定の基本」を実務に応用する際、もっとも適切な考え方はどれでしょうか。</p>
-<ol><li>新しい技術を導入したら、担当者による確認は不要になる。</li><li>事故が起きなかった結果だけでなく予防行動も測ることを踏まえ、実際の成果とリスクを確認する。</li><li>システムの稼働状況だけ見れば、利用者の体験は考えなくてよい。</li></ol>
-<p><strong>正解：2。</strong>ITILはデジタル製品・サービスのマネジメントを改善するための枠組みです。重要な判断では担当者と専門家の責任を明確にし、必要に応じて適切な安全基準や法令にも従います。</p>
-<h2>まとめ</h2><ul><li>事故が起きなかった結果だけでなく予防行動も測る。</li><li>「先行指標と結果指標：事故が少なければ十分か」を、運営での判断に結びつける。</li><li>「活動指標を成果と照らす」を、運営での判断に結びつける。</li><li>「事故を振り返るとき、個人を責めて終わらない」を、運営での判断に結びつける。</li><li>結果を確かめて、次の改善につなぐ。</li></ul>
-<p>馬木まきが学んだのは、技術の導入そのものを目的にしないことです。誰に何を届けたいのか、どんな責任と条件があるのかを考え続けることが、サービスを支えます。</p>
-<p>次回は<strong>「AI時代のITIL 5とは？恐竜パーク再建から学ぶ」</strong>を考えます。</p>
+<h3>理解度チェック</h3>
+<p><strong>問題：</strong>事故件数がゼロなら、点検実施率を確認する必要はない？</p>
+<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>いいえ。将来の問題につながる活動も確認する。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
+<p><strong>正解：2。</strong>結果指標と先行指標を組み合わせ、予防活動の状況も確認します。 いいえ。将来の問題につながる活動も確認する。</p>
+<h2>まとめ</h2>
+<ul><li>いいえ。将来の問題につながる活動も確認する。</li><li>結果指標と先行指標を組み合わせ、予防活動の状況も確認します。</li><li>障害件数だけでなく、更新されていない手順や未解決の脆弱性も把握して改善します。</li></ul>
+<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
+<p>次回は<strong>「AI時代のITIL 5とは？恐竜パーク再建から学ぶ」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>非公式の学習記事です。映画の権利者およびPeopleCertから公認・監修を受けていません。馬木まきと恐竜型AIの会話と再建演習は独自の架空設定です。</small></p></aside>
 </article>
