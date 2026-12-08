@@ -4,7 +4,7 @@ Bloggerタイトル: サービス提供者・消費者・ベンダーの違い�
 検索向け説明文: サービスを提供する側と利用する側、支援する組織の役割を区別し、それぞれの期待と責任を確認する。ITIL 5を恐竜パークの物語と実務例でやさしく学びます。
 ラベル: ITIL 5, ITIL入門, サービスマネジメント
 元原稿: manuscript/02.md
-状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
+状態: 第二次構成・文章レビュー／専門校閲・画像制作・Blogger表示確認前
 共通CSS: blog/css/blogger-dialogue.css
 アイキャッチ制作案: 探検家の服装をした既存デザインの馬木まきが「サービス提供者・消費者・ベンダーの違いとは？ITIL 5の役割を解説」を考える恐竜パークのオリジナルイラスト。
 本文挿絵: 物語シーン1枚、概念説明図1枚。画像本体は未作成。
@@ -57,16 +57,16 @@ Bloggerタイトル: サービス提供者・消費者・ベンダーの違い�
 <p>この時点で重要なのは、<strong>「恐竜が必ず見られる」と安易に約束しないこと</strong>である。動物の行動には予測できない部分がある。だからこそ、観察できない場合の説明や代替的な学習機会なども検討しておく。</p>
 <p>また、物理的な安全要件を単純なサービス稼働率の数値に置き換えない。設備や動物のリスクについては、専門家の判断と所定の安全基準を別途満たす必要がある。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
-<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">社内SaaSの導入では、予算承認者、サービスを契約する部署、日々操作する社員、ソフトウェアを提供するベンダーを整理します。</p></div></div>
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">スポンサー・顧客・ユーザーと、サービスプロバイダや製品ベンダーでは役割が異なります。誰が何を決められるかも区別しましょう。 判断の根拠も記録しておきましょう。</p></div></div>
 </div>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>ツアー料金を負担する組織と、実際に乗車する視察者の役割は必ず一致する？</p>
-<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>一致しない。費用負担者とユーザーを区別して期待を確認する。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
-<p><strong>正解：2。</strong>スポンサー・顧客・ユーザーと、サービスプロバイダや製品ベンダーでは役割が異なります。誰が何を決められるかも区別しましょう。</p>
+<p><strong>問題：</strong>新入社員向けのITサービスで、予算の承認を担う役割は？</p>
+<ol><li>スポンサー</li><li>ユーザー</li><li>顧客</li></ol>
+<p><strong>正解：1。</strong>スポンサー・顧客・ユーザーと、サービスプロバイダや製品ベンダーでは役割が異なります。誰が何を決められるかも区別しましょう。</p>
 <h2>まとめ</h2>
-<ul><li>一致しない。費用負担者とユーザーを区別して期待を確認する。</li><li>スポンサー・顧客・ユーザーと、サービスプロバイダや製品ベンダーでは役割が異なります。誰が何を決められるかも区別しましょう。</li><li>社内SaaSの導入では、予算承認者、サービスを契約する部署、日々操作する社員、ソフトウェアを提供するベンダーを整理します。要望と意思決定権限が異なるためです。</li></ul>
-<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
+<ul><li>費用負担者とユーザーを区別して期待を確認する。</li><li>スポンサー・顧客・ユーザーと、サービスプロバイダや製品ベンダーでは役割が異なります。誰が何を決められるかも区別しましょう。</li><li>社内SaaSの導入では、予算承認者、サービスを契約する部署、日々操作する社員、ソフトウェアを提供するベンダーを整理します。要望と意思決定権限が異なるためです。</li></ul>
+<p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>
 <p>次回は<strong>「ITILの有用性と保証とは？役に立つことと安心して使えること」</strong>を学びます。</p>
 <aside><h3>参考情報と注記</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式：ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』を題材にした非公式学習記事です。馬木まき・恐竜型AIとパーク運営の改善演習は独自の架空設定です。映画の権利者・PeopleCertの公認や監修を受けていません。</small></p></aside>
 </article>
