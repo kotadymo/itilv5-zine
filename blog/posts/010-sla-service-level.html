@@ -41,20 +41,15 @@ Bloggerタイトル: SLAとは？サービスレベルとの違いを恐竜パ�
 <h3>サービスレベル管理と満足度調査の関係</h3>
 <p>サービスレベル管理の実務では、業務上の要求に基づく目標を定め、提供状況を評価・監視し、必要な改善につなげる。ここで見るべきなのは機器のログだけではない。</p>
 <p>たとえば見学者への説明の理解度、案内に対する評価、不安を感じた場面などを聞くことは、UXや品質を把握する助けになる。ただし、満足度の点数そのものがSLAと同義というわけではない。測定項目や合意内容を分けて整理することが大切である。</p>
-<h3>サービス関係には三つの形がある</h3>
-<p>サービス関係は、いつも同じ深さで成り立つわけではない。ITIL 5では、<strong>基本関係（Basic）・協力関係（Cooperative）・協働関係（Collaborative／Partnership）</strong>という三つの形を区別する。</p>
-<p><strong>基本関係</strong>では、提供者と消費者のやり取りは比較的限定され、あらかじめ定められたサービスを提供・利用する形が中心となる。たとえば、定型的なチケット購入と標準ツアーの利用がイメージしやすい。</p>
-<p><strong>協力関係</strong>では、両者が情報をやり取りし、運営上の課題を解決するために協力する。たとえば、視察の目的に応じて説明資料や問い合わせ先を調整し、相互に確認しながら準備を進めるような場面が考えられる。</p>
-<p><strong>協働関係（パートナーシップ）</strong>では、共通の目的に向けてより密接に連携し、成果や改善活動を共同で作り上げる。パークの運営部門と、長期的に安全性評価やサービス設計を行う組織が継続して協働するような形を想像するとよい。</p>
-<div class="table-scroll"><table><thead><tr><th>形態</th><th>関わり方の特徴</th><th>演習での例</th></tr></thead><tbody><tr><td>基本関係</td><td>定型サービスを中心としたやり取り</td><td>一般向けの標準ツアー</td></tr><tr><td>協力関係</td><td>情報交換や運営上の調整を伴う</td><td>視察目的に応じた案内の調整</td></tr><tr><td>協働関係</td><td>共通目標に向けた継続的な共同活動</td><td>評価結果を基にした運営改善の共同検討</td></tr></tbody></table></div>
-<p>ここでいう三つの関係は、単純に「基本関係は悪く、協働関係が良い」という優劣の順位ではない。定型サービスを効率的に提供したいときは基本関係が適切なこともある。必要な成果や双方の責任に合わせて、関係の形を選ぶことが重要である。</p>
-<p>映画では、専門家がパークの状態について意見を述べ、獣医やエリーが病気のトリケラトプスの状態を調べる。ただし、<strong>この行動だけをもって、登場人物同士がITILで定義された協働型のサービス契約を結んでいたとは断定できない</strong>。映画の場面は、役割の異なる人々が情報を持ち寄る必要性を考える手がかりとして扱おう。</p>
-<!-- 挿絵2：SLAとは？サービスレベルとの違いを恐竜パークで学ぶの概念・流れ・関係を示す図解。映画のロゴや公式図版を転載しない -->
+<h3>架空のSLA例から測定条件を考える</h3>
+<p>例えば、案内情報システムについて、合意した提供時間を月間100時間、そのうち利用不能だった時間を1時間とする。この例で単純に計算すると、可用性は99％となる。ただし、対象サービス、測定期間、計画停止の扱い、部分的な機能低下をどう測るかは事前に合意する必要がある。これは説明用の数値であり、パークの実測値でも公式の推奨値でもない。</p>
+<div class="table-scroll"><table><thead><tr><th>合意する項目</th><th>確認例</th></tr></thead><tbody><tr><td>対象</td><td>来園者向けの案内情報システム</td></tr><tr><td>提供時間帯</td><td>案内サービスを利用できる予定時間</td></tr><tr><td>測定方法</td><td>利用不能時間と影響機能を記録</td></tr><tr><td>例外</td><td>計画停止などの扱いを事前に合意</td></tr><tr><td>報告と見直し</td><td>目標未達や利用者影響を確認し改善策を協議</td></tr></tbody></table></div>
+<p>たとえ目標を達成していても、多くの来園者が利用する時間帯に停止が集中すれば、体験への影響は大きい。数値と利用者の実際の成果を併せて評価することが大切である。</p>
+<p>提供者と消費者がどの程度連携するかというサービス関係の三つの形については、第71記事で詳しく扱う。</p>
 <h2>実際の仕事ではどう使う？</h2>
 <p>社内ネットワークのSLAでは、稼働率の算出方法、障害の報告、連絡時間、利用者影響を具体化します。平均値だけで重大な影響を隠さないことも重要です。</p>
 <p>この考え方を使うときは、最初に「誰が何を達成したいか」を確認し、観測できる事実と未確認の仮説を分けることが役立ちます。小さな改善でも、責任者、対応の順番、成果の確認方法を決めると継続しやすくなります。</p>
-<h3>馬木まきの運営演習：サービス要求を受け付ける</h3>
-<p>案内資料の追加依頼は、事前に合意した通常のサービス要求として扱える。一方、車両の突然の停止はインシデントの可能性がある。受付窓口が同じでも、<strong>分類と対応の流れを分ける</strong>ことが必要だ。</p>
+<h3>馬木まきの運営演習：サービスレベルを合意する</h3><p>まきは顧客と提供時間、測定方法、報告方法、目標未達の場合の対応を整理した。数値目標は実現可能性を確認したうえで合意し、安全上の判断を妨げない条件を設ける。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">サービスレベルの測定条件とSLAで合意した目標を確認しないと、その数字の意味は判断できません。 判断の根拠も記録しておきましょう。</p></div></div>
