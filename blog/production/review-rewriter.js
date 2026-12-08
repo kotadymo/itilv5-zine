@@ -18,7 +18,7 @@
   function replaceChats(s, replacements) {
     let pos=0,count=0;
     while ((pos=s.indexOf('<div class="dialogue" role="group"',pos))>=0) {
-      const tags=/<\\/?div\\b[^>]*>/g;
+      const tags=new RegExp("</?div\\b[^>]*>", "g");
       tags.lastIndex=pos;
       let depth=0,end=-1,match;
       while((match=tags.exec(s))) {
@@ -35,7 +35,7 @@
     return {html:s,count};
   }
   function visibleLength(s) {
-    return s.replace(/<!--[\\s\\S]*?-->/g,"").replace(/<[^>]+>/g,"").replace(/\\s/g,"").length;
+    return s.replace(new RegExp("<!--[\\s\\S]*?-->","g"),"").replace(/<[^>]+>/g,"").replace(new RegExp("\\s","g"),"").length;
   }
   function rewrite(n,html,override,manifest,nextItem){
     if(!override||!manifest||override[0]!==n||manifest[0]!==n)throw new Error("Wrong article data");
@@ -56,7 +56,7 @@
       if(firstChat<0)throw new Error("No first dialogue");
       story='\n<p>'+scene+'</p>\n<p>再建を担当する馬木まきは、探検家風のベストのポケットからメモを取り出しました。新しい技術を使えることと、安全で役に立つサービスを続けられることは別です。そこで彼女は、このテーマで何を判断し、誰が確かめるのかをサポートAIと整理します。</p>\n'+story.slice(firstChat);
     }else{
-      const p=story.match(/<p>[\\s\\S]*?<\\/p>/);
+      const p=story.match(new RegExp("<p>[\\s\\S]*?</p>"));
       if(!p)throw new Error("No first story paragraph");
       story=story.replace(p[0],'<p>'+scene+'</p>');
     }
