@@ -4,16 +4,16 @@ Bloggerタイトル: UXと持続可能性はサービス品質にどう影響す
 検索向け説明文: 利用時の経験と将来にわたって継続できることを、機能や保証と合わせて考える。ITIL 5を恐竜パークの物語と実務例でやさしく学びます。
 ラベル: ITIL 5, ITIL入門, サービスマネジメント
 元原稿: manuscript/02.md
-制作状態: 初稿・個別校閲前／Blogger未投稿
+状態:構成・文章の一次レビュー済み／技術校閲と画像制作は未完了／Blogger未投稿
 共通CSS: blog/css/blogger-dialogue.css
 アイキャッチ制作案: 探検家の服装をした既存デザインの馬木まきが「UXと持続可能性はサービス品質にどう影響する？」を考える恐竜パークのオリジナルイラスト。
 本文挿絵: 物語シーン1枚、概念説明図1枚。画像本体は未作成。
 編集メモ: 元原稿をテーマ別に再構成したドラフトです。物語の連続性、技術用語、重複、図解は公開前に個別校閲する。
 -->
 <article class="itil5-series-article">
-<p><strong>UXと持続可能性はサービス品質にどう影響する？</strong> ITIL 5（ITIL Version 5）を学ぶと、言葉の定義だけではなく、何のためにその考え方が必要なのかが重要になります。この記事では恐竜テーマパークの出来事を手掛かりに、利用時の経験と将来にわたって継続できることを、機能や保証と合わせて考えることを、初心者にもわかるように整理します。</p><p>映画の物語と、そこから発展させた馬木まきの架空の運営演習を区別しながら、身近なITサービスにも置き換えて考えていきましょう。</p>
+<p><strong>今回のテーマは「UXと持続可能性はサービス品質にどう影響する？」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p><p>映画の物語と、そこから発展させた馬木まきの架空の運営演習を区別しながら、身近なITサービスにも置き換えて考えていきましょう。</p>
 <h2>物語で考えてみよう：馬木まきの恐竜パーク</h2>
-<p>見学車両から恐竜の姿が見えないとき、運営側と視察者では何を問題と感じるでしょうか。</p>
+<p>ツアーの設備は整っていても、説明が聞き取りにくく、待ち時間が長ければ来園者の印象は悪くなります。さらに運営負荷が増え続ければ、長く提供することも難しくなります。</p>
 <p>やがて、グラントたちは一頭のトリケラトプスを見つける。</p>
 <p>ただし、その恐竜は元気に歩き回っていたわけではなかった。体調を崩して横たわり、獣医のハーディングが様子を調べていた。</p>
 <p>グラントは車両を降り、ほかの参加者たちもその後に続く。もともと車両の中から見学するはずだったツアーは、そこで予定とは異なる展開を迎える。</p>
@@ -23,10 +23,13 @@ Bloggerタイトル: UXと持続可能性はサービス品質にどう影響す
 <p>一方で、島には熱帯性の暴風雨が近づいていた。制御室のスタッフは天候の変化も気にかけている。見学ツアーは、単に決められた道を車両が進むだけでは成り立たない。</p>
 <p>ここまでのツアーには、見学者の期待、動物の状態、車両や設備、天候、現場スタッフの判断が同時に関わっていた。</p>
 <p>そして、運営側がどこまでを約束し、どこからを変更や中止の判断とするかは、施設を用意するだけでは決まらない。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">今回のテーマは「有用性・保証・UX・持続可能性からサービスを考える」ですね。どこから考えればいいのでしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">利用時の経験と将来にわたって継続できることを、機能や保証と合わせて考えることが大切です。パークの状況を一つずつ整理してみましょう。</p></div></div></div>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">使えるシステムなら満足してもらえる、というわけでもないんですね。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">UXは利用者が経験する全体を見ます。持続可能性も、サービスを続けられるかという別の条件です。</p></div></div>
+</div>
 <!-- 挿絵1：UXと持続可能性はサービス品質にどう影響する？を恐竜パークの場面で示すオリジナルイラスト。既存の探検家風の馬木まきを使用 -->
 <h2>ITIL 5の考え方を解説</h2>
-<p>利用時の経験と将来にわたって継続できることを、機能や保証と合わせて考えることは、サービスを構築・運営するうえで重要な観点です。ここでは専門用語を、何を判断するためのものかに着目して説明します。</p>
+<p>特に大切なのは、<strong>「利用時の経験と将来にわたって継続できることを、機能や保証と合わせて考える」</strong>という視点です。記事のテーマに関係する概念を整理し、パークの状況で確かめていきましょう。</p>
 <h3>有用性・保証・UX・持続可能性からサービスを考える</h3>
 <p>なぜ、見学車両が正常に走っていても、参加者は満足しないことがあるのだろうか。</p>
 <p>この疑問を考えるときに役立つのが、ITIL 5で扱う<strong>有用性（Utility）・保証（Warranty）・ユーザー体験（UX）・持続可能性（Sustainability）</strong>という四つの視点である。</p>
@@ -52,7 +55,7 @@ Bloggerタイトル: UXと持続可能性はサービス品質にどう影響す
 <p>重要なのは、この四つを一つの数値で置き換えないことだ。運行システムの稼働率が高くても、恐竜をほとんど見られなければ有用性やUXに課題が残る。逆に、迫力ある体験があっても、必要な安全上の条件を満たさなければ提供すべきではない。</p>
 <!-- 挿絵2：UXと持続可能性はサービス品質にどう影響する？の概念・流れ・関係を示す図解。映画のロゴや公式図版を転載しない -->
 <h2>実際の仕事ではどう使う？</h2>
-<p>社内のシステム管理でも、利用者、費用を負担する担当者、外部ベンダーが同じ目的を持つとは限りません。立場ごとの期待を聞き、提供内容や連絡経路を文書化しておくことが重要です。</p>
+<p>社員向けポータルのUI改善では操作時間だけでなく、問い合わせ件数や更新負担も確認します。一時的な満足度向上だけでは持続可能とは限りません。</p>
 <p>この考え方を使うときは、最初に「誰が何を達成したいか」を確認し、観測できる事実と未確認の仮説を分けることが役立ちます。小さな改善でも、責任者、対応の順番、成果の確認方法を決めると継続しやすくなります。</p>
 <h3>馬木まきの運営演習：サービスジャーニーを使って改善点を見つける</h3>
 <p>次に、まきは視察者がツアーに申し込んでから帰るまでの接点を追ってみた。</p>
@@ -60,14 +63,17 @@ Bloggerタイトル: UXと持続可能性はサービス品質にどう影響す
 <p>この一覧を使うと、「恐竜が現れなかった」という一つの不満にも、複数の改善策が考えられる。</p>
 <p>例えば、恐竜を無理に見せようとするのではなく、観察できる可能性について事前に説明する、見られなかった場合に生態を解説する、運行予定に変更があれば早めに連絡する、といった方法である。</p>
 <p>どれも恐竜の行動そのものを変えるわけではない。しかし、ツアー参加者が抱く期待や不安、得られる理解には影響を与えられる。</p>
-<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">利用時の経験と将来にわたって継続できることを、機能や保証と合わせて考えることを意識して、見学ツアーの運営を見直したいです！</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">よいですね。関係者に確認し、実際の結果から次の改善につなげましょう。</p></div></div></div>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
+<div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">なるほど！　仕事の手順にも、この視点を取り入れてみます。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">社員向けポータルのUI改善では操作時間だけでなく、問い合わせ件数や更新負担も確認します。</p></div></div>
+</div>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>「有用性・保証・UX・持続可能性からサービスを考える」について、サービス運営で特に重視したい考え方はどれでしょうか。</p>
-<ol><li>画面に問題が表示されなければ、利用者への確認は不要である。</li><li>利用時の経験と将来にわたって継続できることを、機能や保証と合わせて考えることを踏まえ、状況に合った判断をする。</li><li>担当者一人の経験だけで決定し、確認記録は残さない。</li></ol>
-<p><strong>正解：2。</strong>ITILの考え方は、利用者への価値、運営の条件、必要な関係者との連携を意識して適用します。安全に関する判断には別途、専門的な基準と適切な責任体制が必要です。</p>
-<h2>まとめ：UXと持続可能性はサービス品質にどう影響する</h2>
-<ul><li>利用時の経験と将来にわたって継続できることを、機能や保証と合わせて考える。</li><li>有用性・保証・UX・持続可能性からサービスを考えるについて、目的と対象、実務での使い方を確認する。</li></ul>
-<p>馬木まきのパーク運営でも、システムが動いているという事実だけで判断は完結しません。関係者の期待、責任、影響を確認し、利用者へ届けたい価値と結びつけることが重要です。</p>
-<p>次回は<strong>「SLAとは？サービスレベルとの違いを恐竜パークで学ぶ」</strong>を取り上げます。</p>
+<p><strong>問題：</strong>予約画面が使えても利用者が迷い続ける場合、何を確認する？</p>
+<ol><li>技術的に正常なら、利用者や運営条件への影響は確認しなくてよい。</li><li>操作のしやすさや案内、利用者体験を調べ、提供を続けられる運営条件も確認する。</li><li>関係者と相談せず、担当者一人の経験だけで決めればよい。</li></ol>
+<p><strong>正解：2。</strong>UXは利用者が経験する全体を見ます。持続可能性も、サービスを続けられるかという別の条件です。 操作のしやすさや案内、利用者体験を調べ、提供を続けられる運営条件も確認する。</p>
+<h2>まとめ</h2>
+<ul><li>操作のしやすさや案内、利用者体験を調べ、提供を続けられる運営条件も確認する。</li><li>UXは利用者が経験する全体を見ます。持続可能性も、サービスを続けられるかという別の条件です。</li><li>社員向けポータルのUI改善では操作時間だけでなく、問い合わせ件数や更新負担も確認します。一時的な満足度向上だけでは持続可能とは限りません。</li></ul>
+<p>言葉だけを覚えるのではなく、利用者の価値と現場の条件に照らして考えることが大切です。運営担当者の視点だけに偏らず、必要な関係者と状況を確認しましょう。</p>
+<p>次回は<strong>「SLAとは？サービスレベルとの違いを恐竜パークで学ぶ」</strong>を学びます。</p>
 <aside><h3>参考情報と注記</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式：ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』を題材にした非公式学習記事です。馬木まき・恐竜型AIとパーク運営の改善演習は独自の架空設定です。映画の権利者・PeopleCertの公認や監修を受けていません。</small></p></aside>
 </article>
