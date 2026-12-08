@@ -1,0 +1,47 @@
+<!-- 記事番号:49
+Bloggerタイトル:RecoveryとResolutionの違いとは？復旧完了の判断
+検索向け説明文:機能の回復と原因の解決、サービス再開の判断を区別する。ITIL 5を恐竜パークの物語でわかりやすく学べます。
+ラベル:ITIL 5,ITIL入門,サービスマネジメント
+元原稿:manuscript/09.md
+状態:編集初稿・個別校閲前／Blogger未投稿
+共通CSS:blog/css/blogger-dialogue.css
+アイキャッチ1枚と本文挿絵2枚は後から制作。未作成画像URLは使わない。
+-->
+<article class="itil5-series-article">
+<p><strong>RecoveryとResolutionの違いとは？復旧完了の判断</strong> ITIL 5（ITIL Version 5）の基本を、恐竜テーマパークの出来事から学びます。今回のテーマでは、機能の回復と原因の解決、サービス再開の判断を区別することが重要です。技術だけでなくサービス利用者や運営の条件も考えましょう。</p>
+<p>馬木まきと恐竜型AIによる会話は、映画を題材にした架空の演習です。実際の業務でも応用できる考え方を、物語から段階的に整理します。</p>
+<h2>物語：恐竜パークで考えてみよう</h2><p>パークを復旧するための操作が、別の設備や現場の人に影響する可能性を考えましょう。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">「RecoveryとResolutionの違いとは？復旧完了の判断」を考えると、どこまで確認すればよいのでしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">機能の回復と原因の解決、サービス再開の判断を区別することが判断の鍵になります。まず関係する人と活動を確かめましょう。</p></div></div></div>
+<!-- 本文挿絵1：RecoveryとResolutionの違いとは？復旧完了の判断と馬木まきのオリジナル場面 -->
+<h2>ITIL 5の考え方を解説</h2><p>機能の回復と原因の解決、サービス再開の判断を区別することを理解するため、関連する専門用語と具体的な活動を見ていきます。</p>
+<h3>復旧（Recovery）と解決（Resolution）と再開を区別する</h3><p>ITIL 5では、<strong>復旧（Recovery）</strong>を、故障した構成アイテムを通常動作へ戻す活動としている。</p>
+<p>一方、<strong>解決（Resolution）</strong>は、インシデントや問題を解決する行動を指す。</p>
+<p>そして、利用者へのサービスを再開できるかどうかは、さらに運営や安全上の条件にも関係する。</p>
+<p>この三つを区別しよう。</p>
+<div class="table-scroll"><table><thead><tr><th>観点</th><th>問い</th><th>例</th></tr></thead><tbody><tr><td>構成アイテムの復旧</td><td>故障した対象は通常動作へ戻ったか</td><td>監視サーバーが正常に動作する</td></tr><tr><td>インシデントの解決</td><td>中断・品質低下の状態が解決したか</td><td>必要な監視サービスを再び利用できる</td></tr><tr><td>サービス提供の再開</td><td>利用者へ提供を始めてよいか</td><td>安全と運営の条件を満たしている</td></tr></tbody></table></div>
+<p>例えば、監視画面のサーバーが起動したとしても、データの更新が止まっていれば、必要な監視サービスはまだ正常とは言えないかもしれない。</p>
+<p>また、監視サービスが使える状態になったとしても、恐竜が危険な区域の外にいるような状況なら、通常の見学ツアーを再開してよいとは言えない。</p>
+<h3>【発展学習】ロールバックはいつでもできるのか</h3>
+<p><strong>ロールバック（Rollback）</strong>は、変更前の状態へ戻すための実務上の方法を指すことがある。</p>
+<p>例えばソフトウェアの設定を変更した後、不具合が発生した場合に、検証済みの以前の設定へ戻す計画を用意することがある。</p>
+<p>しかし、<strong>どの変更も安全に元へ戻せるとは限らない</strong>。</p>
+<p>システムを停止・再起動した後、現場の設備状態が変わってしまっている場合、単純に以前の設定へ戻すだけでは危険が解消しないこともある。</p>
+<p>映画の電源復帰の場面は、この点を考える題材になる。</p>
+<p>元へ戻す操作をする前に、その操作が影響する設備や人の状況を確認できているかが重要なのだ。</p>
+<p>ロールバックは、リリースやテストそのものとは異なる。</p>
+<h3>現場と制御室で確認を合わせる</h3><p>第5章・第8章で扱った協働と可視性は、復電の場面でも重要だ。制御室での成功表示だけでなく、影響を受ける場所に誰がいるか、現場の状態を誰が確認したかを共有し、未確認の項目を残したまま安全を宣言しない。</p>
+<h3>復旧の成功指標と安全の条件</h3><p>バリューチェーンの成功は、作業量だけではなく、各活動が意図する結果で確かめる。第3章で学んだ八つの活動について、<strong>成功を測る指標の例</strong>を示そう。</p>
+<div class="table-scroll"><table><thead><tr><th>活動</th><th>本書独自の指標例</th></tr></thead><tbody><tr><td>Discover</td><td>確認できた重要な利用者要求の割合</td></tr><tr><td>Design</td><td>受入条件の定義漏れ件数</td></tr><tr><td>Acquire</td><td>調達した資源の要求適合率</td></tr><tr><td>Build</td><td>重要なテストの合格率</td></tr><tr><td>Transition</td><td>移行に伴う予期しない停止・性能低下の件数</td></tr><tr><td>Operate</td><td>合意した稼働・性能目標の達成状況</td></tr><tr><td>Deliver</td><td>合意したサービスレベルの達成率</td></tr><tr><td>Support</td><td>インシデントの影響継続時間</td></tr></tbody></table></div>
+<p><strong>これらは活動の違いを学ぶための本書独自の例であり、公式の指標一覧ではない。</strong> 例えばSupportで復旧時間が短くても、影響を受けた利用者への連絡が不十分なら成功とは言い切れない。数値を活動の目的と利用者への価値に照らして評価し、安全上の条件を指標で代替しない。</p>
+<!-- 本文挿絵2：RecoveryとResolutionの違いとは？復旧完了の判断の概念図 -->
+<h2>実際の仕事ではどう使う？</h2><p>業務システムの復旧では、機器が再起動しただけで完了と判断しないことが重要です。外部連携やデータ、権限、利用者の画面まで確認したうえで業務再開の可否を検討します。</p>
+<p>改善する場合は、まず必要な成果を確認し、誰が次の作業をするのかを整理します。対応が完了したときの確認項目を先に決めておけば、途中で誤解が生まれにくくなります。状況が変わったときに見直せるよう、判断の根拠と引継ぎ事項も記録します。</p>
+<h3>【本書独自の演習】馬木まき、スイッチを入れる前に確認する</h3>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">機能の回復と原因の解決、サービス再開の判断を区別することをパークの手順にも取り入れてみます。</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">そうですね。必要な関係者の意見を集め、現実の運用条件を満たせるか確かめましょう。</p></div></div></div>
+<h3>理解度チェック</h3><p><strong>問題：</strong>「RecoveryとResolutionの違いとは？復旧完了の判断」を職場で活用するとき、もっとも適切なのはどれですか。</p>
+<ol><li>作業を完了した担当者の判断だけで、利用者に影響がないと決める。</li><li>機能の回復と原因の解決、サービス再開の判断を区別することを踏まえて、必要な確認や連携を行う。</li><li>不明な事項は記録せず、改善後も結果を調べない。</li></ol><p><strong>正解：2。</strong>ITILは目的に沿ってサービス全体を捉えるための考え方です。安全性に関わる判断には、専門的な安全基準や責任体制が必要です。</p>
+<h2>まとめ</h2><ul><li>機能の回復と原因の解決、サービス再開の判断を区別する。</li><li>「復旧（Recovery）と解決（Resolution）と再開を区別する」の意味を、具体的な運営判断と結びつける。</li><li>「現場と制御室で確認を合わせる」の意味を、具体的な運営判断と結びつける。</li><li>「復旧の成功指標と安全の条件」の意味を、具体的な運営判断と結びつける。</li><li>利用者の価値と現場の制約を両方確かめる。</li></ul>
+<p>馬木まきの演習を通して、どの活動が利用者の成果につながるのかを考えられます。仕事の全体像を見ながら、改善後の結果も確認していきましょう。</p>
+<p>次回は<strong>「バリューストリームとは？仕事を端から端まで見るITIL入門」</strong>です。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>『ジュラシック・パーク』を題材とした非公式の学習記事です。馬木まきとAIによる会話および演習は架空設定です。権利者やPeopleCertによる公認・監修は受けていません。</small></p></aside>
+</article>
