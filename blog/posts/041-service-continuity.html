@@ -1,0 +1,49 @@
+<!-- 記事番号:41
+タイトル:ITサービス継続性とは？危機に備えるための基本
+SEO説明文:重大な混乱の中でも優先すべきサービスを守る準備を行う。ITIL 5を恐竜パークの物語で解説。
+ラベル:ITIL 5,ITIL入門,サービスマネジメント
+元原稿:manuscript/08.md
+状態:編集初稿・個別校閲前／Blogger未投稿
+共通CSS:blog/css/blogger-dialogue.css
+画像:アイキャッチ1枚、本文挿絵2枚の制作・挿入を予定。未作成画像は埋め込まない。
+-->
+<article class="itil5-series-article">
+<p><strong>ITサービス継続性とは？危機に備えるための基本</strong> ITIL 5（ITIL Version 5）の考え方を、映画『ジュラシック・パーク』と馬木まきの運営演習を通じて学びます。今回のポイントは、重大な混乱の中でも優先すべきサービスを守る準備を行うことです。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
+<h2>物語：恐竜パークで何が起こった？</h2><p>暴風雨と施設の停止が重なる島では、来園者の安否と運営システムの復旧を切り分けて考える必要があります。</p><p>ティラノサウルスに襲われた車両の近くで、グラントはレックスとティムを助けようとする。</p>
+<p>横転した車両に取り残された子どもたちを救い出そうとする間にも、巨大な恐竜の脅威は続いている。</p>
+<p>グラントは二人を救出し、危険な場所から離れる。</p>
+<p>しかし、すぐにビジターセンターへ戻れるわけではない。施設から離れた島の中で、彼らは助けを求めながら安全に身を置ける場所を探さなければならない。</p>
+<p>制御室にはコンピューターの情報が集まるが、それだけでグラントたちの状況を把握できるとは限らない。</p>
+<p>今どこにいるのか。けがをしていないか。安全な移動経路は残っているか。</p>
+<p>現場にいる人にしかわからない情報もある。</p>
+<p>さらに、彼らが安全な場所へたどり着けたとしても、その事実が運営側に伝わらなければ、救助や確認は終わらない。</p>
+<p>一人の判断や行動が誰かを助けることはある。しかし、パーク全体で人々を守るには、それだけでは足りない。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">今回の「ITサービス継続性とは？危機に備えるための基本」について、どんな点を確認すればいいですか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">重大な混乱の中でも優先すべきサービスを守る準備を行うことを意識しましょう。状況と関係者の役割を確認するのが出発点です。</p></div></div></div>
+<!-- 本文挿絵1：ITサービス継続性とは？危機に備えるための基本の学習場面。探検家風の馬木まきを描く -->
+<h2>ITIL 5の考え方を解説</h2><p>重大な混乱の中でも優先すべきサービスを守る準備を行うというポイントを踏まえ、言葉の定義と関連する概念を確認します。</p>
+<h3>サービス継続性：すべてを止めずに守れる価値を考える</h3>
+<p>ここからは、これまでの考え方に関連する実務的な応用知識を扱う。</p>
+<p><strong>サービス継続性管理（Service Continuity Management）</strong>は、災害が起きた場合にも、必要なサービスの可用性と性能を十分な水準で維持できるようにする管理プラクティスである。</p>
+<p>「継続性」というと、災害が起きてもすべてのサービスを平常どおり提供し続けることだと思うかもしれない。</p>
+<p>しかし、重要なのは、<strong>何を維持する必要があるのか</strong>を明確にすることだ。</p>
+<p>例えば、人命に危険があるとき、一般向けの見学ツアーを継続することは、適切な目標ではないだろう。</p>
+<p>一方、安否確認、関係者への連絡、必要な救助支援、状況把握といった機能は、可能な範囲で維持・回復したい。</p>
+<div class="table-scroll"><table><thead><tr><th>対象となる機能</th><th>緊急時に考えること</th></tr></thead><tbody><tr><td>通常の見学ツアー</td><td>安全上の判断に従い、提供の中止を検討する</td></tr><tr><td>安否の確認</td><td>誰がどこにいるかを把握できるか</td></tr><tr><td>緊急連絡</td><td>必要な相手へ情報を届けられるか</td></tr><tr><td>運営の状況把握</td><td>どの設備・区域の状態を確認できるか</td></tr><tr><td>必要なデータ・記録</td><td>判断や事後の検証に使える情報を保全できるか</td></tr></tbody></table></div>
+<p>この表も、ITILが正式にパークの安全手順を定めているという意味ではない。</p>
+<p>サービス継続性を考える際には、事業の目的と、停止による影響を分析する必要がある。そこで役立つのが次のBIAである。</p>
+<!-- 本文挿絵2：ITサービス継続性とは？危機に備えるための基本を図解したオリジナル画像を追加 -->
+<h2>実際の仕事ではどう使う？</h2><p>災害対応では、復旧速度だけでなく、従業員と利用者の安全を優先します。限られた人員と通信手段の中で重要なサービスを守る計画が必要です。</p>
+<p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
+<h3>【本書独自の演習】緊急時の役割と連絡を分けて考える</h3><p>次に、まきは第4章で学んだ4つの側面を思い出す。</p>
+<p>緊急時の仕事は、制御室だけで完結しない。</p>
+<div class="table-scroll"><table><thead><tr><th>担当する役割</th><th>主な仕事</th><th>必要な連絡</th></tr></thead><tbody><tr><td>緊急時の調整責任者</td><td>全体の状況を把握し、役割を調整する</td><td>安全・現場・技術・運営</td></tr><tr><td>安全の専門家</td><td>危険を評価し、必要な安全上の判断を行う</td><td>緊急対応・現場・運営</td></tr><tr><td>現場・救助の担当</td><td>専門的手順に基づき人員の確認・支援を行う</td><td>指揮責任者・安全担当</td></tr><tr><td>システム担当</td><td>利用できない機能と技術的な影響を調べる</td><td>安全・運営・現場</td></tr><tr><td>利用者対応担当</td><td>必要な案内と連絡を行う</td><td>運営・現場</td></tr><tr><td>記録・情報担当</td><td>確認済みの事実と時刻を整理する</td><td>全関係者</td></tr></tbody></table></div>
+<p>役割分担を明確にすることは大切だが、現場で危険が差し迫っているときに、必要な専門的緊急措置を遅らせるための表ではない。</p>
+<h3>連絡できない状況も考える</h3>
+<p>通常の通信設備が使えない場合、事前に確認・訓練された代替連絡手段を使えるかを考える。</p>
+<p>ただし、どの通信手段をどの危険区域で使うかは、実際の施設条件や安全設計に依存する。ここでは具体的な避難経路や危険設備の操作方法を示さず、<strong>連絡・所在確認・判断をつなげるという運営上の役割</strong>に焦点を当てる。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">重大な混乱の中でも優先すべきサービスを守る準備を行うことを、運用チェックに入れます。</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">はい。誰に影響するのかを確かめ、必要な情報を残して改善につなげてください。</p></div></div></div>
+<h3>理解度チェック</h3><p><strong>問題：</strong>ITサービス継続性とは？危機に備えるための基本について、正しい判断はどれでしょうか。</p><ol><li>担当者が経験豊富なら、影響の確認は不要である。</li><li>重大な混乱の中でも優先すべきサービスを守る準備を行うことを前提に、目的と影響を確認する。</li><li>異常があっても、記録を残さずに進める。</li></ol><p><strong>答え：2。</strong>ITILは状況と目標に沿った判断を支えるものです。人命や危険設備に関わる場面では専門的な安全基準と責任体制が別途必要です。</p>
+<h2>まとめ</h2><ul><li>重大な混乱の中でも優先すべきサービスを守る準備を行う。</li><li>「サービス継続性：すべてを止めずに守れる価値を考える」を、サービス運営の具体的な判断につなげる。</li><li>利用者への影響と、情報の引継ぎを重視する。</li></ul>
+<p>馬木まきのパーク運営を通して見えてくるのは、技術の正しさだけでなく、どんな価値を誰に届けるのかという問いです。今日の学びを職場のシステムにも当てはめてみてください。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>
+</article>
