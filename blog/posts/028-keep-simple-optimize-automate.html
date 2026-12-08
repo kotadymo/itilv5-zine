@@ -33,20 +33,19 @@ Bloggerタイトル: シンプルにする・最適化する・自動化する�
 <p>自動化そのものの運用設計は、次の第6章で詳しく扱う。</p>
 <!-- 挿絵2：シンプルにする・最適化する・自動化するとは？ITILの原則の概念を表す独自の図解 -->
 <h2>実際の仕事ではどう使う？</h2><p>申請フローを自動化する前に、不要な承認と必須の承認を分けると安全性と効率を両立しやすくなります。</p>
-<p>実際に適用する際は、まず目的と利用者の期待を言葉にします。次に、現時点で確認できた事実とまだ確認できていない事項を分け、誰が対応し、何をもって完了とするかを決めます。さらに、改善後に同じ問題が起きていないかを測ることも忘れないでください。</p>
 <h3>馬木まきの運営演習：転記を減らし、確認を残す</h3>
 <p>まきは点検の担当者と一緒に、開始前の確認、結果の記録、異常を見つけたときの連絡を順に書き出します。記録の書式を一つに揃えれば、同じ時刻や担当名を何度も入力する手間が減ります。そのうえで、担当者が未確認を報告しやすいかも試します。</p>
 <div class="table-scroll"><table><thead><tr><th>見直す仕事</th><th>改善の例</th><th>残す確認</th></tr></thead><tbody><tr><td>受付と転記</td><td>点検の受付番号を一つにして記録を参照する</td><td>担当者と確認時刻の記録</td></tr><tr><td>異常の連絡</td><td>記録に応じて所定の担当者へ通知を送る</td><td>通知を受けて対応を引き継いだ事実</td></tr><tr><td>完了の判断</td><td>未確認項目を一覧で見られるようにする</td><td>現場の専門家による判定と必要な承認</td></tr></tbody></table></div>
 <p>演習では、一部の点検で試して、入力にかかった時間と、担当者が未確認事項を見つけられるかを比較します。通知が届いても受領が確認できない場合は、担当者が別の連絡手段で引き継ぎを行います。専門的な安全評価や承認は、従来どおり必要です。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">必要な価値と安全条件を保ちながら無駄を減らし、最適化した部分を適切に自動化します。 判断の根拠も記録しておきましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">まず、何を実現したいかと、必ず守る条件を整理しましょう。そのうえで、どの作業を自動化すると効果があるか、例外時に誰が判断するかを確かめます。</p></div></div>
 </div>
 <p>例えば社内の利用申請で、同じ社員情報を申請者と承認者がそれぞれ入力している場合は、既存の情報を参照できるようにして転記を減らせます。その後で、承認済みという通知だけを自動化するか検討します。例外申請に同じ方法を使うとリスクがあるなら、先に確認担当と条件を明確にします。改善後は、申請が早く終わるかに加え、必要な承認が記録されるかも確かめます。</p>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>自動化の前に行うべきことは？</p>
-<ol><li>業務の目的と手順を見直し、必要な統制を保つ</li><li>複雑な手順をそのまま高速化する</li><li>安全確認もすべて一律に削減する</li></ol>
-<p><strong>正解：1。</strong>必要な価値と安全条件を保ちながら無駄を減らし、最適化した部分を適切に自動化します。</p>
+<p><strong>問題：</strong>点検記録の重複入力を自動化したい。最初に取る進め方として最も適切なのはどれですか。</p>
+<ol><li>現在の手順をそのまま自動化し、運用後に不要な作業や例外を見直す。</li><li>業務の目的と流れを確認し、不要な作業を減らして必要な統制を残したうえで、適した作業を自動化する。</li><li>申請の種類を問わず同じ承認手順に統一し、承認経路を自動化する。</li></ol>
+<p><strong>正解：2。</strong>まず目的と現状の手順を確認し、価値につながらない作業を減らします。その際、必要な安全確認や承認は残し、効果とリスクを踏まえて自動化する範囲を決めます。現行手順のまま自動化すると無駄や誤りも引き継ぐ可能性があり、申請の種類を問わず承認を一律化すると必要な統制を損なうおそれがあります。</p>
 <h2>まとめ</h2>
 <ul><li>まず目的と手順を整理し、必要な統制を維持する。</li><li>必要な価値と安全条件を保ちながら無駄を減らし、最適化した部分を適切に自動化します。</li><li>申請フローを自動化する前に、不要な承認と必須の承認を分けると安全性と効率を両立しやすくなります。</li></ul>
 <p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>

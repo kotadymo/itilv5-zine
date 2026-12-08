@@ -9,7 +9,7 @@ Bloggerタイトル: インシデント・重大インシデント・災害の�
 -->
 <article class="itil5-series-article">
 <p><strong>今回のテーマは「インシデント・重大インシデント・災害の違いとは？」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
-<h2>物語：恐竜パークで何が起こった？</h2><p>架空の演習では、制御室では小さな設備不良と島全体の危機を同じ「障害」として扱いかけています。まきは、対応体制を切り替える判断条件を確認します。</p><p>車両が止まったまま、雨が降り続いている。</p>
+<h2>物語：恐竜パークで何が起こった？</h2><p>架空の演習で、まきは小さな設備不良と島全体の危機を同じ「障害」として扱いかけます。判断の手掛かりとして、映画の場面を振り返ります。</p><p>車両が止まったまま、雨が降り続いている。</p>
 <p>やがて、ティラノサウルスが柵の向こうから姿を現す。いつもなら人間の見学区域と恐竜の区域を分けるはずの設備は、すでに機能を失っていた。</p>
 <p>ティラノサウルスは柵の外へ出て、停車中の車両に近づいてくる。</p>
 <p>車両の中にいるレックスとティムは恐怖におびえ、懐中電灯の光が恐竜の注意を引いてしまう。</p>
@@ -23,10 +23,10 @@ Bloggerタイトル: インシデント・重大インシデント・災害の�
 <p><strong>サービスの停止が、人命に関わる緊急事態へと変わってしまったのである。</strong></p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">大きな障害なら、全部まとめて災害と呼んでいいですか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">重大インシデントでは事業への影響と緊急の調整が必要かを見ます。災害の判定では、重要な事業機能が使えなくなる期間も確かめます。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">サービスの計画外の中断や品質低下はインシデントです。事業への影響が重大で、すぐに連携して解決する必要があれば、重大インシデントです。災害に当たるかは、突然の計画外の出来事で大きな損害や深刻な損失が生じ、重要な事業機能を事前に定めた最小期間にわたって提供できなくなったかを確かめます。</p></div></div>
 </div>
 <!-- 本文挿絵1：インシデント・重大インシデント・災害の違いとは？の学習場面。探検家風の馬木まきを描く -->
-<h2>ITIL 5の考え方を解説</h2><p>特に大切なのは、<strong>「サービス影響と対応能力を見て危機の性質を理解する」</strong>という視点です。記事のテーマに関係する概念を整理し、パークの状況で確かめていきましょう。</p>
+<h2>ITIL 5の考え方を解説</h2><p>特に大切なのは、<strong>「事象の分類と、必要な対応体制の選択を分けて考える」</strong>という視点です。記事のテーマに関係する概念を整理し、パークの状況で確かめていきましょう。</p>
 <h3>災害：単に規模が大きい障害ではない</h3>
 <p>ITIL 5では、<strong>災害（Disaster）</strong>の定義を学ぶ。</p>
 <p>ここでいう災害は、<strong>組織に大きな損害または深刻な損失をもたらす、突然の計画外の出来事</strong>であり、その結果、<strong>重要な事業機能を、事前に定めた最小期間にわたり提供できなくなる状態</strong>を伴う。</p>
@@ -34,7 +34,7 @@ Bloggerタイトル: インシデント・重大インシデント・災害の�
 <ul><li>突然の計画外の出来事である。</li><li>組織に大きな損害や深刻な損失を生じさせる。</li><li>重要な事業機能が利用できなくなる。</li><li>その停止が、あらかじめ定めた最小期間に及ぶ。</li></ul>
 <h3>インシデント・重大インシデント・災害の違い</h3>
 <p>インシデントはサービスの計画外の中断、またはサービス品質の低下です。そのうち重大な事業影響があり、即時に関係者が調整して解決する必要があるものを、重大インシデントと呼びます。災害は、重要な事業機能の停止と所定の期間にも着目します。</p>
-<div class="table-scroll"><table><thead><tr><th>用語</th><th>判断の中心</th></tr></thead><tbody><tr><td>インシデント</td><td>サービスが計画外に中断・低下したか</td></tr><tr><td>重大インシデント</td><td>重大な事業影響があり、即時の調整が必要か</td></tr><tr><td>災害</td><td>深刻な損害・損失があり、重要事業機能が所定の期間提供できなくなったか</td></tr></tbody></table></div>
+<div class="table-scroll"><table><thead><tr><th>用語</th><th>判断の中心</th></tr></thead><tbody><tr><td>インシデント</td><td>サービスに計画外の中断、または品質の低下があったか</td></tr><tr><td>重大インシデント</td><td>事業への影響が重大で、関係者が直ちに調整して解決する必要があるか</td></tr><tr><td>災害</td><td>突然の計画外の出来事で大きな損害や深刻な損失が生じ、重要な事業機能を事前に定めた最小期間にわたって提供できなくなったか</td></tr></tbody></table></div>
 <p>これらは「小→中→大」の順に並べるだけでは理解できない。</p>
 <p>災害は、単に障害の件数が増えたことではなく、<strong>組織の重要な事業機能が維持できない状況</strong>に注目する。</p>
 <p>パークのように人命への深刻な影響がある場合、一般的な感覚では「大災害」と呼びたくなるだろう。しかし、ITILの正式な災害に分類するには、重要機能の停止範囲と、あらかじめ定められた最小期間などの条件を確認する必要がある。</p>
@@ -49,21 +49,21 @@ Bloggerタイトル: インシデント・重大インシデント・災害の�
 <p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
 <h3>【本書独自の演習】重大インシデントの判断表を作る</h3><p>まきは、通常のITサポートだけでは扱えない状況に気づけるよう、判断材料を整理した。</p>
 <h3>緊急時の評価表（設計例）</h3>
-<div class="table-scroll"><table><thead><tr><th>確認すること</th><th>状況の例</th><th>取り扱い</th></tr></thead><tbody><tr><td>利用者への影響</td><td>車両が停止し移動できない</td><td>インシデントの影響を確認</td></tr><tr><td>事業への影響</td><td>ツアー全体を提供できない</td><td>重大インシデントとしての調整を検討</td></tr><tr><td>人命への危険</td><td>危険区域に人がいる可能性</td><td>専門の緊急・安全対応を最優先</td></tr><tr><td>重要機能の停止</td><td>複数の機能が利用できない</td><td>継続性・復旧の必要性を評価</td></tr><tr><td>災害判定</td><td>重要機能の停止と所定の期間</td><td>事前定義した条件で評価</td></tr><tr><td>原因の状況</td><td>確定していない</td><td>仮説と事実を分けて調査</td></tr></tbody></table></div>
+<div class="table-scroll"><table><thead><tr><th>確認すること</th><th>状況の例</th><th>取り扱い</th></tr></thead><tbody><tr><td>利用者への影響</td><td>車両が停止し移動できない</td><td>インシデントの影響を確認</td></tr><tr><td>事業への影響</td><td>ツアー全体を提供できない</td><td>重大インシデントとしての調整を検討</td></tr><tr><td>人命への危険</td><td>危険区域に人がいる可能性</td><td>専門の緊急・安全対応を最優先</td></tr><tr><td>重要機能の停止</td><td>複数の機能が利用できない</td><td>継続性・復旧の必要性を評価</td></tr><tr><td>災害判定</td><td>大きな損害や深刻な損失と、重要な事業機能の所定期間にわたる停止</td><td>災害の要件を確認</td></tr><tr><td>原因の状況</td><td>確定していない</td><td>仮説と事実を分けて調査</td></tr></tbody></table></div>
 <p><strong>この表にある「災害判定」は、人命対応を開始するための条件ではない</strong>。</p>
 <p>重大な危険があるなら、分類が確定していなくても専門的な対応が必要だ。</p>
 <p>また、インシデントの重大性を単に「影響人数×緊急度」のような数値だけで判断するのではなく、人命、安全上の必須条件、影響範囲、組織の責任などを考える必要がある。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">この考え方を仕事で使うとき、まず何を確かめればいいですか？</p></div></div>
-<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">インシデント、重大インシデント、災害は影響や対応能力の観点で区別します。 判断の根拠も記録しておきましょう。</p></div></div>
+<div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">まず何が使えず、誰やどの業務に影響したかを確認しましょう。人に危険が迫っていれば、分類が決まる前でも専門の担当へ連絡します。通常の要員で対応できるかは、支援や応援を求めるときに確認します。</p></div></div>
 </div>
-<h3>同じ障害でも、対応の枠組みは変わる</h3><p>通常のインシデントは、サービスの計画外の中断や品質低下を扱います。重大インシデントは、ビジネスへの影響が特に大きく、迅速な調整や優先的な対応を必要とするものとして扱われます。一方、災害は、大きな損害や深刻な損失をもたらす突然の計画外の出来事で、重要な事業機能が所定の最小期間にわたり提供できなくなります。通常の対応能力は、どの体制で対応するかを決めるときに確認します。名称を付けること自体が目的ではなく、必要な対応体制を作ることが大切です。</p><p>恐竜パークなら、車両一台の軽微な停止と、複数設備が止まり来園者の安全が脅かされる状況では、初動の優先順位が異なります。どちらも原因の確定を待つだけではなく、影響範囲を確認し、必要な保護と連絡を進めます。重大さの判断基準は組織で事前に定めておき、実際の影響に応じて見直す必要があります。</p>
+<h3>同じ障害でも、対応の枠組みは変わる</h3><p>影響を受けた人や事業機能、対応の緊急性、確保できる要員や代替手段を見て、必要な対応体制を選びます。通常の体制で対処できない場合は、支援の要請や継続性計画の発動を検討します。災害に当たるかは、損害・損失と、重要な事業機能を提供できない期間など、用語の定義に沿って確認します。</p><p>恐竜パークなら、車両一台の軽微な停止と、複数設備が止まり来園者の安全が脅かされる状況では、初動の優先順位が異なります。どちらも原因の確定を待つだけではなく、影響範囲を確認し、必要な保護と連絡を進めます。重大さの判断基準は組織で事前に定めておき、実際の影響に応じて見直す必要があります。</p>
 <h3>理解度チェック</h3>
-<p><strong>問題：</strong>重大インシデントと災害の違いを判断するために確認するのは？</p>
-<ol><li>事業への影響と通常の対応能力で対処できるか</li><li>停止したサーバーの台数だけ</li><li>障害票の文字数</li></ol>
-<p><strong>正解：1。</strong>事業への重大な影響と緊急の調整が必要かを確認します。災害に当たるかは、損害・損失に加え、重要な機能を提供できない期間も判断材料になります。</p>
+<p><strong>問題：</strong>障害の分類と対応体制の選び方について、最も適切な説明はどれでしょうか。</p>
+<ol><li>重大な事業影響があり即時の調整が必要なら重大インシデントとし、通常の担当者で対応できなければ、重要な事業機能の停止期間にかかわらず災害に分類する。</li><li>重大インシデントは重大な事業影響と即時の調整の必要性で判断する。災害では大きな損害や深刻な損失と、重要な事業機能を提供できない所定の最小期間を確認する。通常の対応能力は、体制を選ぶ際の判断材料にする。</li><li>重要な事業機能が所定の期間止まれば、損害や損失の程度を確認する前に災害に分類する。通常の対応能力は、応援を求める際の判断材料にする。</li></ol>
+<p><strong>正解：2。</strong>インシデントはサービスの計画外の中断または品質低下です。重大インシデントは、事業への影響が重大で、直ちに調整して解決する必要があるものです。災害は、突然の計画外の出来事で大きな損害や深刻な損失が起き、重要な事業機能を事前に定めた最小期間にわたり提供できなくなるものです。通常の対応能力は、必要な支援や対応体制を決めるときに確認します。</p>
 <h2>まとめ</h2>
-<ul><li>インシデントはサービスの計画外の中断や品質低下。事業に重大な影響があり直ちに調整して解決する必要がある場合は、重大インシデントに当たる。</li><li>災害の判定では、大きな損害・損失と、重要な事業機能を提供できない期間を確認する。</li><li>必要な緊急対応と継続性計画の発動は、人への影響や確保できる体制も見て判断する。</li></ul>
+<ul><li>インシデントは、サービスの計画外の中断または品質の低下。</li><li>重大インシデントは、事業への影響が重大で、直ちに関係者が調整して解決する必要があるインシデント。</li><li>災害は、突然の計画外の出来事で大きな損害や深刻な損失が生じ、重要な事業機能を事前に定めた最小期間にわたって提供できなくなること。</li><li>対応体制は、人や事業への影響、緊急性、通常の体制で対応できるかを踏まえて選ぶ。</li></ul>
 <p>今回の考え方を、実際のサービスで確認するところから始めましょう。</p>
 <p>次回は<strong>「ITサービス継続性とは？危機に備えるための基本」</strong>を学びます。</p>
 <aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>
