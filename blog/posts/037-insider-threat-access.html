@@ -1,0 +1,52 @@
+<!-- 記事番号:37
+タイトル:内部不正を防ぐには？アクセス権限とリスク管理の基本
+SEO説明文:操作権限を持つことと、許可される行為は同義ではない。ITIL 5を恐竜パークの物語で解説。
+ラベル:ITIL 5,ITIL入門,サービスマネジメント
+元原稿:manuscript/07.md
+状態:編集初稿・個別校閲前／Blogger未投稿
+共通CSS:blog/css/blogger-dialogue.css
+画像:アイキャッチ1枚、本文挿絵2枚の制作・挿入を予定。未作成画像は埋め込まない。
+-->
+<article class="itil5-series-article">
+<p><strong>内部不正を防ぐには？アクセス権限とリスク管理の基本</strong> ITIL 5（ITIL Version 5）の考え方を、映画『ジュラシック・パーク』と馬木まきの運営演習を通じて学びます。今回のポイントは、操作権限を持つことと、許可される行為は同義ではないことです。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
+<h2>物語：恐竜パークで何が起こった？</h2><p>ネドリーによるシステム停止は、ひとつの操作がさまざまな設備の動作に影響することを考えさせます。</p><p>制御室では、アーノルドが正常な状態へ戻そうとする。</p>
+<p>ところが、ネドリーが仕込んだプログラムと秘密のパスワードが、復旧を妨げる。操作した本人に確認しようとしても、ネドリーはもう制御室にいない。</p>
+<p>彼は盗んだ胚を持って暴風雨の中を移動し、船着き場へ向かっている。</p>
+<p>そのため、制御室に残った人々は、何がどこまで影響を受けているのかを確認しながら、復旧する方法を探さなければならない。</p>
+<p>アーノルドは技術者としてシステムを扱える。しかし、すべての操作や設定を、すべての担当者が把握できるわけではない。ネドリーの作った仕組みに依存していた部分が、対応を難しくする。</p>
+<p>ここで、いくつもの問いが生まれる。</p>
+<p>最初に何が停止したのか。どのサービスが使えなくなったのか。今わかっていることは何か。</p>
+<p>復旧を妨げるパスワードは確認できたとしても、それだけで停止したすべての機能の原因を説明できるのだろうか。</p>
+<p>そして、意図的な妨害が起きたとき、通常のソフトウェアの不具合と同じ方法だけで対応できるのだろうか。</p>
+<p>この出来事には、複数の視点がある。</p>
+<p><strong>状態の変化、サービスへの影響、原因や潜在的原因、システムに潜む弱点、そして今後のリスク。</strong></p>
+<p>これらを一つの「システム障害」という言葉でまとめてしまうと、何を調べ、誰が何をすべきかが曖昧になる。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">今回の「内部不正を防ぐには？アクセス権限とリスク管理の基本」について、どんな点を確認すればいいですか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">操作権限を持つことと、許可される行為は同義ではないことを意識しましょう。状況と関係者の役割を確認するのが出発点です。</p></div></div></div>
+<!-- 本文挿絵1：内部不正を防ぐには？アクセス権限とリスク管理の基本の学習場面。探検家風の馬木まきを描く -->
+<h2>ITIL 5の考え方を解説</h2><p>操作権限を持つことと、許可される行為は同義ではないというポイントを踏まえ、言葉の定義と関連する概念を確認します。</p>
+<h3>原因がわかる前からリスクを扱う</h3>
+<p><strong>コスト（Cost）</strong>は、特定の活動・リソース・製品・サービスに費やす金額である。一方、<strong>リスク（Risk）</strong>は、害や損失を生じさせたり、目標の達成を困難にしたりする可能性のある出来事を指す。</p>
+<p>例えば、監視のための追加機器を購入する費用はコスト、担当者の不在で復旧が遅れる可能性はリスクである。ネドリーへの重要操作の集中は、障害が起こる前から評価できたリスクだった。すでに発生した障害の影響と、今後起こり得る出来事を区別し、必要な対策を選ぼう。</p>
+<h3>内部不正は「単なるバグ」ではない</h3>
+<p>ネドリーの行動を、単なるソフトウェアの不具合として扱うと、重要な点を見落とす。</p>
+<p>彼は本来の業務でシステムを扱う立場にあり、その権限を不正な目的に使った。これは、<strong>内部者による不正行為（インサイダー脅威）</strong>を考える題材になる。</p>
+<p>情報セキュリティでよく使われる三つの観点を確認しよう。</p>
+<div class="table-scroll"><table><thead><tr><th>観点</th><th>意味</th><th>考えられる論点</th></tr></thead><tbody><tr><td>機密性</td><td>権限のない相手に情報を開示しない</td><td>研究情報に誰がアクセスできるか</td></tr><tr><td>完全性</td><td>情報・設定が不適切に変更されない</td><td>重要な設定変更をどう制限するか</td></tr><tr><td>可用性</td><td>必要なときに利用できる</td><td>サービス停止の影響をどう抑えるか</td></tr></tbody></table></div>
+<p>ただし、映画でネドリーが盗むのは<strong>物理的に保管された恐竜の胚</strong>であり、デジタルデータそのものを盗み出したと書き換えてはいけない。</p>
+<p>その一方で、胚の保管を支える設備やアクセス制御、システムの設定変更について考えることはできる。</p>
+<h3>権限を持つことと、操作してよいことは違う</h3>
+<p>管理者として操作できるからといって、すべての操作が正当になるわけではない。</p>
+<p>現実のセキュリティ設計では、必要な仕事に権限を限定する「最小権限」、重要な仕事を一人で完結させない「職務分掌」、操作の記録・監視、担当者不在時の正当な引継ぎなどを検討することがある。</p>
+<p>また、不審な操作への対応は、インシデント管理だけでは完結しない場合がある。</p>
+<p>情報の保全、権限の確認、組織的な調査など、セキュリティに関わる専門的な対応も必要になる。</p>
+<p><strong>ITILの用語を理解することと、実際の不正行為を防止するための統制を設計することは関連するが、同じではない。</strong></p>
+<!-- 本文挿絵2：内部不正を防ぐには？アクセス権限とリスク管理の基本を図解したオリジナル画像を追加 -->
+<h2>実際の仕事ではどう使う？</h2><p>社内のサービス障害では、影響が出ている事実と原因の推測を分けて記録します。一時対応で利用者を支えながら、関連部署と原因調査や再発防止策を進めます。</p>
+<p>改善のためには、目的や判断条件を先に示し、担当者ごとの情報を揃えることが有効です。障害や危険が発生している場合は、予想や噂だけで判断せず、確認できた事実と不明点を分けて共有します。状況に応じて専門家や責任者へ連絡し、対応後も結果を確認しましょう。</p>
+<h3>【本書独自の演習】依存関係を確認する</h3><p>制御ソフトウェア、通信、運行、電気柵がどこで依存しているかを図示し、一つの停止がほかの機能に広がる範囲を確かめる。ここでは映画で確認できない接続関係を断定しない。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">操作権限を持つことと、許可される行為は同義ではないことを、運用チェックに入れます。</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">はい。誰に影響するのかを確かめ、必要な情報を残して改善につなげてください。</p></div></div></div>
+<h3>理解度チェック</h3><p><strong>問題：</strong>内部不正を防ぐには？アクセス権限とリスク管理の基本について、正しい判断はどれでしょうか。</p><ol><li>担当者が経験豊富なら、影響の確認は不要である。</li><li>操作権限を持つことと、許可される行為は同義ではないことを前提に、目的と影響を確認する。</li><li>異常があっても、記録を残さずに進める。</li></ol><p><strong>答え：2。</strong>ITILは状況と目標に沿った判断を支えるものです。人命や危険設備に関わる場面では専門的な安全基準と責任体制が別途必要です。</p>
+<h2>まとめ</h2><ul><li>操作権限を持つことと、許可される行為は同義ではない。</li><li>「原因がわかる前からリスクを扱う」を、サービス運営の具体的な判断につなげる。</li><li>「内部不正は「単なるバグ」ではない」を、サービス運営の具体的な判断につなげる。</li><li>利用者への影響と、情報の引継ぎを重視する。</li></ul>
+<p>馬木まきのパーク運営を通して見えてくるのは、技術の正しさだけでなく、どんな価値を誰に届けるのかという問いです。今日の学びを職場のシステムにも当てはめてみてください。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』に着想を得た非公式学習記事です。馬木まきとAIの会話、演習は独自の架空設定であり、権利者による公認・監修を受けていません。</small></p></aside>
+</article>
