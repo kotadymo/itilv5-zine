@@ -1,0 +1,62 @@
+<!-- 記事番号:022
+Bloggerタイトル:バリューストリームとプロセス、PESTLEとは？全体の流れと外部環境
+SEO説明文:業務のつながりと政治・経済・社会など外部の変化を合わせて捉える。映画の物語で学ぶITIL 5入門。
+ラベル:ITIL 5,ITIL入門,サービスマネジメント
+元原稿:manuscript/04.md
+状態:編集用初稿・個別校閲前／Blogger未投稿
+共通CSS:blog/css/blogger-dialogue.css
+アイキャッチ:探検家風の馬木まきを使った「バリューストリームとプロセス、PESTLEとは？全体の流れと外部環境」のオリジナルイラスト
+挿絵:物語1枚・概念図1枚を後から追加。未作成画像のURLは入れない。
+-->
+<article class="itil5-series-article">
+<p><strong>バリューストリームとプロセス、PESTLEとは？全体の流れと外部環境</strong> ITIL 5（ITIL Version 5）を理解するには、用語を暗記するだけでなく、何のためにその考え方を使うのかを知ることが大切です。この記事では、恐竜パークの出来事と日常のIT運用を結びつけながら、業務のつながりと政治・経済・社会など外部の変化を合わせて捉えることを考えます。</p>
+<p>映画の出来事と、馬木まきが運営担当として行う架空の改善演習を分けて紹介します。前回の記事を読んでいなくても大丈夫です。</p>
+<h2>物語：恐竜パークの運営を考えてみよう</h2>
+<p>制御室と飼育区域、さらに島の外の協力組織まで視野を広げます。</p>
+<p>ジュラシック・パークのビジターセンターには、見学ツアーの進行と施設の状態を把握する制御室がある。</p>
+<p>島を訪れた専門家たちが恐竜を見学している間、制御室のモニターには車両の位置や設備の情報が映し出されている。そこには、パークの創設者ジョン・ハモンド、チーフエンジニアのレイ・アーノルド、コンピューターシステムを担当するデニス・ネドリーらがいる。</p>
+<p>三人が同じ部屋にいるからといって、同じ仕事をしているわけではない。</p>
+<p>ハモンドは、自分が作り上げたパークを人々に体験してもらいたいと考えている。視察が順調に進むか、恐竜を見た参加者がどう反応するかに強い関心を持つ。</p>
+<p>アーノルドは、制御室から設備やツアーを見守る技術者だ。目の前の状況を確かめ、システムを実際に運用する役割がある。</p>
+<p>ネドリーは、パークのコンピューターシステムに関わるプログラマーである。設備を動かす仕組みを理解し、ソフトウェアを扱う立場にいる。</p>
+<p>創設者が「こうしたい」と考えていても、技術者がすぐに実現できるとは限らない。画面が正常に見えても、それだけで来園者の安全が十分に確保されているとも限らない。さらに、プログラムを変更できる人がいても、すべての施設の運営判断まで一人で行えるとは限らない。</p>
+<p>制御室にはさまざまな情報が集まっている。しかし、<strong>情報を集めることと、それを使って関係者が適切に判断・行動できることは別</strong>なのである。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">「バリューストリームとプロセス、PESTLEとは？全体の流れと外部環境」というテーマ、どう考えればいいでしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">業務のつながりと政治・経済・社会など外部の変化を合わせて捉えることが大切です。今の状況を整理しましょう。</p></div></div></div>
+<!-- 本文挿絵1：バリューストリームとプロセス、PESTLEとは？全体の流れと外部環境に関するオリジナルの恐竜パーク場面 -->
+<h2>ITIL 5の考え方を解説</h2>
+<p>業務のつながりと政治・経済・社会など外部の変化を合わせて捉えることは、利用者に価値を届けるための判断につながります。まず対象となる活動と責任を確認し、関連する概念を整理します。</p>
+<h3>バリューストリームとプロセス：仕事をつなぐ</h3><p>四つ目の側面は、仕事がどのような順序と連携によって価値へつながるかを見るものである。例えば、暴風雨を知る担当者から運行判断者へ情報が届かず、現場へ中止指示が伝わらなければ、個々の担当者が正しく働いても運営全体は失敗する。流れの分析方法は第10章で扱う。</p>
+<h3>PESTLE：島の外の変化も運営の一部</h3><p>ここまでの4つの側面は、組織の内側だけで決まるものではない。</p>
+<p>外部環境は、製品・サービスを作るときにも、運用するときにも影響する。</p>
+<p>ITIL 5では、4つの側面に影響する外部要因を把握するための考え方として、<strong>PESTLE（ペストル）</strong>を扱う。</p>
+<p>PESTLEは、次の六つの英語の頭文字を並べたものである。</p>
+<div class="table-scroll"><table><thead><tr><th>要因</th><th>英語</th><th>パーク運営で考えられる例</th></tr></thead><tbody><tr><td>政治的</td><td>Political</td><td>事業許認可に関する行政の方針</td></tr><tr><td>経済的</td><td>Economic</td><td>設備や保守にかかる費用、需要の変化</td></tr><tr><td>社会的</td><td>Social</td><td>安全に対する社会の期待、利用者の多様性</td></tr><tr><td>技術的</td><td>Technological</td><td>通信・監視技術の変化、部品の供給終了</td></tr><tr><td>法的</td><td>Legal</td><td>安全・労働・データ保護に関する法令</td></tr><tr><td>環境的</td><td>Environmental</td><td>暴風雨、気候条件、生態系への影響</td></tr></tbody></table></div>
+<p>この表は分析項目の例であり、映画のパークに特定の法律や行政許可が適用されていたという断定ではない。</p>
+<h3>暴風雨は、どの側面へ影響するのか</h3>
+<p>映画に登場する熱帯性の暴風雨は、PESTLEのうち<strong>環境的要因</strong>を考えるわかりやすい題材だ。</p>
+<p>しかし、外部要因の分類ができれば、それで分析が終わるわけではない。</p>
+<p>暴風雨を4つの側面に当てはめると、さまざまな影響が見えてくる。</p>
+<div class="table-scroll"><table><thead><tr><th>側面</th><th>暴風雨の影響を考える例</th></tr></thead><tbody><tr><td>組織と人材</td><td>中止判断者、現場担当者、連絡体制、交代要員</td></tr><tr><td>パートナーとサプライヤー</td><td>外部通信や機器保守の支援体制</td></tr><tr><td>情報とテクノロジー</td><td>気象情報、通信、監視システム、代替手段</td></tr><tr><td>バリューストリームとプロセス</td><td>中止判断、通知、帰還、状況確認の流れ</td></tr></tbody></table></div>
+<p>つまり、<strong>一つの外部要因が、4つの側面すべてに影響する</strong>のである。</p>
+<p>「悪天候はIT部門の担当ではない」として無視すれば、情報システムへの影響や運営に必要な連絡手段まで見落とすおそれがある。</p>
+<p>もちろん、ITILが気象予測や設備の安全基準を代わりに作るわけではない。気象・設備・安全の専門知識に基づく判断を、デジタル製品やサービスの運営につなげることが大切だ。</p>
+<h3>PESTLEはリスク一覧そのものではない</h3>
+<p>PESTLEは、変化し得る外部環境を広く見渡すための分析である。六つの欄に出来事を書けば、自動的にリスクの大きさや対策の優先順位が決まるわけではない。</p>
+<p>例えば「通信機器の調達が難しくなる」という経済的・技術的な変化に気づいたら、具体的に何が停止する可能性があるのか、代替手段はあるのか、どの責任者が検討するのかまで深掘りする必要がある。</p>
+<p>外部環境を把握することと、個別のリスクを評価・対応することは関連していても別の仕事である。</p>
+<!-- 本文挿絵2：バリューストリームとプロセス、PESTLEとは？全体の流れと外部環境の要点を示すオリジナル図解 -->
+<h2>実際の仕事ではどう使う？</h2>
+<p>社内VPNのトラブル一つを取っても、専門家の役割、外部委託、情報の質、問い合わせの流れが関係します。設備だけ直しても利用者の困りごとが残ることがあります。</p>
+<p>目標が不明確なら、最初に利用者が何を実現したいかを尋ねます。問題が発生しているなら、確認できた事実、影響を受ける範囲、担当者、必要な対応を区別します。改善後にどんな変化が起きたかを測れるようにしておくと、次の活動に学びをつなげられます。</p>
+<h3>馬木まきの実践演習：連絡が届くまで確認する</h3><p>情報を送信した記録だけでは、現場が理解し行動できたかはわからない。まきは重要な中止・避難指示について、受信確認と代替連絡方法をあらかじめ決めた。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">業務のつながりと政治・経済・社会など外部の変化を合わせて捉えることを意識して、運営を見直してみます！</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">いいですね。状況に応じて関係者と確認し、より安全で役立つサービスにつなげましょう。</p></div></div></div>
+<h3>理解度チェック</h3>
+<p><strong>問題：</strong>「バリューストリームとプロセス、PESTLEとは？全体の流れと外部環境」を実際のサービス運営に生かすとき、最も適切な考え方はどれでしょうか。</p>
+<ol><li>設備が動いていれば、利用者への影響を確認する必要はない。</li><li>業務のつながりと政治・経済・社会など外部の変化を合わせて捉えることを踏まえて、関係者と状況を確認する。</li><li>決めた手順は状況に関係なく絶対に変えない。</li></ol>
+<p><strong>答え：2。</strong>ITILの考え方は、目的と現状に合わせて適用するものです。重大な安全上の問題がある場合は、別途、専門的な基準や責任体制に従う必要があります。</p>
+<h2>まとめ</h2>
+<ul><li>業務のつながりと政治・経済・社会など外部の変化を合わせて捉える。</li><li>「バリューストリームとプロセス：仕事をつなぐ」の意味を、具体的な判断に結びつける。</li><li>「PESTLE：島の外の変化も運営の一部」の意味を、具体的な判断に結びつける。</li><li>利用者の成果と運営の条件を合わせて確認する。</li></ul>
+<p>馬木まきの経験からわかるように、設備の動作だけではサービスの成功を判断できません。現場の情報を集め、各活動の関係と責任を明らかにして改善へつなげましょう。</p>
+<p>次回は「ITILバリューシステムとは？組織の価値創出を考える」を扱います。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』を学習題材とした非公式記事です。馬木まきとAIの会話・改善演習は架空です。権利者・PeopleCertによる公認や監修は受けていません。</small></p></aside>
+</article>
