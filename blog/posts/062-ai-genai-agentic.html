@@ -1,0 +1,58 @@
+<!-- 記事番号:62
+Bloggerタイトル:AI・生成AI・エージェント型AIの違いとは？
+検索向け説明文:従来のAI、コンテンツ生成、主体的な処理の違いと管理上の注意を知る。ITIL 5を物語でわかりやすく解説。
+ラベル:ITIL 5,ITIL入門,サービスマネジメント
+元原稿:manuscript/12.md
+状態:編集初稿・個別校閲前／Blogger未投稿
+共通CSS:blog/css/blogger-dialogue.css
+アイキャッチ画像1枚と本文挿絵2枚は後から作成する。未作成画像へのリンクなし。
+-->
+<article class="itil5-series-article">
+<p><strong>AI・生成AI・エージェント型AIの違いとは？</strong> ITIL 5（ITIL Version 5）を、映画『ジュラシック・パーク』に着想を得た物語で学びます。今回のポイントは、従来のAI、コンテンツ生成、主体的な処理の違いと管理上の注意を知ることです。専門用語の意味だけでなく、実際の判断にどうつながるかを考えましょう。</p>
+<p>馬木まきの会話とパークの再建活動は本ブログ独自の架空設定です。映画の出来事と区別したうえで、身近なサービス運営の改善に応用します。</p>
+<h2>物語：馬木まきの恐竜パーク運営</h2><p>パークの再建という架空の演習で、AIや開発手法と運営をどう結びつけるかを考えます。</p><p>まきは最初、制御室の監視画面を全面的に新しくすることを考えた。</p>
+<p>もっと大きな画面を用意し、各設備の状態をわかりやすく並べれば、何が起きているかを早く把握できるかもしれない。</p>
+<p>しかし、画面だけを更新しても、ネドリーが起こしたような不正操作を防げるとは限らない。</p>
+<p>センサーを増やしたからといって、恐竜が安全に管理されるとも限らない。</p>
+<p>第1章で学んだ「恐竜がいるだけではサービスにならない！」という言葉が、まきの頭に浮かんだ。</p>
+<p>来園者が求めているのは恐竜の生体そのものではなく、安全に恐竜を観察し、学び、無事に帰るという体験だったはずだ。</p>
+<p>それなら、まず、その体験をどのような条件で提供するかを考えなければならない。</p>
+<p>誰が必要な情報を把握するのか。どの設備を誰が保守するのか。外部の事業者が作ったシステムに問題があったら、誰が連絡を受けるのか。担当者が不在でも、正当な権限を持つ人が必要な仕事を続けられるのか。</p>
+<p>要求を調べる仕事、設計する仕事、人材や製品を確保する仕事、構築する仕事、運用へ引き継ぐ仕事、日々運営する仕事、利用者へ価値を届ける仕事、困ったときに支える仕事。</p>
+<p>まきは、そうした仕事を全体として捉え直すことにした。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">「AI・生成AI・エージェント型AIの違いとは？」について、どんな考え方が必要でしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">従来のAI、コンテンツ生成、主体的な処理の違いと管理上の注意を知ることを押さえ、関係者と確認しながら進めましょう。</p></div></div></div>
+<!-- 本文挿絵1：「AI・生成AI・エージェント型AIの違いとは？」の物語場面。オリジナルキャラクター馬木まきを探検家風衣装で描く -->
+<h2>ITIL 5の考え方を解説</h2><p>従来のAI、コンテンツ生成、主体的な処理の違いと管理上の注意を知ることを理解するために、重要な概念を整理します。</p>
+<h3>AI、GenAI、エージェント型AI、AI成熟度の違い</h3><p>ITIL 5では、AI（人工知能）、AI成熟度、生成AI（GenAI）、エージェント型AIを扱う。</p>
+<p>似た言葉でも意味が異なるため、区別して理解しよう。</p>
+<h3>AI（Artificial Intelligence）</h3>
+<p>AIは、学習、パターンの認識、予測、判断の支援など、通常は人間の知的な仕事と結びつけられる機能をデジタルシステムで行う技術・能力を指す。</p>
+<p>例えば、監視データの変化を分析し、通常と異なる傾向を検出するシステムが考えられる。</p>
+<p>ただし、AIを使えば、どのような未知の状況でも正しく判断できるわけではない。</p>
+<h3>生成AI（Generative AI：GenAI）</h3>
+<p>生成AIは、与えられた指示や情報に基づき、文章、画像、コードなどの新しい出力を生成するAIである。</p>
+<p>例えば、障害票を要約したり、運営担当者へ報告する文章の草案を作ったりできる。</p>
+<p>しかし、もっともらしいが事実と異なる内容を生成することがある。出力の正確さや、参照した情報の状態を確認することが重要だ。</p>
+<h3>エージェント型AI（Agentic AI）</h3>
+<p>エージェント型AIは、合意された範囲や目的の中で、複数の処理やツールの利用を進めるAIの仕組みである。</p>
+<p>例えば、決められた権限内で監視記録を検索し、関連する障害票を探し、担当者へ報告案を準備する仕組みが考えられる。</p>
+<p><strong>自律的に仕事を進められることと、危険な設備を無断で操作してよいことは別</strong>である。実行範囲、承認、監督、例外時の対応を設計する必要がある。</p>
+<h3>AI成熟度（AI Maturity）</h3>
+<p>AI成熟度は、組織がAIをどの程度、効果的・責任ある形で一貫して活用できるかという成熟の程度を示す。</p>
+<p>例えば、試作品が一つ動いている段階と、データ品質、利用者の教育、評価・ガバナンス、監査、継続的改善が整っている段階では、組織の能力が異なる。</p>
+<p><strong>高性能なAIモデルを使っていることだけで、AI成熟度が高いとは言えない</strong>。</p>
+<div class="table-scroll"><table><thead><tr><th>用語</th><th>主な着目点</th><th>再建の学習例</th></tr></thead><tbody><tr><td>AI</td><td>認識、予測、判断支援</td><td>異常候補の検知</td></tr><tr><td>GenAI</td><td>新しい出力の生成</td><td>障害報告の草案</td></tr><tr><td>Agentic AI</td><td>合意された範囲で複数処理を進める</td><td>記録の検索から報告案作成までを連携</td></tr><tr><td>AI成熟度</td><td>組織の責任ある活用能力</td><td>品質・人材・運用・監督が整っているか</td></tr></tbody></table></div>
+<p>これらは互いに排他的な四分類ではない。生成AIを使うエージェント型AIもあり得る。</p>
+<!-- 本文挿絵2：「AI・生成AI・エージェント型AIの違いとは？」を示す独自の概念図 -->
+<h2>実際の仕事ではどう使う？</h2><p>AIによる自動応答や運営画面の改善でも、開発速度だけでなく、安全性、責任、変更の影響を考えます。AIの提案をそのまま危険設備の操作につなげてはいけません。</p>
+<p>実務で取り入れるときは、最初に達成したい成果を言葉にし、利用者と提供者の期待に違いがないかを確かめます。次に現状を記録して、小さく試し、結果を確認します。うまくいかなかった部分を隠さず、次の改善につなげることが重要です。</p>
+<h3>【本書独自の演習】四つの側面で抜けを確かめる</h3><p>第4章の四つの側面を使い、AIの通知を読む担当者、外部サービスの契約と障害対応、データの品質、現場までの連絡・引継ぎを点検する。機能の導入だけで運営が完成したと考えない。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">従来のAI、コンテンツ生成、主体的な処理の違いと管理上の注意を知ることを意識すれば、改善の優先順位も考えやすくなりそうです！</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async"/><div class="dialogue-bubble"><p class="dialogue-message">はい。目指す成果と安全上の条件を分けて、判断の根拠を残しましょう。</p></div></div></div>
+<h3>理解度チェック</h3><p><strong>問題：</strong>「AI・生成AI・エージェント型AIの違いとは？」を実務に応用する際、もっとも適切な考え方はどれでしょうか。</p>
+<ol><li>新しい技術を導入したら、担当者による確認は不要になる。</li><li>従来のAI、コンテンツ生成、主体的な処理の違いと管理上の注意を知ることを踏まえ、実際の成果とリスクを確認する。</li><li>システムの稼働状況だけ見れば、利用者の体験は考えなくてよい。</li></ol>
+<p><strong>正解：2。</strong>ITILはデジタル製品・サービスのマネジメントを改善するための枠組みです。重要な判断では担当者と専門家の責任を明確にし、必要に応じて適切な安全基準や法令にも従います。</p>
+<h2>まとめ</h2><ul><li>従来のAI、コンテンツ生成、主体的な処理の違いと管理上の注意を知る。</li><li>「AI、GenAI、エージェント型AI、AI成熟度の違い」を、運営での判断に結びつける。</li><li>結果を確かめて、次の改善につなぐ。</li></ul>
+<p>馬木まきが学んだのは、技術の導入そのものを目的にしないことです。誰に何を届けたいのか、どんな責任と条件があるのかを考え続けることが、サービスを支えます。</p>
+<p>次回は<strong>「AIはITILのライフサイクルでどう役立つ？」</strong>を考えます。</p>
+<aside><h3>参考情報</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式 ITIL Foundation（Version 5）</a></p><p><small>非公式の学習記事です。映画の権利者およびPeopleCertから公認・監修を受けていません。馬木まきと恐竜型AIの会話と再建演習は独自の架空設定です。</small></p></aside>
+</article>
