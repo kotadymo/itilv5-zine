@@ -1,0 +1,66 @@
+<!--
+記事番号: 007
+Bloggerタイトル: サービス提供者・消費者・ベンダーの違いとは？ITIL 5の役割を解説
+検索向け説明文: サービスを提供する側と利用する側、支援する組織の役割を区別し、それぞれの期待と責任を確認する。ITIL 5を恐竜パークの物語と実務例でやさしく学びます。
+ラベル: ITIL 5, ITIL入門, サービスマネジメント
+元原稿: manuscript/02.md
+制作状態: 初稿・個別校閲前／Blogger未投稿
+共通CSS: blog/css/blogger-dialogue.css
+アイキャッチ制作案: 探検家の服装をした既存デザインの馬木まきが「サービス提供者・消費者・ベンダーの違いとは？ITIL 5の役割を解説」を考える恐竜パークのオリジナルイラスト。
+本文挿絵: 物語シーン1枚、概念説明図1枚。画像本体は未作成。
+編集メモ: 元原稿をテーマ別に再構成したドラフトです。物語の連続性、技術用語、重複、図解は公開前に個別校閲する。
+-->
+<article class="itil5-series-article">
+<p><strong>サービス提供者・消費者・ベンダーの違いとは？ITIL 5の役割を解説</strong> ITIL 5（ITIL Version 5）を学ぶと、言葉の定義だけではなく、何のためにその考え方が必要なのかが重要になります。この記事では恐竜テーマパークの出来事を手掛かりに、サービスを提供する側と利用する側、支援する組織の役割を区別し、それぞれの期待と責任を確認することを、初心者にもわかるように整理します。</p><p>映画の物語と、そこから発展させた馬木まきの架空の運営演習を区別しながら、身近なITサービスにも置き換えて考えていきましょう。</p>
+<h2>物語で考えてみよう：馬木まきの恐竜パーク</h2>
+<p>見学車両から恐竜の姿が見えないとき、運営側と視察者では何を問題と感じるでしょうか。</p>
+<p>ブラキオサウルスを目の当たりにしたアラン・グラント博士たちは、ジュラシック・パークが単なる構想ではないことを知った。絶滅したはずの恐竜が、島の森を歩いている。研究者としての驚きも、これまでの常識が覆される衝撃も大きかった。</p>
+<p>しかし、島に集まった人々が、全員同じ理由で感動していたわけではない。</p>
+<p>パークの創設者ジョン・ハモンドが目指しているのは、世界中の人々を驚かせる夢のテーマパークだ。自分が実現したことを来訪者に見てもらい、パークの素晴らしさを理解してほしいと考えている。</p>
+<p>一方、投資家の代理人である弁護士ドナルド・ジェナーロには、別の関心があった。計画が事業として成立するかどうか、そして安全上の懸念に適切に向き合っているかどうかを確かめる必要がある。だからこそ、専門家による現地での視察が行われることになった。</p>
+<p>同行する古生物学者のグラント、古植物学者のエリー・サトラー、数学者のイアン・マルコムも、立場によって気になる点が違う。グラントやエリーは実際の生物を目の前にして、研究者としての疑問を抱く。マルコムは、これほど複雑で予測しきれないものを、本当に人間が制御できるのかと懸念する。</p>
+<p>ハモンドにとって「素晴らしい恐竜を見せられること」は、計画の成功を示す大きな証拠だろう。しかし、視察する側にとっては、「恐竜がいること」と「安心して運営できること」は別の問いだった。</p>
+<p>同じ施設を見ていても、求めるものが違えば、成功の判断も変わる。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">今回のテーマは「サービスを提供する組織、使う組織、作る組織」ですね。どこから考えればいいのでしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">サービスを提供する側と利用する側、支援する組織の役割を区別し、それぞれの期待と責任を確認することが大切です。パークの状況を一つずつ整理してみましょう。</p></div></div></div>
+<!-- 挿絵1：サービス提供者・消費者・ベンダーの違いとは？ITIL 5の役割を解説を恐竜パークの場面で示すオリジナルイラスト。既存の探検家風の馬木まきを使用 -->
+<h2>ITIL 5の考え方を解説</h2>
+<p>サービスを提供する側と利用する側、支援する組織の役割を区別し、それぞれの期待と責任を確認することは、サービスを構築・運営するうえで重要な観点です。ここでは専門用語を、何を判断するためのものかに着目して説明します。</p>
+<h3>サービスを提供する組織、使う組織、作る組織</h3>
+<p>第1章では、製品とサービスの違いや、サービスを通じて価値を共創する考え方を学んだ。次に理解したいのは、<strong>その価値を誰と誰が一緒に生み出すのか</strong>という点である。</p>
+<p>ITIL 5では、サービス関係（Service Relationship）を、サービスプロバイダとサービス消費者の協力関係として捉える。ここには、サービスの提供だけでなく、消費者による利用や、双方による関係のマネジメントも含まれる。</p>
+<p>まず、関係者の役割を整理しよう。</p>
+<div class="table-scroll"><table><thead><tr><th>役割</th><th>基本的な意味</th><th>パークを例にした考え方</th></tr></thead><tbody><tr><td>組織（Organization）</td><td>目標を達成するため、役割・権限・関係を持つ人や集団</td><td>パークの運営組織</td></tr><tr><td>サービスプロバイダ（Service Provider）</td><td>サービスの提供・サポートに責任を持つ組織</td><td>見学ツアーの運営組織</td></tr><tr><td>サービス消費者（Service Consumer）</td><td>サービスを受け、利用する側の組織・役割</td><td>視察ツアーを利用する側</td></tr><tr><td>デジタル製品ベンダー（Digital Product Vendor）</td><td>デジタル製品と関連サービス提供物の開発・継続的改善を担う組織</td><td>車両制御・監視ソフトウェアを開発する組織を想定した場合</td></tr></tbody></table></div>
+<p>ここで注意したいのは、<strong>「ベンダー＝機器を売る業者」という意味だけではない</strong>ことだ。ITIL 5のデジタル製品ベンダーには、デジタル製品を作り、継続して改善する役割がある。パークのソフトウェア開発が外部組織によるものか、運営組織の内部によるものかは、映画の描写だけでは一律に決められない。上表のベンダーの行は、役割を理解するための想定例である。</p>
+<p>また、ある組織が別のサービスの提供者であると同時に、ほかのサービスを購入・利用する消費者になることもある。パーク運営組織は来園者にツアーを提供しながら、自らは通信サービスや機器保守サービスを利用する側にもなり得る。</p>
+<h3>スポンサー・顧客・ユーザーの違い</h3>
+<p>サービス消費者の側には、特に重要な三つの役割がある。</p>
+<ul><li><strong>スポンサー（Sponsor）：</strong> サービス消費に使う予算を承認する役割。</li><li><strong>顧客（Customer）：</strong> 製品・サービスの要件を定め、その利用から得られる成果に責任を持つ役割。</li><li><strong>ユーザー（User）：</strong> 実際にサービスを利用する役割。</li></ul>
+<p>これらは<strong>人の肩書きではなく役割</strong>である。同じ人が複数の役割を兼ねることもあれば、別々の人が担当することもある。</p>
+<p>たとえば、学校が生徒向けにクラウド教材を導入する場合を考えてみよう。予算を承認する管理職、教材に求める機能や学習上の成果を定める教員、実際に使う生徒では、関わり方が異なる。全員を単に「お客様」と呼んでしまうと、誰の要望を聞くべきかが曖昧になる。</p>
+<p>パークに置き換える場合も、映画の人物を機械的に当てはめてはいけない。ジェナーロは投資家の代理人として計画を確認する立場であって、映画から「ITIL上のスポンサーとして見学サービスの予算を承認した」とまでは言えない。また、専門家の視察参加者と、将来チケットを購入する一般来園者は同一の利用者グループではない。</p>
+<p>本書の<strong>開園前視察ツアーを設計する演習</strong>では、次のように役割を割り当てると整理しやすい。</p>
+<div class="table-scroll"><table><thead><tr><th>役割</th><th>開園前視察ツアーでの設定例</th></tr></thead><tbody><tr><td>スポンサー</td><td>視察実施の予算を承認する担当者</td></tr><tr><td>顧客</td><td>視察の目的、必要な安全情報、評価結果の条件を定める責任者</td></tr><tr><td>ユーザー</td><td>見学車両に乗る視察者</td></tr><tr><td>プロバイダ</td><td>ツアーを計画・運営・支援するパーク側の組織</td></tr></tbody></table></div>
+<p>この役割分担はITILの説明のために設計したもので、映画の登場人物が実際にこのような契約や役割分担を定めていたことを示すものではない。</p>
+<!-- 挿絵2：サービス提供者・消費者・ベンダーの違いとは？ITIL 5の役割を解説の概念・流れ・関係を示す図解。映画のロゴや公式図版を転載しない -->
+<h2>実際の仕事ではどう使う？</h2>
+<p>社内のシステム管理でも、利用者、費用を負担する担当者、外部ベンダーが同じ目的を持つとは限りません。立場ごとの期待を聞き、提供内容や連絡経路を文書化しておくことが重要です。</p>
+<p>この考え方を使うときは、最初に「誰が何を達成したいか」を確認し、観測できる事実と未確認の仮説を分けることが役立ちます。小さな改善でも、責任者、対応の順番、成果の確認方法を決めると継続しやすくなります。</p>
+<h3>馬木まきの運営演習：馬木まき、開園前視察ツアーの「約束」を整理する</h3>
+<p><strong>【本書独自の演習】</strong> 第1章で開園前視察ツアーの目的を整理した馬木まきは、次に「誰が、何を期待し、どこまでがパークの責任なのか」を明確にすることにした。</p>
+<p>まず、視察者から次のような声が上がったと想定する。</p>
+<ul><li>安全上の疑問があったら、その場で説明を受けたい。</li><li>必要な恐竜の観察ができないときは、その理由を知りたい。</li><li>動物の状態や天候によって予定が変わるなら、早めに伝えてほしい。</li><li>見学後に、確認できたことと未確認のことを整理したい。</li></ul>
+<p>まきは、運営上の都合だけで判断せず、視察目的と結びつけてサービス内容を整理する。</p>
+<div class="table-scroll"><table><thead><tr><th>項目</th><th>開園前視察ツアーの設計案</th></tr></thead><tbody><tr><td>対象</td><td>事前に承認された視察者</td></tr><tr><td>期待する成果</td><td>パークの仕組み・体験・安全上の課題を理解する</td></tr><tr><td>主な提供内容</td><td>見学車両、運営説明、状態確認、質疑応答</td></tr><tr><td>事前説明</td><td>見学範囲、予定変更条件、緊急連絡方法</td></tr><tr><td>品質の確認</td><td>車両の提供状況、案内の理解度、質問への対応</td></tr><tr><td>中止・変更の判断</td><td>天候、設備、動物の状態、専門家の安全判断</td></tr><tr><td>視察後の対応</td><td>結果の整理、未解決事項の共有、改善案の検討</td></tr></tbody></table></div>
+<p>この時点で重要なのは、<strong>「恐竜が必ず見られる」と安易に約束しないこと</strong>である。動物の行動には予測できない部分がある。だからこそ、観察できない場合の説明や代替的な学習機会なども検討しておく。</p>
+<p>また、物理的な安全要件を単純なサービス稼働率の数値に置き換えない。設備や動物のリスクについては、専門家の判断と所定の安全基準を別途満たす必要がある。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">サービスを提供する側と利用する側、支援する組織の役割を区別し、それぞれの期待と責任を確認することを意識して、見学ツアーの運営を見直したいです！</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">よいですね。関係者に確認し、実際の結果から次の改善につなげましょう。</p></div></div></div>
+<h3>理解度チェック</h3>
+<p><strong>問題：</strong>「サービスを提供する組織、使う組織、作る組織」について、サービス運営で特に重視したい考え方はどれでしょうか。</p>
+<ol><li>画面に問題が表示されなければ、利用者への確認は不要である。</li><li>サービスを提供する側と利用する側、支援する組織の役割を区別し、それぞれの期待と責任を確認することを踏まえ、状況に合った判断をする。</li><li>担当者一人の経験だけで決定し、確認記録は残さない。</li></ol>
+<p><strong>正解：2。</strong>ITILの考え方は、利用者への価値、運営の条件、必要な関係者との連携を意識して適用します。安全に関する判断には別途、専門的な基準と適切な責任体制が必要です。</p>
+<h2>まとめ：サービス提供者・消費者・ベンダーの違いとは</h2>
+<ul><li>サービスを提供する側と利用する側、支援する組織の役割を区別し、それぞれの期待と責任を確認する。</li><li>サービスを提供する組織、使う組織、作る組織について、目的と対象、実務での使い方を確認する。</li></ul>
+<p>馬木まきのパーク運営でも、システムが動いているという事実だけで判断は完結しません。関係者の期待、責任、影響を確認し、利用者へ届けたい価値と結びつけることが重要です。</p>
+<p>次回は<strong>「ITILの有用性と保証とは？役に立つことと安心して使えること」</strong>を取り上げます。</p>
+<aside><h3>参考情報と注記</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式：ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』を題材にした非公式学習記事です。馬木まき・恐竜型AIとパーク運営の改善演習は独自の架空設定です。映画の権利者・PeopleCertの公認や監修を受けていません。</small></p></aside>
+</article>
