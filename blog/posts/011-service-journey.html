@@ -1,0 +1,65 @@
+<!--
+記事番号: 011
+Bloggerタイトル: サービスジャーニーとは？利用者の体験を最初から最後まで考える
+検索向け説明文: 利用前の期待から利用後の支援までをつなぎ、体験の切れ目を探す。ITIL 5を恐竜パークの物語と実務例でやさしく学びます。
+ラベル: ITIL 5, ITIL入門, サービスマネジメント
+元原稿: manuscript/02.md
+制作状態: 初稿・個別校閲前／Blogger未投稿
+共通CSS: blog/css/blogger-dialogue.css
+アイキャッチ制作案: 探検家の服装をした既存デザインの馬木まきが「サービスジャーニーとは？利用者の体験を最初から最後まで考える」を考える恐竜パークのオリジナルイラスト。
+本文挿絵: 物語シーン1枚、概念説明図1枚。画像本体は未作成。
+編集メモ: 元原稿をテーマ別に再構成したドラフトです。物語の連続性、技術用語、重複、図解は公開前に個別校閲する。
+-->
+<article class="itil5-series-article">
+<p><strong>サービスジャーニーとは？利用者の体験を最初から最後まで考える</strong> ITIL 5（ITIL Version 5）を学ぶと、言葉の定義だけではなく、何のためにその考え方が必要なのかが重要になります。この記事では恐竜テーマパークの出来事を手掛かりに、利用前の期待から利用後の支援までをつなぎ、体験の切れ目を探すことを、初心者にもわかるように整理します。</p><p>映画の物語と、そこから発展させた馬木まきの架空の運営演習を区別しながら、身近なITサービスにも置き換えて考えていきましょう。</p>
+<h2>物語で考えてみよう：馬木まきの恐竜パーク</h2>
+<p>見学車両から恐竜の姿が見えないとき、運営側と視察者では何を問題と感じるでしょうか。</p>
+<p>ブラキオサウルスを目の当たりにしたアラン・グラント博士たちは、ジュラシック・パークが単なる構想ではないことを知った。絶滅したはずの恐竜が、島の森を歩いている。研究者としての驚きも、これまでの常識が覆される衝撃も大きかった。</p>
+<p>しかし、島に集まった人々が、全員同じ理由で感動していたわけではない。</p>
+<p>パークの創設者ジョン・ハモンドが目指しているのは、世界中の人々を驚かせる夢のテーマパークだ。自分が実現したことを来訪者に見てもらい、パークの素晴らしさを理解してほしいと考えている。</p>
+<p>一方、投資家の代理人である弁護士ドナルド・ジェナーロには、別の関心があった。計画が事業として成立するかどうか、そして安全上の懸念に適切に向き合っているかどうかを確かめる必要がある。だからこそ、専門家による現地での視察が行われることになった。</p>
+<p>同行する古生物学者のグラント、古植物学者のエリー・サトラー、数学者のイアン・マルコムも、立場によって気になる点が違う。グラントやエリーは実際の生物を目の前にして、研究者としての疑問を抱く。マルコムは、これほど複雑で予測しきれないものを、本当に人間が制御できるのかと懸念する。</p>
+<p>ハモンドにとって「素晴らしい恐竜を見せられること」は、計画の成功を示す大きな証拠だろう。しかし、視察する側にとっては、「恐竜がいること」と「安心して運営できること」は別の問いだった。</p>
+<p>同じ施設を見ていても、求めるものが違えば、成功の判断も変わる。</p>
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">今回のテーマは「サービスジャーニーは、利用者が車両に乗る前から始まる」ですね。どこから考えればいいのでしょうか？</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">利用前の期待から利用後の支援までをつなぎ、体験の切れ目を探すことが大切です。パークの状況を一つずつ整理してみましょう。</p></div></div></div>
+<!-- 挿絵1：サービスジャーニーとは？利用者の体験を最初から最後まで考えるを恐竜パークの場面で示すオリジナルイラスト。既存の探検家風の馬木まきを使用 -->
+<h2>ITIL 5の考え方を解説</h2>
+<p>利用前の期待から利用後の支援までをつなぎ、体験の切れ目を探すことは、サービスを構築・運営するうえで重要な観点です。ここでは専門用語を、何を判断するためのものかに着目して説明します。</p>
+<h3>サービスジャーニーは、利用者が車両に乗る前から始まる</h3>
+<p>見学ツアーは、車両の乗車から降車までの時間だけで完結するのだろうか。</p>
+<p>実際には、参加者は島へ来る前からパークについて期待を抱いている。来訪の案内を受け取り、参加条件を確認し、当日の説明を聞き、ツアーを体験し、その後に評価や感想を伝えることもある。</p>
+<p>ITILの<strong>サービスジャーニー（Service Journey）</strong>は、サービス関係の中で、提供者と消費者の組織がそれぞれの役割を果たすために行う活動と相互作用の全体を捉える概念である。</p>
+<p>ここで大切なのは、単に「ユーザーがどう感じたか」の時間順の一覧ではなく、<strong>提供側と利用側の活動や接点を一緒に考える</strong>ことだ。UXを把握することは重要だが、ジャーニーの全体像には準備や合意、運用、振り返りなども関係する。</p>
+<p>開園前視察ツアーのジャーニーを設計するなら、次のように整理できる。</p>
+<div class="table-scroll"><table><thead><tr><th>段階</th><th>利用する側の行動</th><th>パーク側の行動・接点</th></tr></thead><tbody><tr><td>事前準備</td><td>視察目的を伝え、必要な情報を確認する</td><td>参加条件・ツアー内容を案内する</td></tr><tr><td>受け入れ</td><td>集合し、説明を聞く</td><td>移動ルール・緊急時の連絡方法を説明する</td></tr><tr><td>ツアー中</td><td>恐竜を観察し、質問する</td><td>車両を運行し、状況を監視する</td></tr><tr><td>予定変更時</td><td>追加説明や支援を求める</td><td>安全を判断し、代替案や中止を伝える</td></tr><tr><td>終了後</td><td>感想や課題を共有する</td><td>評価結果を整理し、改善に反映する</td></tr></tbody></table></div>
+<p>この表はジャーニーを考えるための設計案であり、映画でこの通りの受入れ手続きが行われたことを示すものではない。</p>
+<h3>トリケラトプスの場面からわかること</h3>
+<p>病気のトリケラトプスとの遭遇では、参加者が予定どおり車内にとどまらず、専門家が獣医の調査に加わるという変化が起こった。</p>
+<p>この出来事から考えるべきなのは、「予定外の行動だから全部禁止する」という単純な結論ではない。予定外の行動や状況が生じたとき、誰が安全を確認し、誰が判断を伝え、どのようにツアーを再開・変更するかという接点の設計である。</p>
+<p>サービスジャーニーを見渡せば、車両の走行だけを管理していては見落としてしまう部分を把握できる。</p>
+<h3>サービス要求とインシデントを混同しない</h3>
+<p>最後に、ツアーの利用者が運営側に何かを頼んだ場合を考えてみよう。</p>
+<p>ITILの<strong>サービス要求（Service Request）</strong>は、ユーザーまたはその権限を持つ代理人からの要求であり、通常のサービス提供の一部としてあらかじめ合意されたサービス活動を開始するものである。</p>
+<p>たとえばパークが「車いすに対応した車両への変更申込み」や「案内資料の追加提供」を通常のメニューとして用意していた場合、その申込みはサービス要求に当たり得る。</p>
+<p>一方で、「ツアー車両が故障して動かない」「通信が切れた」という連絡は、通常のサービスが中断した可能性を示すものであり、インシデントとしての対応が必要になる。恐竜が危険な区域に近づいたという報告も、あらかじめ定めた通常の申込みとして処理するのではなく、状況に応じて安全管理や緊急対応を優先する。</p>
+<div class="table-scroll"><table><thead><tr><th>利用者からの連絡</th><th>想定する扱い</th><th>考え方</th></tr></thead><tbody><tr><td>案内資料を追加でほしい</td><td>サービス要求</td><td>事前に定めた提供メニューなら通常の依頼</td></tr><tr><td>車いす対応車両へ変更したい</td><td>サービス要求の候補</td><td>変更受付を標準メニューとして定めている場合</td></tr><tr><td>走行中に車両が停止した</td><td>インシデントの候補</td><td>サービスの予期しない中断</td></tr><tr><td>見学区域で危険を感じた</td><td>安全上の報告・緊急対応</td><td>人命保護や危険評価が最優先</td></tr></tbody></table></div>
+<p>単に「ユーザーが何かを頼んだら、すべてサービス要求」と考えるのは誤りである。<strong>その依頼が、合意済みの通常のサービス活動かどうか</strong>が重要な区別になる。</p>
+<p>映画には、ITILのサービス要求管理に相当する受付窓口やチケット処理の描写はない。以下の実践編では、馬木まきがそうした仕組みを設計するとしたらどうするかを考える。</p>
+<!-- 挿絵2：サービスジャーニーとは？利用者の体験を最初から最後まで考えるの概念・流れ・関係を示す図解。映画のロゴや公式図版を転載しない -->
+<h2>実際の仕事ではどう使う？</h2>
+<p>社内のシステム管理でも、利用者、費用を負担する担当者、外部ベンダーが同じ目的を持つとは限りません。立場ごとの期待を聞き、提供内容や連絡経路を文書化しておくことが重要です。</p>
+<p>この考え方を使うときは、最初に「誰が何を達成したいか」を確認し、観測できる事実と未確認の仮説を分けることが役立ちます。小さな改善でも、責任者、対応の順番、成果の確認方法を決めると継続しやすくなります。</p>
+<h3>馬木まきの運営演習：馬木まき、期待の違いに気づく</h3>
+
+<div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話"><div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">利用前の期待から利用後の支援までをつなぎ、体験の切れ目を探すことを意識して、見学ツアーの運営を見直したいです！</p></div></div><div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">よいですね。関係者に確認し、実際の結果から次の改善につなげましょう。</p></div></div></div>
+<h3>理解度チェック</h3>
+<p><strong>問題：</strong>「サービスジャーニーは、利用者が車両に乗る前から始まる」について、サービス運営で特に重視したい考え方はどれでしょうか。</p>
+<ol><li>画面に問題が表示されなければ、利用者への確認は不要である。</li><li>利用前の期待から利用後の支援までをつなぎ、体験の切れ目を探すことを踏まえ、状況に合った判断をする。</li><li>担当者一人の経験だけで決定し、確認記録は残さない。</li></ol>
+<p><strong>正解：2。</strong>ITILの考え方は、利用者への価値、運営の条件、必要な関係者との連携を意識して適用します。安全に関する判断には別途、専門的な基準と適切な責任体制が必要です。</p>
+<h2>まとめ：サービスジャーニーとは</h2>
+<ul><li>利用前の期待から利用後の支援までをつなぎ、体験の切れ目を探す。</li><li>サービスジャーニーは、利用者が車両に乗る前から始まるについて、目的と対象、実務での使い方を確認する。</li>
+<li>サービス要求とインシデントを混同しないについて、目的と対象、実務での使い方を確認する。</li></ul>
+<p>馬木まきのパーク運営でも、システムが動いているという事実だけで判断は完結しません。関係者の期待、責任、影響を確認し、利用者へ届けたい価値と結びつけることが重要です。</p>
+<p>次回は<strong>「ITIL 5の8つのライフサイクル活動とは？全体像を一覧で解説」</strong>を取り上げます。</p>
+<aside><h3>参考情報と注記</h3><p><a href="https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil-5-foundation-version-50-4154" target="_blank" rel="noopener noreferrer">PeopleCert公式：ITIL Foundation（Version 5）</a></p><p><small>映画『ジュラシック・パーク』を題材にした非公式学習記事です。馬木まき・恐竜型AIとパーク運営の改善演習は独自の架空設定です。映画の権利者・PeopleCertの公認や監修を受けていません。</small></p></aside>
+</article>
