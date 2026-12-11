@@ -12,18 +12,9 @@ Bloggerタイトル: 【ITIL5】BIAとは？事業影響分析で復旧優先順
 <article class="itil5-series-article">
 <p><strong>今回のテーマは「BIAとは？事業影響分析で復旧優先順位を決める」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
 <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/itil5/images/itil5-042.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="ITIL 5 第042話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/itil5/images/itil5-042.webp"/></a></div>
-<h2>物語：恐竜パークで何が起こった？</h2><p>映画では、車両や電気設備の停止が人命に関わる事態へ発展しました。ここからは、この場面をもとにした架空の演習として、まきが業務の依存関係を洗い出します。</p><p>ビジターセンターでは、創設者ジョン・ハモンドが孫たちの身を案じている。</p>
-<p>ハモンドはロバート・マルドゥーンに救助を指示し、エリー・サトラーも同行する。</p>
-<p>二人は車両が襲われた場所へ向かい、生存者を探す。</p>
-<p>そこで、負傷していたマルコムを発見し、救助する。</p>
-<p>しかし、グラントと子どもたちは見つからない。</p>
-<p>ティラノサウルスが再び近づく危険もあり、二人はその場にとどまり続けることができず、マルコムを連れて離れなければならなくなる。</p>
-<p>結果として、グラントと子どもたちが生き延びていることを、制御室の人々がすぐに確かめられる状況にはならない。</p>
-<p>ここには、異なる仕事を担う人々が登場する。</p>
-<ul><li>制御室では、アーノルドがシステムの復旧を試みている。</li><li>ハモンドは、現場の状況を知り、救助を進めたいと考えている。</li><li>マルドゥーンとエリーは、現場へ向かって負傷者を救助する。</li><li>グラントは、目の前にいる子どもたちを守りながら行動する。</li></ul>
-<p>全員が同じ場所にいて、同じ情報を持っているわけではない。</p>
-<p><strong>復旧の作業、捜索、人命の保護、関係者への連絡は、それぞれ異なる仕事でありながら、互いに関係している。</strong></p>
-<p>なお、映画では、これらの人々が統一されたITILの指揮体系や手順に従って行動したとは描かれていない。見えているのは、予想外の事態の中で人々ができることを探し、危険に向き合う姿だ。</p>
+<h2>物語：救助・連絡・設備復旧のどれを優先する？</h2>
+<p>映画では、ハモンドがマルドゥーンに救助を指示し、エリーとともに車両の襲撃現場へ向かいます。負傷したマルコムは見つかりましたが、グラントと子どもたちの所在はまだ分かりません。制御室ではアーノルドが復旧作業を進めています。</p>
+<p>まきはこの異なる仕事を題材に、事業影響分析（BIA）の架空の演習を始めます。救助に必要な連絡が途絶えたら誰が困るのか、復旧を待てる業務と待てない機能は何か。費用が高い設備から直すのでなく、利用者や人命への影響と、各業務の依存関係を関係者と確かめる必要があります。映画にITILのBIAが存在したという設定ではありません。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">どの設備から直すか、値段が高い順に決めればいいですか？</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">BIAでは停止が業務や利用者に与える影響を分析し、復旧優先順位の判断に使います。</p></div></div>
