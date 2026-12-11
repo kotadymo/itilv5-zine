@@ -12,15 +12,9 @@ Bloggerタイトル: 【ITIL5】ITサービス継続性とは？危機に備え�
 <article class="itil5-series-article">
 <p><strong>今回のテーマは「ITサービス継続性とは？危機に備えるための基本」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
 <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/itil5/images/itil5-041.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="ITIL 5 第041話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/itil5/images/itil5-041.webp"/></a></div>
-<h2>物語：恐竜パークで何が起こった？</h2><p>映画では、車両の停止と人命に関わる危険が描かれます。ここから先は、その場面をもとに、まきが優先して守る機能を考える架空の演習です。</p><p>ティラノサウルスに襲われた車両の近くで、グラントはレックスとティムを助けようとする。</p>
-<p>横転した車両に取り残された子どもたちを救い出そうとする間にも、巨大な恐竜の脅威は続いている。</p>
-<p>グラントは二人を救出し、危険な場所から離れる。</p>
-<p>しかし、すぐにビジターセンターへ戻れるわけではない。施設から離れた島の中で、彼らは助けを求めながら安全に身を置ける場所を探さなければならない。</p>
-<p>制御室にはコンピューターの情報が集まるが、それだけでグラントたちの状況を把握できるとは限らない。</p>
-<p>今どこにいるのか。けがをしていないか。安全な移動経路は残っているか。</p>
-<p>現場にいる人にしかわからない情報もある。</p>
-<p>さらに、彼らが安全な場所へたどり着けたとしても、その事実が運営側に伝わらなければ、救助や確認は終わらない。</p>
-<p>一人の判断や行動が誰かを助けることはある。しかし、パーク全体で人々を守るには、それだけでは足りない。</p>
+<h2>物語：救助に必要な機能を、何から守る？</h2>
+<p>前話で見た車両への襲撃の後、グラントはレックスとティムを連れて危険な場所を離れます。しかし制御室は彼らの所在をすぐには把握できず、復旧させた設備だけで全員の安全が確認できるわけではありません。</p>
+<p>まきは映画を手掛かりにした架空の継続性演習で、救助の連絡、現場の所在確認、代替通信、設備の運用を別々の機能として整理します。「全部のシステムを同時に復旧する」案では、もっとも重要な仕事が後回しになるかもしれない。利用できない機能を前提に、何を守り、どの代替手段で続けるかを考えます。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">全部のシステムを一気に復旧する計画じゃだめなんですか？</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">継続性管理では、重要なサービスと代替方法、許容できる中断を整理します。</p></div></div>
