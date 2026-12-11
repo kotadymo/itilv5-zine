@@ -13,14 +13,9 @@ Bloggerタイトル: 【ITIL5】テストの種類と受入基準とは？本番
 <p><strong>今回のテーマは「テストの種類と受入基準とは？本番復旧前の確認」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p>
 <p>馬木まきと恐竜型AIによる会話は、映画を題材にした架空の演習です。実際の業務でも応用できる考え方を、物語から段階的に整理します。</p>
 <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/itil5/images/itil5-048.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="ITIL 5 第048話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/itil5/images/itil5-048.webp"/></a></div>
-<h2>物語：恐竜パークで考えてみよう</h2><p>映画では、エリーが電源を戻そうとしたとき、柵の上にいたティムが感電します。以下ではこの場面をもとに、復旧後の確認を考えます。</p><p>エリーは保守施設でラプトルに襲われる危険にも直面する。そこでは、アーノルドがラプトルの被害に遭っていたことも明らかになる。</p>
-<p>一方、グラントは子どもたちを連れてビジターセンターへ向かう。</p>
-<p>電源が戻ったとはいえ、パーク全体の危険がなくなったわけではない。恐竜はまだ自由に動き回り、見学者やスタッフは危険な状況に置かれている。</p>
-<p>そして、ビジターセンターで使えなくなったコンピューター上の機能の一部も、別途の操作を必要としている。</p>
-<p>つまり、電源が戻ったという一つの結果だけでは、パークのシステムすべてが正常に復旧したとは言えない。</p>
-<ul><li>電力が供給されているか。</li><li>必要なコンピューターシステムが正常に動いているか。</li><li>通信や扉など、必要な機能が使えるか。</li><li>画面上の状態と現場の状態は一致しているか。</li><li>人々の安全は確認できているか。</li><li>サービスを再開してよいという判断ができるか。</li></ul>
-<p>これらは同じ質問ではない。</p>
-<p>映画のエリーとティムの場面は、<strong>「技術的な復帰」と「安全な復旧完了」は違う</strong>ということを、強く印象づける。</p>
+<h2>物語：電源が戻っても、復旧試験は終わらない</h2>
+<p>エリーによって電力は戻りますが、危険な恐竜はまだ島内を動き回り、電話や扉などのコンピューター上の機能にも別の操作が必要です。電源が供給されたことと、人々が安全にサービスを使えることは同じではありません。</p>
+<p>まきは架空の受入演習で、復旧後の確認を段階に分けます。電力供給という技術的な確認、通信・扉などの機能試験、運用担当の実演、現場の安全確認。それぞれの結果を記録し、未確認項目がある段階で「全体が合格」と報告しないようにしました。専門的な安全判断を、ITの機能試験だけで置き換えることもできません。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">監視画面が正常なら、テストは全部合格でいいですか？</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">受入基準を事前に決め、機能・連携・利用者の操作など目的に合った検証を行います。</p></div></div>
