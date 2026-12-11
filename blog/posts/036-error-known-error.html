@@ -12,14 +12,9 @@ Bloggerタイトル: 【ITIL5】エラーと既知のエラーの違いとは？
 <article class="itil5-series-article">
 <p><strong>今回のテーマは「エラーと既知のエラーの違いとは？ITILで学ぶ原因分析」です。</strong> 映画『ジュラシック・パーク』に着想を得た場面を使い、ITIL 5（ITIL Version 5）の考え方を解説します。後半では実際の仕事にどう役立てるかも紹介します。</p><p>機器やプログラムが期待どおりに動くことと、サービスが利用者に価値を届けることは同じではありません。何が起きていて、誰が何を確認すべきかを考えましょう。</p>
 <div class="separator" style="clear: both;"><a href="https://raw.githubusercontent.com/kotadymo/blog-img/main/itil5/images/itil5-036.webp" style="display: block; padding: 1em 0; text-align: center;"><img alt="ITIL 5 第036話のアイキャッチ画像" border="0" width="600" src="https://raw.githubusercontent.com/kotadymo/blog-img/main/itil5/images/itil5-036.webp"/></a></div>
-<h2>物語：恐竜パークで何が起こった？</h2><p>映画では、ネドリーの操作の後、見学ツアーの車両が停止し、電気柵の一部も電力を失う。ここからは記事独自の学習用設定として、原因がまだ調査中の段階を考えてみよう。まきは、確認できた事実と原因の推測を分けて整理する。</p>
-<p>グラント博士、マルコム、ハモンドの孫であるレックスとティムたちを乗せた車両は、恐竜のいる区域に沿って進んでいた。決められた走行路を移動する無人車両は、パークの見せ場の一つである。</p>
-<p>しかし、車両は突然動かなくなる。</p>
-<p>乗客たちは、その理由を知らないまま島の中で立ち往生する。さらに、周囲の電気柵の一部も電力を失っている。</p>
-<p>見学ツアーを成立させていた複数の機能が、同時期に使えなくなったのである。</p>
-<p>車両が動かないことだけなら、運行の遅延と受け取る人もいるかもしれない。しかし、車両が停止した場所は、恐竜の生息する島だ。危険な動物と人を隔てる設備まで影響を受ければ、単なる乗り物の不調では済まない。</p>
-<p>ここではまだ、ティラノサウルスが車両を襲う場面や、救助・避難の詳細には踏み込まない。それは第8章で扱う。</p>
-<p>本章で注目したいのは、<strong>一部のシステムへの操作が、ツアーの運行と警備設備という異なる機能へ広がった</strong>という点だ。</p>
+<h2>物語：原因が分からないうちに『既知のエラー』？</h2>
+<p>ネドリーによる妨害の後、見学車両と電気柵の一部が停止しました。ここでは映画の事故を詳しく再現するのでなく、復旧担当がその記録を引き継いだ架空の演習を考えます。</p>
+<p>まきの机には「車両停止」「電気柵に通電なし」という確認済みの記録と、「ネドリーの操作がすべての原因だろう」という推測が混在しています。複数の機能が同時に止まっていても、原因の分析が終わったとは限りません。まきは、症状、調査中の原因候補、確認された回避策を別々に書き出しました。まだ未確認のものを「既知」と扱えば、次の担当者が危険な判断をしてしまいます。</p>
 <div class="dialogue" role="group" aria-label="馬木まきとジュラシックパークAIの会話">
 <div class="dialogue-line dialogue-line--maki"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnnoxwXmljkbO68aaSj1fQeYf8BAU-0cGGv5ZvNDjZpiCZ69A8UZ2mV_jYmb98R2LnehAtFGVx5T-8xm6yVt_50j_Y4ejBmYFiBwjuoGmjdbtjjgE-RaJlspJkcb0T_5n4ZiRsH-D6HWB1cfR2Zoea6E2ENmXdQIIfTNEEjpcNH3ngQ3UoQrqGac5tR7g/s384/maki.webp" alt="馬木まきのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">『既知のエラー』って、誰かが知っている不具合のことですか？</p></div></div>
 <div class="dialogue-line dialogue-line--ai"><img class="dialogue-avatar" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdp6-ig6dKQnZiLTZnrNO2czQ1h12y10zWywNyltnQX_k8nWjD3PDnGRu5e9oiQ-y-eGCaQs7W7-97IgLDQKGhZSh6YT_iINtg1MlIy5oT2VM1_3opWtJTistjCL9R-yxv5BgjvG4qBT5XvRKlNFInzGhcOvtJsb863J2hzO0rjNKBDpdeTqy0g7KPsoA/s320/park-ai.webp" alt="ジュラシックパークAIのアイコン" loading="lazy" decoding="async" /><div class="dialogue-bubble"><p class="dialogue-message">分析済みでも未解決の問題を既知のエラーとして管理します。単なるうわさや原因未確定とは区別します。</p></div></div>
